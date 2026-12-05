@@ -30,11 +30,13 @@ export async function POST(request: Request) {
     const travelers = String(body.travelers || "").trim();
     const message = String(body.message || "").trim();
 
-    if (!name || !email || !phone || !message) {
+    // Name, email and phone are required.
+    // Travel message is now optional.
+    if (!name || !email || !phone) {
       return NextResponse.json(
         {
           success: false,
-          message: "Please complete all required fields.",
+          message: "Please complete your name, email and phone number.",
         },
         { status: 400 }
       );
@@ -76,7 +78,9 @@ export async function POST(request: Request) {
     const safeDestination = escapeHtml(destination || "Not specified");
     const safeTravelDate = escapeHtml(travelDate || "Flexible");
     const safeTravelers = escapeHtml(travelers || "Not specified");
-    const safeMessage = escapeHtml(message).replace(/\n/g, "<br/>");
+    const safeMessage = message
+      ? escapeHtml(message).replace(/\n/g, "<br/>")
+      : "No additional message provided.";
 
     const safeSubjectName = name.replace(/[\r\n]/g, " ");
 

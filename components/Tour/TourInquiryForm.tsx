@@ -66,7 +66,6 @@ export default function TourInquiryForm({
         return;
       }
 
-      // Track a lead only after successful inquiry submission.
       trackGAEvent("generate_lead", {
         form_name: "tour_inquiry_form",
       });
@@ -214,7 +213,8 @@ export default function TourInquiryForm({
           <div
             style={{
               display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 260px), 1fr))",
+              gridTemplateColumns:
+                "repeat(auto-fit, minmax(min(100%, 260px), 1fr))",
               gap: "20px",
             }}
           >
@@ -308,14 +308,13 @@ export default function TourInquiryForm({
 
             <div style={{ gridColumn: "1 / -1" }}>
               <label htmlFor="tour-message" style={labelStyle}>
-                Tell Us About Your Travel Plans *
+                Tell Us About Your Travel Plans (Optional)
               </label>
               <textarea
                 id="tour-message"
                 name="message"
                 rows={5}
-                placeholder="Tell us your travel plans, hotel preferences, pickup location or any special requirements..."
-                required
+                placeholder="Share your travel plans, hotel preferences, pickup location or special requirements (optional)..."
                 maxLength={3000}
                 value={form.message}
                 onChange={handleChange}
@@ -370,7 +369,13 @@ export default function TourInquiryForm({
             textAlign: "center",
           }}
         >
-          <p style={{ color: "#647084", fontSize: "14px", marginBottom: "12px" }}>
+          <p
+            style={{
+              color: "#647084",
+              fontSize: "14px",
+              marginBottom: "12px",
+            }}
+          >
             Prefer to chat directly?
           </p>
 
