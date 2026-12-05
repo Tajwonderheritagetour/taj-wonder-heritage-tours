@@ -1,4 +1,7 @@
-export default function Tripadvisor() {
+﻿export default function Tripadvisor() {
+  const tripadvisorUrl =
+    "https://www.tripadvisor.in/Attraction_Review-g304551-d34147092-Reviews-Taj_Wonder_Heritage_Tour-New_Delhi_National_Capital_Territory_of_Delhi.html";
+
   return (
     <section
       style={{
@@ -31,7 +34,7 @@ export default function Tripadvisor() {
             color: "#08142d",
           }}
         >
-          Rated 5★ on Tripadvisor
+          Rated 5.0/5 on Tripadvisor
         </h2>
 
         <div
@@ -41,23 +44,8 @@ export default function Tripadvisor() {
             marginBottom: "20px",
           }}
         >
-          ⭐⭐⭐⭐⭐
+          ★★★★★
         </div>
-
-        <p
-          style={{
-            fontSize: "20px",
-            maxWidth: "800px",
-            margin: "0 auto 50px",
-            color: "#666",
-            lineHeight: "34px",
-          }}
-        >
-          Taj Wonder Heritage Tours is proud to be rated <strong>5.0 stars</strong>
-          on Tripadvisor with <strong>22 verified traveler reviews</strong>.
-          We are committed to delivering private, comfortable and memorable
-          experiences across India.
-        </p>
 
         <div
           style={{
@@ -75,7 +63,9 @@ export default function Tripadvisor() {
               boxShadow: "0 8px 20px rgba(0,0,0,.08)",
             }}
           >
-            <h3 style={{ color: "#00AA6C", fontSize: "42px" }}>5.0★</h3>
+            <h3 style={{ color: "#00AA6C", fontSize: "42px" }}>
+              5.0/5
+            </h3>
             <p>Average Tripadvisor Rating</p>
           </div>
 
@@ -87,8 +77,10 @@ export default function Tripadvisor() {
               boxShadow: "0 8px 20px rgba(0,0,0,.08)",
             }}
           >
-            <h3 style={{ color: "#00AA6C", fontSize: "42px" }}>22</h3>
-            <p>Verified Tripadvisor Reviews</p>
+            <h3 style={{ color: "#00AA6C", fontSize: "42px" }}>
+              23
+            </h3>
+            <p>Tripadvisor Traveler Reviews</p>
           </div>
 
           <div
@@ -99,13 +91,17 @@ export default function Tripadvisor() {
               boxShadow: "0 8px 20px rgba(0,0,0,.08)",
             }}
           >
-            <h3 style={{ color: "#00AA6C", fontSize: "42px" }}>100%</h3>
+            <h3 style={{ color: "#00AA6C", fontSize: "42px" }}>
+              100%
+            </h3>
             <p>Private Customized Tours</p>
           </div>
         </div>
 
         <a
-          href="#"
+          href={tripadvisorUrl}
+          target="_blank"
+          rel="noopener noreferrer"
           style={{
             display: "inline-block",
             background: "#00AA6C",
@@ -114,6 +110,7 @@ export default function Tripadvisor() {
             borderRadius: "40px",
             fontWeight: "bold",
             fontSize: "18px",
+            textDecoration: "none",
           }}
         >
           Read Our Tripadvisor Reviews
