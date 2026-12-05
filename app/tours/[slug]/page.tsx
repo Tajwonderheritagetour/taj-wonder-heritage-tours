@@ -114,6 +114,114 @@ export default async function TourPage({
         location={tour.location}
       />
 
+      {/* GOLDEN TRIANGLE PACKAGE SUMMARY */}
+
+      {tour.slug === "golden-triangle-5-day-tour" && (
+        <section className="bg-[#08142d] text-white py-10 md:py-12">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+
+              <div className="text-center mb-8">
+                <p className="text-[#d4af37] font-semibold uppercase tracking-widest text-sm mb-3">
+                  Your Private Luxury Experience
+                </p>
+
+                <h2 className="text-2xl md:text-3xl font-bold">
+                  5-Day Golden Triangle Tour Package
+                </h2>
+
+                <p className="text-gray-300 mt-3 max-w-2xl mx-auto">
+                  Discover Delhi, Agra and Jaipur with four nights
+                  of 5-star hotel accommodation, daily breakfast
+                  and private guided sightseeing.
+                </p>
+              </div>
+
+              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    5-Star Hotels
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Four nights of 5-star accommodation included
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Hotel Stay
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Delhi 1 night · Agra 1 night · Jaipur 2 nights
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Daily Breakfast
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Breakfast included during your hotel stay
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Private AC Vehicle
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Dedicated private car with professional chauffeur
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Local Tour Guides
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Local sightseeing guides in the cities
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Taj Mahal Sunrise
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Enjoy a memorable early morning Taj Mahal visit
+                  </p>
+                </div>
+
+              </div>
+
+              <div className="text-center mt-8">
+
+                <p className="text-sm text-gray-300 mb-5 max-w-3xl mx-auto">
+                  Lunch, dinner and monument entrance tickets are
+                  excluded from the package. These can be arranged
+                  separately on request.
+                </p>
+
+                <a
+                  href="#tour-inquiry"
+                  className="inline-flex items-center justify-center rounded-lg bg-[#d4af37] px-8 py-4 font-bold text-[#08142d] transition hover:bg-white"
+                >
+                  Get Your Best Price
+                </a>
+
+                <p className="text-xs text-gray-400 mt-3">
+                  Contact us for a personalised quotation.
+                </p>
+
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* MAIN TOUR CONTENT */}
+
       <div className="container mx-auto px-4 py-12">
         <div className="grid lg:grid-cols-3 gap-10">
 
@@ -148,7 +256,7 @@ export default async function TourPage({
               faqs={tour.faqs}
             />
 
-            {/* Inquiry Form */}
+            {/* INQUIRY FORM */}
 
             <TourInquiryForm tourTitle={tour.title} />
 
