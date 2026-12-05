@@ -8,6 +8,7 @@ import Fleet from "@/components/Fleet";
 import FAQ from "@/components/FAQ";
 import LatestBlogs from "@/components/Home/LatestBlogs";
 import Testimonials from "@/components/Home/Testimonials";
+import Tripadvisor from "@/components/Tripadvisor";
 import Link from "next/link";
 
 export default function Home() {
@@ -281,7 +282,10 @@ export default function Home() {
       <Fleet />
 
       {/* Testimonials */}
-      <Testimonials />
+<Testimonials />
+
+{/* Tripadvisor Reviews */}
+<Tripadvisor />
 
       {/* =========================
           Popular Destinations
