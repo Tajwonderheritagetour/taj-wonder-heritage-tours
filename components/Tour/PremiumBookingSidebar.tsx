@@ -10,9 +10,15 @@ import {
   Mail,
 } from "lucide-react";
 
-export default function PremiumBookingSidebar() {
-  const message =
-    "Hello Taj Wonder Heritage Tours! I am interested in booking one of your private tours. Please share the itinerary, availability and best price.";
+interface PremiumBookingSidebarProps {
+  tourTitle: string;
+}
+
+export default function PremiumBookingSidebar({
+  tourTitle,
+}: PremiumBookingSidebarProps) {
+
+  const message = `Hello Taj Wonder Heritage Tours! I am interested in the ${tourTitle}. Please share the itinerary, availability and best price. My travel dates and group size are:`;
 
   const whatsappLink = `https://wa.me/917830716981?text=${encodeURIComponent(
     message
@@ -22,52 +28,53 @@ export default function PremiumBookingSidebar() {
     <aside className="sticky top-24">
       <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-xl">
 
-        <h2 className="text-2xl font-bold text-gray-900">
-          Book This Tour
+        <h2 className="text-2xl font-bold text-[#08142d]">
+          Plan Your Private Tour
         </h2>
 
-        <p className="mt-2 text-gray-600">
-          Tailor-Made Private Tour
+        <p className="mt-2 font-semibold text-[#b38b22]">
+          Get Your Free Personalized Quote
         </p>
 
-        <p className="mt-3 text-sm text-gray-500">
-          Every tour is customized according to your travel dates,
-          group size and preferences.
+        <p className="mt-3 text-sm leading-6 text-gray-600">
+          Interested in the {tourTitle}? Tell us your travel dates,
+          group size and preferences. Our local team will help
+          plan your journey.
         </p>
 
-        {/* Tour Benefits */}
+        {/* TOUR BENEFITS */}
 
         <div className="mt-8 space-y-4 text-gray-800">
 
           <div className="flex items-center gap-3">
-            <CalendarCheck className="h-5 w-5 text-green-600" />
+            <CalendarCheck className="h-5 w-5 text-[#b38b22]" />
             <span>Personalized Tour Planning</span>
           </div>
 
           <div className="flex items-center gap-3">
-            <ShieldCheck className="h-5 w-5 text-green-600" />
+            <ShieldCheck className="h-5 w-5 text-[#b38b22]" />
             <span>Private Tour Experience</span>
           </div>
 
           <div className="flex items-center gap-3">
-            <ShieldCheck className="h-5 w-5 text-green-600" />
+            <ShieldCheck className="h-5 w-5 text-[#b38b22]" />
             <span>Flexible Travel Arrangements</span>
           </div>
 
           <div className="flex items-center gap-3">
-            <ShieldCheck className="h-5 w-5 text-green-600" />
+            <ShieldCheck className="h-5 w-5 text-[#b38b22]" />
             <span>Direct Assistance from Our Team</span>
           </div>
 
         </div>
 
-        {/* Enquiry Buttons */}
+        {/* ENQUIRY BUTTONS */}
 
         <div className="mt-8 space-y-3">
 
           <Link
             href="/contact"
-            className="block w-full rounded-xl bg-orange-600 py-3 text-center font-semibold text-white transition hover:bg-orange-700"
+            className="block w-full rounded-xl bg-[#08142d] py-3 text-center font-semibold text-white transition hover:bg-[#14264a]"
           >
             Get My Free Tour Quote
           </Link>
@@ -76,7 +83,7 @@ export default function PremiumBookingSidebar() {
             href={whatsappLink}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Enquire about a private tour on WhatsApp"
+            aria-label={`Enquire about ${tourTitle} on WhatsApp`}
             className="flex w-full items-center justify-center gap-2 rounded-xl border border-green-600 py-3 font-semibold text-green-700 transition hover:bg-green-50"
           >
             <MessageCircle className="h-5 w-5" />
@@ -85,7 +92,12 @@ export default function PremiumBookingSidebar() {
 
         </div>
 
-        {/* Direct Contact */}
+        <p className="mt-4 text-center text-xs leading-5 text-gray-500">
+          Share your travel dates and number of travellers
+          to receive a personalized quotation.
+        </p>
+
+        {/* DIRECT CONTACT */}
 
         <div className="mt-8 border-t pt-6">
 
@@ -97,9 +109,9 @@ export default function PremiumBookingSidebar() {
 
             <a
               href="tel:+917830716981"
-              className="flex items-center gap-3 text-gray-700 hover:text-orange-600"
+              className="flex items-center gap-3 text-gray-700 hover:text-[#b38b22]"
             >
-              <Phone className="h-4 w-4 text-orange-600" />
+              <Phone className="h-4 w-4 text-[#b38b22]" />
               +91 78307 16981
             </a>
 
@@ -115,9 +127,9 @@ export default function PremiumBookingSidebar() {
 
             <a
               href="mailto:info@tajwonderheritagetours.com"
-              className="flex items-center gap-3 text-gray-700 hover:text-orange-600"
+              className="flex items-center gap-3 text-gray-700 hover:text-[#b38b22]"
             >
-              <Mail className="h-4 w-4 text-orange-600" />
+              <Mail className="h-4 w-4 text-[#b38b22]" />
               info@tajwonderheritagetours.com
             </a>
 
@@ -125,11 +137,11 @@ export default function PremiumBookingSidebar() {
 
         </div>
 
-        {/* Trust Section */}
+        {/* TRUST SECTION */}
 
-        <div className="mt-8 rounded-xl bg-orange-50 p-4 text-center">
+        <div className="mt-8 rounded-xl bg-[#fdf8e9] p-4 text-center">
 
-          <p className="font-semibold text-orange-700">
+          <p className="font-semibold text-[#08142d]">
             Your Journey, Planned with Care
           </p>
 

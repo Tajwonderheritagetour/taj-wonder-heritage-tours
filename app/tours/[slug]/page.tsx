@@ -1,3 +1,4 @@
+
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 
@@ -39,7 +40,6 @@ export async function generateMetadata({
   return {
     title: tour.seoTitle,
     description: tour.seoDescription,
-
     keywords: tour.keywords,
 
     alternates: {
@@ -83,28 +83,28 @@ export default async function TourPage({
 
   return (
     <>
+      <TourSchema tour={tour} />
 
-     <TourSchema tour={tour} />
+      <Script
+        id="faq-schema"
+        type="application/ld+json"
+        strategy="afterInteractive"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: tour.faqs.map((faq) => ({
+              "@type": "Question",
+              name: faq.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: faq.answer,
+              },
+            })),
+          }),
+        }}
+      />
 
-  <Script
-    id="faq-schema"
-    type="application/ld+json"
-    strategy="afterInteractive"
-    dangerouslySetInnerHTML={{
-      __html: JSON.stringify({
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: tour.faqs.map((faq) => ({
-          "@type": "Question",
-          name: faq.question,
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: faq.answer,
-          },
-        })),
-      }),
-    }}
-  />
       <Navbar />
 
       <TourHero
@@ -115,18 +115,17 @@ export default async function TourPage({
       />
 
       <div className="container mx-auto px-4 py-12">
-
         <div className="grid lg:grid-cols-3 gap-10">
 
           {/* LEFT CONTENT */}
 
           <div className="lg:col-span-2 space-y-10">
 
-          <TourOverview
-  overview={tour.overview}
-  image={tour.image}
-  title={tour.title}
-/>
+            <TourOverview
+              overview={tour.overview}
+              image={tour.image}
+              title={tour.title}
+            />
 
             <TourHighlights
               highlights={tour.highlights}
@@ -151,18 +150,17 @@ export default async function TourPage({
 
             {/* Inquiry Form */}
 
-           <TourInquiryForm tourTitle={tour.title} />
-           
-           <RelatedTours currentSlug={tour.slug} />
-           
+            <TourInquiryForm tourTitle={tour.title} />
+
+            <RelatedTours currentSlug={tour.slug} />
+
           </div>
 
           {/* RIGHT SIDEBAR */}
 
-          <PremiumBookingSidebar />
+          <PremiumBookingSidebar tourTitle={tour.title} />
 
         </div>
-
       </div>
     </>
   );
