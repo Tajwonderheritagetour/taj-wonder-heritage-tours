@@ -6,18 +6,18 @@ export const tajMahalSunrise: Tour = {
   title: "Taj Mahal Sunrise Tour",
 
   shortDescription:
-    "Witness the breathtaking beauty of the Taj Mahal at sunrise on a private tour from Delhi with Agra Fort, comfortable transportation and personalized service.",
+    "Witness the breathtaking beauty of the Taj Mahal at sunrise on a private tour from Delhi starting from ₹6,500 for AC car, chauffeur and local guide—with optional add-ons for monument tickets and hotels.",
 
   featured: true,
 
   seoTitle:
-    "Taj Mahal Sunrise Tour from Delhi | Private Sunrise Tour | Taj Wonder Heritage Tour",
+    "Taj Mahal Sunrise Tour from Delhi | From ₹6,500 Car & Guide",
 
   seoDescription:
-    "Experience the magical sunrise at the Taj Mahal on a private tour from Delhi including Agra Fort, private chauffeur and flexible pickup.",
+    "Experience sunrise at the Taj Mahal from Delhi starting from ₹6,500 for private AC car, chauffeur & local guide. Visit Agra Fort; add monument tickets & extras.",
 
   canonical:
-    "https://www.tajwonderheritagetour.com/tours/taj-mahal-sunrise-tour",
+    "https://www.tajwonderheritagetours.com/tours/taj-mahal-sunrise-tour",
 
   keywords: [
     "Taj Mahal Sunrise Tour",
@@ -26,6 +26,7 @@ export const tajMahalSunrise: Tour = {
     "Delhi to Agra Sunrise Tour",
     "Agra Sunrise Tour",
     "Taj Mahal Morning Tour",
+    "Taj Mahal Sunrise Car and Guide",
   ],
 
   image: "/images/tours/taj-mahal-sunrise.jpg",
@@ -43,26 +44,28 @@ export const tajMahalSunrise: Tour = {
 
   language: "English",
 
- tourType: "Sunrise Tour",
+  tourType: "Sunrise Tour",
+
   rating: 5,
 
   reviewCount: 37,
 
-  price: "₹6,500",
+  price: "From ₹6,500",
 
   overview:
-    "Experience the world-famous Taj Mahal at its most beautiful moment—sunrise. Depart early from Delhi in a comfortable private air-conditioned vehicle and arrive in Agra before dawn. Watch the first rays of sunlight illuminate the white marble monument, creating an unforgettable sight. Continue your journey with a visit to the magnificent Agra Fort before returning comfortably to Delhi.",
+    "Experience the world-famous Taj Mahal at its most beautiful moment—sunrise—starting from ₹6,500 for your private air-conditioned vehicle, professional chauffeur and local guide. Depart early from Delhi and arrive in Agra before dawn to watch the first rays of sunlight illuminate the white marble monument. Continue with a visit to the magnificent Agra Fort before returning comfortably to Delhi, with monument entrance tickets, hotels or meals available as optional add-ons.",
 
   highlights: [
-    "Private Air-conditioned Vehicle",
+    "Starting price covers private AC car, chauffeur & local guide",
+    "Optional add-ons available for monument tickets & hotels",
     "Early Morning Pickup",
     "Sunrise at the Taj Mahal",
     "Visit Agra Fort",
-    "Professional Chauffeur",
     "Flexible Pickup & Drop",
     "Bottled Mineral Water",
   ],
-    itinerary: [
+
+  itinerary: [
     {
       title: "Early Morning Pickup from Delhi",
       description:
@@ -71,7 +74,7 @@ export const tajMahalSunrise: Tour = {
     {
       title: "Sunrise Visit to the Taj Mahal",
       description:
-        "Arrive in Agra before sunrise and witness the breathtaking beauty of the Taj Mahal as the first rays of sunlight illuminate its white marble. Enjoy ample time for sightseeing, photography, and exploring this UNESCO World Heritage Site.",
+        "Arrive in Agra before sunrise and witness the breathtaking beauty of the Taj Mahal as the first rays of sunlight illuminate its white marble. Enjoy ample time for sightseeing, photography, and exploring this UNESCO World Heritage Site with your local guide.",
     },
     {
       title: "Breakfast (Optional)",
@@ -93,6 +96,7 @@ export const tajMahalSunrise: Tour = {
   includes: [
     "Private Air-conditioned Vehicle",
     "Professional Chauffeur",
+    "Local Sightseeing Guide",
     "Hotel / Airport Pickup & Drop",
     "Fuel Charges",
     "Parking Charges",
@@ -102,14 +106,15 @@ export const tajMahalSunrise: Tour = {
   ],
 
   excludes: [
-    "Monument Entrance Tickets",
-    "Tour Guide",
+    "Monument Entrance Tickets (optional add-on)",
+    "Hotel Accommodation (optional add-on)",
     "Meals",
     "Personal Expenses",
     "Tips & Gratuities",
   ],
 
   knowBefore: [
+    "Starting price (From ₹6,500) covers car, driver and local guide; monument tickets and hotels are extra unless added.",
     "Carry a valid Photo ID or Passport.",
     "The Taj Mahal remains closed every Friday.",
     "Wear comfortable walking shoes.",
@@ -119,9 +124,19 @@ export const tajMahalSunrise: Tour = {
 
   faqs: [
     {
+      question: "What does the starting price (From ₹6,500) cover?",
+      answer:
+        "It covers your private air-conditioned vehicle, professional chauffeur, local sightseeing guide, hotel or airport pickup and drop-off, fuel, tolls, parking, state taxes and bottled water. Monument entrance tickets, hotels and meals are not included in the base starting price.",
+    },
+    {
+      question: "Can I add monument tickets or a hotel after this price?",
+      answer:
+        "Yes. You can add Taj Mahal and Agra Fort entrance tickets as well as hotel stays as optional extras when requesting your quote.",
+    },
+    {
       question: "Is this a private tour?",
       answer:
-        "Yes. This is a completely private tour with your own vehicle and professional chauffeur.",
+        "Yes. This is a completely private tour with your own vehicle, professional chauffeur and local guide.",
     },
     {
       question: "What time does pickup begin?",

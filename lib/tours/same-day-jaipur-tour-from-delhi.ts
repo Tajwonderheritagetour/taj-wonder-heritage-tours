@@ -6,13 +6,13 @@ export const sameDayJaipurTourFromDelhi: Tour = {
   title: "Private Same Day Jaipur Tour from Delhi",
 
   seoTitle:
-    "Private Same Day Jaipur Tour from Delhi | Amber Fort, Hawa Mahal & City Palace",
+    "Same Day Jaipur Tour from Delhi | From $95 Car & Guide",
 
   seoDescription:
-    "Enjoy a private same day Jaipur tour from Delhi by comfortable air-conditioned car. Visit Amber Fort, Jal Mahal, Hawa Mahal, City Palace and Jantar Mantar with an experienced local guide.",
+    "Private same-day Jaipur tour from Delhi starting from $95 for AC car, chauffeur & local guide. Visit Amber Fort, Hawa Mahal & City Palace; add tickets & extras.",
 
   canonical:
-    "https://www.tajwonderheritagetour.com/tours/same-day-jaipur-tour-from-delhi",
+    "https://www.tajwonderheritagetours.com/tours/same-day-jaipur-tour-from-delhi",
 
   keywords: [
     "Same Day Jaipur Tour",
@@ -23,6 +23,7 @@ export const sameDayJaipurTourFromDelhi: Tour = {
     "Jaipur Sightseeing",
     "Golden Triangle Tour Extension",
     "One Day Jaipur Tour",
+    "Jaipur Car and Guide Tour",
   ],
 
   image: "/images/tours/same-day-jaipur-tour-from-delhi.jpg",
@@ -31,12 +32,12 @@ export const sameDayJaipurTourFromDelhi: Tour = {
 
   location: "Delhi • Jaipur • Delhi",
 
-  price: "Contact for Best Price",
+  price: "From $95",
 
   featured: true,
 
   shortDescription:
-    "Discover the royal heritage of Jaipur on a private same day tour from Delhi including Amber Fort, Hawa Mahal, City Palace, Jantar Mantar and Jal Mahal.",
+    "Discover the royal heritage of Jaipur on a private same-day tour from Delhi starting from $95 for private AC car, chauffeur and local guide—covering Amber Fort, Hawa Mahal, City Palace, Jantar Mantar and Jal Mahal, with optional add-ons for monument tickets and hotels.",
 
   gallery: [
     "/images/tours/same-day-jaipur-tour-from-delhi.jpg",
@@ -55,24 +56,25 @@ export const sameDayJaipurTourFromDelhi: Tour = {
   reviewCount: 184,
 
   overview: `
-Travel comfortably from Delhi to Jaipur on this private full-day heritage tour. Explore the magnificent Amber Fort, admire the beautiful Hawa Mahal, visit the City Palace and UNESCO-listed Jantar Mantar before returning to Delhi the same evening.
+Travel comfortably from Delhi to Jaipur on this private full-day heritage tour starting from $95 for your private air-conditioned vehicle, professional chauffeur and local guide. Explore the magnificent Amber Fort, admire the beautiful Hawa Mahal, visit the City Palace and UNESCO-listed Jantar Mantar before returning to Delhi the same evening.
 
-Perfect for travelers who wish to experience Rajasthan's royal capital without staying overnight.
+Because the starting price covers private transport and guide support, you can easily add monument entrance tickets, optional hotel stays or meals according to your travel dates and preferences.
 `,
 
   highlights: [
+    "Starting price covers private AC car, chauffeur & local guide",
+    "Optional add-ons available for monument tickets & hotels",
     "Private Pickup from Delhi",
-    "Comfortable Air-Conditioned Vehicle",
     "Visit Amber Fort",
     "Photo Stop at Jal Mahal",
     "Explore Hawa Mahal",
     "Visit City Palace",
     "UNESCO Jantar Mantar",
     "Local Jaipur Bazaar",
-    "Professional Local Guide",
     "Return to Delhi Same Day",
   ],
-    itinerary: [
+
+  itinerary: [
     {
       title: "05:00 AM – Pickup from Delhi",
       description:
@@ -106,7 +108,7 @@ Perfect for travelers who wish to experience Rajasthan's royal capital without s
     {
       title: "Lunch Break",
       description:
-        "Enjoy lunch at a recommended local restaurant serving authentic Rajasthani and Indian cuisine (at your own expense).",
+        "Enjoy lunch at a recommended local restaurant serving authentic Rajasthani and Indian cuisine (optional and at your own expense).",
     },
 
     {
@@ -143,7 +145,8 @@ Perfect for travelers who wish to experience Rajasthan's royal capital without s
   ],
 
   excludes: [
-    "Monument Entrance Fees",
+    "Monument Entrance Fees (optional add-on)",
+    "Hotel Accommodation (optional add-on)",
     "Lunch & Drinks",
     "Personal Expenses",
     "Travel Insurance",
@@ -151,14 +154,26 @@ Perfect for travelers who wish to experience Rajasthan's royal capital without s
   ],
 
   knowBefore: [
+    "Starting price (From $95) covers private car, driver and local guide; monument tickets and hotels are extra unless added.",
     "Carry a valid Passport or Government ID.",
     "Wear comfortable walking shoes.",
     "Summer temperatures in Jaipur can be high.",
     "Bring sunscreen, sunglasses and a hat.",
-    "Monument tickets are payable directly at the sites.",
+    "Monument tickets can be added in advance or paid separately.",
     "The tour involves approximately 5 hours of driving each way.",
   ],
-    faqs: [
+
+  faqs: [
+    {
+      question: "What does the starting price (From $95) include?",
+      answer:
+        "The starting price includes a private air-conditioned vehicle, professional chauffeur, private local guide, hotel or airport pickup and drop-off, fuel, parking, tolls, state taxes, bottled water and tour assistance. Monument entrance fees, hotels and meals are not included in the base starting price.",
+    },
+    {
+      question: "Can I add monument tickets or a hotel after this starting price?",
+      answer:
+        "Yes. You can add monument entrance tickets as well as optional hotel stays or meals when requesting your quote.",
+    },
     {
       question: "Is this a private tour?",
       answer:

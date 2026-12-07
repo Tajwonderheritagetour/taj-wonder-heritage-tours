@@ -1,4 +1,3 @@
-
 import { Tour } from "./types";
 
 export const goldenTriangle5DayTour: Tour = {
@@ -6,11 +5,10 @@ export const goldenTriangle5DayTour: Tour = {
 
   title: "5-Day Golden Triangle Tour from Delhi",
 
-  seoTitle:
-    "5-Day Golden Triangle Tour with 5-Star Hotels | Delhi Agra Jaipur",
+  seoTitle: "5-Day Golden Triangle Tour (5-Star) | Delhi Agra Jaipur",
 
   seoDescription:
-    "Enjoy a private 5-Day Golden Triangle Tour from Delhi with 5-star hotel accommodation, 4 nights, daily breakfast, private car, local guides and Taj Mahal sunrise visit.",
+    "Private 5-day Golden Triangle tour from Delhi with 4 nights in 5-star hotels, daily breakfast, private car & guides, and Taj Mahal sunrise. Free custom quote.",
 
   canonical:
     "https://www.tajwonderheritagetours.com/tours/golden-triangle-5-day-tour",
@@ -70,7 +68,7 @@ This private Golden Triangle holiday is ideal for couples, families, friends and
 
 The package includes private transportation, chauffeur, local guides, hotel accommodation and breakfast. Monument entrance tickets, lunch, dinner and personal expenses are not included unless separately arranged.
 
-Share your travel dates and group size with Taj Wonder Heritage Tours to receive a personalized quotation.
+Share your travel dates and group size with Taj Wonder Heritage Tours to receive a personalized quotation within 2 hours.
 `,
 
   highlights: [
@@ -98,13 +96,13 @@ Share your travel dates and group size with Taj Wonder Heritage Tours to receive
     {
       title: "Day 2 - Delhi to Agra and Agra Sightseeing",
       description:
-        "After breakfast at your hotel, travel from Delhi to Agra in your private air-conditioned vehicle via the Yamuna Expressway. Explore the magnificent Agra Fort with your local guide and discover its Mughal history and impressive architecture. Later, visit Mehtab Bagh for scenic views of the Taj Mahal across the Yamuna River, weather and timing permitting. Check in to your 5-star hotel in Agra for your overnight stay.",
+        "After breakfast at your hotel, travel from Delhi to Agra in your private air-conditioned vehicle via the Yamuna Expressway (typically around 3.5 to 4.5 hours depending on traffic). Explore the magnificent Agra Fort with your local guide and discover its Mughal history and impressive architecture. Later, visit Mehtab Bagh for scenic views of the Taj Mahal across the Yamuna River, weather and timing permitting. Check in to your 5-star hotel in Agra for your overnight stay.",
     },
 
     {
       title: "Day 3 - Taj Mahal Sunrise and Agra to Jaipur",
       description:
-        "Enjoy an early morning guided visit to the Taj Mahal at sunrise. Return to your hotel for breakfast and checkout. Travel towards Jaipur with a visit to Fatehpur Sikri, the historic Mughal city and UNESCO World Heritage Site. Continue to Jaipur and check in to your 5-star hotel for your overnight stay.",
+        "Enjoy an early morning guided visit to the Taj Mahal at sunrise. Return to your hotel for breakfast and checkout. Travel towards Jaipur with a stop at Fatehpur Sikri, the historic Mughal city and UNESCO World Heritage Site (roughly 4.5 to 5.5 hours total driving to Jaipur depending on stops and traffic). Continue to Jaipur and check in to your 5-star hotel for your overnight stay.",
     },
 
     {
@@ -116,7 +114,7 @@ Share your travel dates and group size with Taj Wonder Heritage Tours to receive
     {
       title: "Day 5 - Jaipur to Delhi and Departure",
       description:
-        "After breakfast and checkout, begin your private drive from Jaipur to Delhi. Drop-off can be arranged at Delhi Airport, your hotel or another agreed location. Depending on your departure time and traffic conditions, additional sightseeing may be possible by prior arrangement. Complete your five-day Golden Triangle journey.",
+        "After breakfast and checkout, begin your private drive from Jaipur to Delhi (typically around 4.5 to 5.5 hours depending on traffic). Drop-off can be arranged at Delhi Airport, your hotel or another agreed location. Depending on your departure time and traffic conditions, additional sightseeing may be possible by prior arrangement. Complete your five-day Golden Triangle journey.",
     },
   ],
 
@@ -203,6 +201,13 @@ Share your travel dates and group size with Taj Wonder Heritage Tours to receive
         "Does the tour include a sunrise visit to the Taj Mahal?",
       answer:
         "Yes. The itinerary includes a sunrise visit to the Taj Mahal on Day 3. Sunrise visits are subject to official opening hours, ticket availability and local conditions. The Taj Mahal is closed every Friday.",
+    },
+
+    {
+      question:
+        "What if my trip passes through Agra on a Friday?",
+      answer:
+        "Because the Taj Mahal is closed on Fridays, we can adjust the order of sightseeing—for example visiting Agra Fort and Mehtab Bagh on Friday and viewing the Taj Mahal at sunrise on Saturday morning, or restructuring your dates when you inquire.",
     },
 
     {

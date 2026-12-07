@@ -6,13 +6,13 @@ export const goldenTrianglePushkar: Tour = {
   title: "8-Day Golden Triangle Tour with Pushkar Spiritual Experience",
 
   seoTitle:
-    "8-Day Golden Triangle Tour with Pushkar | Delhi Agra Jaipur Pushkar Private Tour",
+    "8-Day Golden Triangle Tour with Pushkar | From $490 Car & Guide",
 
   seoDescription:
-    "Explore Delhi, Agra, Jaipur and the sacred city of Pushkar on this luxury 8-day private heritage and spiritual journey featuring the Taj Mahal, Amber Fort and the famous Brahma Temple.",
+    "Private 8-day Golden Triangle & Pushkar tour starting from $490 for AC car, chauffeur & local guides. Visit Taj Mahal, Amber Fort & Brahma Temple; add hotels.",
 
   canonical:
-    "https://www.tajwonderheritagetour.com/tours/golden-triangle-pushkar-tour",
+    "https://www.tajwonderheritagetours.com/tours/golden-triangle-pushkar-tour",
 
   keywords: [
     "Golden Triangle Pushkar Tour",
@@ -23,6 +23,7 @@ export const goldenTrianglePushkar: Tour = {
     "Golden Triangle India",
     "Luxury India Tour",
     "Pushkar Camel Fair Tour",
+    "Golden Triangle Pushkar Car and Guide Tour",
   ],
 
   image: "/images/tours/golden-triangle-pushkar.jpg",
@@ -31,12 +32,12 @@ export const goldenTrianglePushkar: Tour = {
 
   location: "Delhi • Agra • Jaipur • Pushkar",
 
-  price: "Contact for Best Price",
+  price: "From $490",
 
   featured: true,
 
   shortDescription:
-    "Discover India's famous Golden Triangle together with the sacred town of Pushkar on this luxury private journey combining history, culture and spirituality.",
+    "Discover India's famous Golden Triangle together with the sacred town of Pushkar on an 8-day private tour starting from $490 for private AC car, chauffeur and local guides—with optional add-ons for hotels and monument tickets.",
 
   gallery: [
     "/images/tours/golden-triangle-pushkar.jpg",
@@ -55,51 +56,51 @@ export const goldenTrianglePushkar: Tour = {
   reviewCount: 214,
 
   overview: `
-Experience the perfect combination of India's famous Golden Triangle together with one of the country's most sacred pilgrimage destinations.
+Experience the perfect combination of India's famous Golden Triangle together with one of the country's most sacred pilgrimage destinations, starting from $490 for your private air-conditioned vehicle, experienced chauffeur and local sightseeing guides.
 
 Visit Delhi's magnificent monuments, admire the timeless beauty of the Taj Mahal, explore the royal palaces of Jaipur and discover the peaceful atmosphere of Pushkar, home to the world's only Brahma Temple and the sacred Pushkar Lake.
 
-Travel comfortably with your private chauffeur, professional local guides and flexible itinerary while experiencing India's remarkable culture, architecture and spiritual traditions.
+Because the starting price covers private transport and guide support, you can easily add hotel stays, monument entrance tickets, optional camel rides or Savitri Temple ropeway tickets, and meals according to your travel dates and preferences.
 `,
 
   highlights: [
+    "Starting price covers private AC car, chauffeur & local guides",
+    "Optional add-ons available for hotels, tickets & activities",
     "Visit the Taj Mahal at Sunrise",
     "Explore Delhi's UNESCO Heritage Sites",
-    "Rickshaw Ride through Old Delhi",
+    "Rickshaw Ride through Old Delhi (optional)",
     "Visit Agra Fort",
     "Explore Fatehpur Sikri",
     "Discover Amber Fort",
     "Photo Stop at Hawa Mahal",
     "Visit City Palace",
-    "Explore Pushkar Lake",
-    "Visit Brahma Temple",
+    "Explore Pushkar Lake & Brahma Temple",
     "Attend Evening Aarti",
-    "Private Luxury Vehicle",
-    "Professional Local Guides",
   ],
-    itinerary: [
+
+  itinerary: [
     {
       title: "Day 1 – Arrival in Delhi",
       description:
-        "Meet your private chauffeur at Delhi Airport and transfer to your hotel. Relax after your arrival and prepare for your incredible journey through India's Golden Triangle.",
+        "Meet your private chauffeur at Delhi Airport and transfer to your hotel (optional hotel add-on). Relax after your arrival and prepare for your journey through India's Golden Triangle.",
     },
 
     {
       title: "Day 2 – Delhi Sightseeing",
       description:
-        "Explore India's capital city with visits to India Gate, Rashtrapati Bhavan, Humayun's Tomb, Lotus Temple, Qutub Minar and enjoy an optional Rickshaw Ride through Chandni Chowk in Old Delhi.",
+        "Explore India's capital city with your local guide, visiting India Gate, Rashtrapati Bhavan, Humayun's Tomb, Lotus Temple, Qutub Minar and an optional Rickshaw Ride through Chandni Chowk in Old Delhi.",
     },
 
     {
       title: "Day 3 – Delhi to Agra",
       description:
-        "Drive to Agra via the Yamuna Expressway. Visit Agra Fort followed by Mehtab Bagh for beautiful sunset views of the Taj Mahal across the Yamuna River.",
+        "Drive to Agra via the Yamuna Expressway. Visit Agra Fort followed by Mehtab Bagh for sunset views of the Taj Mahal across the Yamuna River.",
     },
 
     {
       title: "Day 4 – Taj Mahal Sunrise & Jaipur",
       description:
-        "Visit the Taj Mahal at sunrise before breakfast. Continue towards Jaipur with a stop at the UNESCO World Heritage Site of Fatehpur Sikri. Arrive in Jaipur for overnight stay.",
+        "Visit the Taj Mahal at sunrise (closed on Fridays) before breakfast. Continue towards Jaipur with a stop at the UNESCO World Heritage Site of Fatehpur Sikri. Arrive in Jaipur for overnight stay (optional hotel add-on).",
     },
 
     {
@@ -123,7 +124,7 @@ Travel comfortably with your private chauffeur, professional local guides and fl
     {
       title: "Day 8 – Departure",
       description:
-        "After breakfast transfer to Delhi Airport for your onward journey with unforgettable memories of India's history, royal heritage and spiritual traditions.",
+        "After breakfast transfer to Delhi Airport for your onward journey with memories of India's history, royal heritage and spiritual traditions.",
     },
   ],
 
@@ -142,17 +143,18 @@ Travel comfortably with your private chauffeur, professional local guides and fl
   ],
 
   excludes: [
-    "Accommodation",
-    "Monument Entrance Fees",
+    "Accommodation (optional add-on)",
+    "Monument Entrance Fees (optional add-on)",
+    "Camel Ride Charges (optional add-on)",
+    "Ropeway Tickets (optional add-on)",
     "Meals & Drinks",
     "Travel Insurance",
     "Personal Expenses",
-    "Camel Ride Charges",
-    "Ropeway Tickets",
     "Tips & Gratuities",
   ],
 
   knowBefore: [
+    "Starting price (From $490) covers private car, driver and local guides; hotels, monument tickets and optional activities are extra unless added.",
     "Carry a valid Passport or Government ID.",
     "The Taj Mahal remains closed every Friday.",
     "Dress modestly while visiting Pushkar and temples.",
@@ -161,7 +163,18 @@ Travel comfortably with your private chauffeur, professional local guides and fl
     "Sunscreen, sunglasses and a hat are recommended.",
     "Photography restrictions may apply at certain monuments and temples.",
   ],
-    faqs: [
+
+  faqs: [
+    {
+      question: "What does the starting price (From $490) include?",
+      answer:
+        "The starting price includes a private air-conditioned vehicle, professional English-speaking chauffeur, private local tour guides, airport and hotel pickup/drop-off, fuel, parking, tolls, state taxes, bottled water and personal tour assistance. Hotels, monument entrance fees, optional rides/ropeway tickets and meals are not included in the base starting price.",
+    },
+    {
+      question: "Can I add hotels, monument tickets or optional activities after this price?",
+      answer:
+        "Yes. You can add hotel accommodation across your cities, monument entrance tickets, ropeway tickets, camel rides and meals as optional extras when requesting your quote.",
+    },
     {
       question: "Is this a private tour?",
       answer:
@@ -181,11 +194,6 @@ Travel comfortably with your private chauffeur, professional local guides and fl
       question: "What is the best time to visit Pushkar?",
       answer:
         "October to March offers the most pleasant weather. The famous Pushkar Camel Fair is usually held during October or November.",
-    },
-    {
-      question: "Do you arrange luxury hotels?",
-      answer:
-        "Yes. We can arrange luxury, boutique heritage or premium hotels throughout Delhi, Agra, Jaipur and Pushkar.",
     },
   ],
 };

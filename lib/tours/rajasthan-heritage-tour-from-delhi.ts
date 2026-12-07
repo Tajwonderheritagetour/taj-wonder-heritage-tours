@@ -6,10 +6,10 @@ export const rajasthanHeritageFromDelhi: Tour = {
   title: "13-Day Rajasthan Heritage Tour from Delhi",
 
   seoTitle:
-    "13-Day Rajasthan Heritage Tour from Delhi | Mandawa, Bikaner, Jaisalmer, Jodhpur & Udaipur",
+    "13-Day Rajasthan Heritage Tour from Delhi | From $890 Car & Guide",
 
   seoDescription:
-    "Discover Rajasthan on a luxury 13-day private tour from Delhi covering Mandawa, Bikaner, Jaisalmer, Jodhpur, Ranakpur and Udaipur with experienced chauffeurs, expert local guides and unforgettable cultural experiences.",
+    "Private 13-day Rajasthan tour from Delhi starting from $890 for AC car, chauffeur & local guides. Visit Mandawa, Bikaner, Jaisalmer, Jodhpur & Udaipur; add hotels.",
 
   canonical:
     "https://www.tajwonderheritagetours.com/tours/rajasthan-heritage-tour-from-delhi",
@@ -24,6 +24,7 @@ export const rajasthanHeritageFromDelhi: Tour = {
     "Rajasthan Road Trip",
     "Best Rajasthan Tour Package",
     "Delhi to Rajasthan Tour",
+    "Rajasthan Car and Guide Tour",
   ],
 
   image: "/images/tours/rajasthan-heritage-tour.webp",
@@ -33,12 +34,12 @@ export const rajasthanHeritageFromDelhi: Tour = {
   location:
     "Delhi • Mandawa • Bikaner • Jaisalmer • Jodhpur • Ranakpur • Udaipur",
 
-  price: "Contact for Best Price",
+  price: "From $890",
 
   featured: true,
 
   shortDescription:
-    "Experience the ultimate 13-day private Rajasthan journey from Delhi exploring magnificent forts, painted havelis, golden deserts, blue cities, Jain temples and romantic lakes.",
+    "Experience the ultimate 13-day private Rajasthan journey from Delhi starting from $890 for private AC car, chauffeur and local guides—with optional add-ons for hotels, monument tickets and activities.",
 
   gallery: [
     "/images/tours/rajasthan-heritage-tour.webp",
@@ -57,16 +58,16 @@ export const rajasthanHeritageFromDelhi: Tour = {
   reviewCount: 284,
 
   overview: `
-Experience Rajasthan like never before on this carefully designed 13-Day Private Rajasthan Heritage Tour from Delhi. Journey through India's most colorful state while exploring magnificent forts, royal palaces, painted havelis, golden deserts, blue cities, sacred Jain temples and beautiful lakes.
+Experience Rajasthan like never before on this carefully designed 13-Day Private Rajasthan Heritage Tour from Delhi, starting from $890 for your private air-conditioned vehicle, experienced chauffeurs and local sightseeing guides. Journey through India's most colorful state while exploring magnificent forts, royal palaces, painted havelis, golden deserts, blue cities, sacred Jain temples and beautiful lakes.
 
 Beginning in India's capital Delhi, you'll travel through Mandawa, Bikaner, Jaisalmer, Jodhpur, Ranakpur and finally the romantic Lake City of Udaipur.
 
-Travel comfortably in your private air-conditioned vehicle with experienced chauffeurs and knowledgeable local guides while discovering authentic Rajasthani culture, architecture and hospitality.
-
-This luxury heritage tour perfectly combines history, culture, architecture, local traditions and unforgettable desert experiences.
+Because the starting price covers private transport and guide support, you can easily add hotel stays (heritage, boutique, desert camp or luxury), monument entrance tickets, safaris, boat rides and meals according to your travel dates and preferences.
 `,
+
   highlights: [
-    "Private 13-Day Rajasthan Tour from Delhi",
+    "Starting price covers private AC car, chauffeur & local guides",
+    "Optional add-ons available for hotels, tickets & activities",
     "Explore the painted havelis of Mandawa",
     "Visit Junagarh Fort in Bikaner",
     "Camel Breeding Farm Experience",
@@ -74,15 +75,12 @@ This luxury heritage tour perfectly combines history, culture, architecture, loc
     "Visit Jaisalmer Fort (UNESCO World Heritage Site)",
     "Patwon Ki Haveli & Gadisar Lake",
     "Sunset Camel Safari in Sam Sand Dunes",
-    "Luxury Desert Camp Experience",
+    "Luxury Desert Camp Experience (optional hotel add-on)",
     "Explore Mehrangarh Fort in Jodhpur",
     "Visit Jaswant Thada & Umaid Bhawan Palace",
     "Scenic drive through the Aravalli Hills",
     "Visit the magnificent Ranakpur Jain Temple",
     "Explore City Palace & Lake Pichola in Udaipur",
-    "Private Air-Conditioned Vehicle",
-    "Professional English Speaking Chauffeur",
-    "Experienced Local Tour Guides",
     "Flexible Private Itinerary",
   ],
 
@@ -90,7 +88,7 @@ This luxury heritage tour perfectly combines history, culture, architecture, loc
     {
       title: "Day 1 – Arrival in Delhi",
       description:
-        "Meet your private chauffeur at Delhi Airport or hotel. Visit India Gate, Rashtrapati Bhavan, Humayun's Tomb, Lotus Temple and Qutub Minar. Overnight stay in Delhi.",
+        "Meet your private chauffeur at Delhi Airport or hotel. Visit India Gate, Rashtrapati Bhavan, Humayun's Tomb, Lotus Temple and Qutub Minar. Overnight stay in Delhi (optional hotel add-on).",
     },
 
     {
@@ -108,7 +106,7 @@ This luxury heritage tour perfectly combines history, culture, architecture, loc
     {
       title: "Day 4 – Bikaner to Jaisalmer",
       description:
-        "Travel through Rajasthan's desert landscape to Jaisalmer. Visit Gadisar Lake during sunset before checking into your hotel.",
+        "Travel through Rajasthan's desert landscape to Jaisalmer. Visit Gadisar Lake during sunset before checking into your hotel (optional hotel add-on).",
     },
 
     {
@@ -120,7 +118,7 @@ This luxury heritage tour perfectly combines history, culture, architecture, loc
     {
       title: "Day 6 – Desert Adventure",
       description:
-        "Visit Kuldhara Village before heading to Sam Sand Dunes. Enjoy Camel Safari, Jeep Safari (optional), cultural dance performances and overnight stay at a luxury desert camp.",
+        "Visit Kuldhara Village before heading to Sam Sand Dunes. Enjoy Camel Safari, Jeep Safari (optional), cultural dance performances and overnight stay at a desert camp (optional add-on).",
     },
 
     {
@@ -165,7 +163,8 @@ This luxury heritage tour perfectly combines history, culture, architecture, loc
         "After breakfast transfer to Udaipur Airport for your onward journey with unforgettable memories of Rajasthan.",
     },
   ],
-    includes: [
+
+  includes: [
     "Private Air-Conditioned Vehicle",
     "Professional English Speaking Chauffeur",
     "Private Local Tour Guides",
@@ -181,11 +180,11 @@ This luxury heritage tour perfectly combines history, culture, architecture, loc
   ],
 
   excludes: [
-    "Accommodation",
-    "Monument Entrance Fees",
-    "Camel Safari Charges",
-    "Jeep Safari Charges",
-    "Boat Ride Charges",
+    "Accommodation (optional add-on)",
+    "Monument Entrance Fees (optional add-on)",
+    "Camel Safari Charges (optional add-on)",
+    "Jeep Safari Charges (optional add-on)",
+    "Boat Ride Charges (optional add-on)",
     "Meals & Drinks",
     "Travel Insurance",
     "Personal Expenses",
@@ -193,6 +192,7 @@ This luxury heritage tour perfectly combines history, culture, architecture, loc
   ],
 
   knowBefore: [
+    "Starting price (From $890) covers private car, driver and local guides; hotels, monument tickets and optional activities are extra unless added.",
     "Carry a valid Passport or Government ID.",
     "Wear comfortable walking shoes.",
     "Rajasthan can be very hot during summer.",
@@ -202,7 +202,18 @@ This luxury heritage tour perfectly combines history, culture, architecture, loc
     "Boat rides in Udaipur are optional.",
     "Photography restrictions may apply inside certain monuments.",
   ],
-    faqs: [
+
+  faqs: [
+    {
+      question: "What does the starting price (From $890) include?",
+      answer:
+        "The starting price includes a private air-conditioned vehicle, professional English-speaking chauffeur, private local tour guides, airport and hotel pickup/drop-off, fuel, parking, tolls, state taxes, driver allowance, bottled water and personal tour assistance. Hotels, monument entrance fees, optional activities and meals are not included in the base starting price.",
+    },
+    {
+      question: "Can I add hotels, monument tickets or desert/boat activities after this price?",
+      answer:
+        "Yes. You can add hotel accommodation across any city, desert camp stays, monument entrance tickets, camel or jeep safaris, boat rides and meals as optional extras when requesting your quote.",
+    },
     {
       question: "Is this a private tour?",
       answer:
@@ -214,19 +225,9 @@ This luxury heritage tour perfectly combines history, culture, architecture, loc
         "Absolutely. We can modify destinations, hotels and sightseeing according to your preferences.",
     },
     {
-      question: "Is the desert camp included?",
-      answer:
-        "The overnight desert camp can be included according to the package you choose.",
-    },
-    {
       question: "Which is the best time to visit Rajasthan?",
       answer:
         "October to March offers the most pleasant weather for sightseeing and desert experiences.",
-    },
-    {
-      question: "Can you arrange luxury hotels?",
-      answer:
-        "Yes. We can arrange luxury, premium or boutique heritage hotels throughout Rajasthan.",
     },
   ],
 };

@@ -5,14 +5,14 @@ import { tajMahalSunrise } from "./taj-mahal-sunrise";
 import { sameDayJaipurTourFromDelhi } from "./same-day-jaipur-tour-from-delhi";
 import { sameDayRishikeshTourFromDelhi } from "./same-day-rishikesh-tour-from-delhi";
 import { agraOvernight } from "./agra-overnight-tour";
-import { jaipurOvernightTourFromDelhi } from "./jaipur-overnight-tour-from-delhi";
+import {jaipurOvernightTourFromDelhi as jaipurOvernightTourFromDelhi } from "./jaipur-overnight-tour-from-delhi";
 import { rishikeshOvernightTourFromDelhi } from "./rishikesh-overnight-tour-from-delhi";
 import { sameDayAgraTour } from "./same-day-agra-tour";
 import { jaipurTour } from "./jaipur-tour";
 import { delhiSightseeing } from "./delhi-sightseeing";
 import { fatehpurSikriTour } from "./fatehpur-sikri-tour";
 import { goldenTriangle5DayTour } from "./golden-triangle-5-day-tour";
-import { goldenTriangle3 } from "./golden-triangle-3";
+import { goldenTriangle3DayTour } from "./golden-triangle-3";
 import { goldenTriangleRanthambore } from "./golden-triangle-ranthambore";
 import { goldenTriangleVaranasi } from "./golden-triangle-varanasi";
 import { goldenTriangleRishikesh } from "./golden-triangle-rishikesh";
@@ -31,11 +31,11 @@ export const tours: Record<string, Tour> = {
   jaipurOvernightTourFromDelhi,
   rishikeshOvernightTourFromDelhi,
   sameDayAgraTour,
-  jaipurTour: jaipurTour as unknown as Tour,
+  jaipurTour,
   delhiSightseeing,
   fatehpurSikriTour,
   goldenTriangle5DayTour,
-  goldenTriangle3,
+  goldenTriangle3DayTour,
   goldenTriangleRanthambore,
   goldenTriangleVaranasi,
   goldenTriangleRishikesh,
@@ -45,3 +45,5 @@ export const tours: Record<string, Tour> = {
   orchhaKhajurahoVaranasi,
   centralIndiaHeritageTigerSafari,
 };
+
+export const tourList: Tour[] = Object.values(tours);

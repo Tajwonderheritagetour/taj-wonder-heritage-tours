@@ -6,13 +6,13 @@ export const rishikeshOvernightTourFromDelhi: Tour = {
   title: "Private Rishikesh Overnight Tour from Delhi",
 
   seoTitle:
-    "Private Rishikesh Overnight Tour from Delhi | 2-Day Spiritual Tour",
+    "Rishikesh Overnight Tour from Delhi | From $155 Car & Guide",
 
   seoDescription:
-    "Enjoy a relaxing 2-day private Rishikesh tour from Delhi featuring Laxman Jhula, Ram Jhula, Beatles Ashram, Parmarth Niketan and the famous Ganga Aarti.",
+    "Private 2-day Rishikesh overnight tour from Delhi starting from $155 for AC car, chauffeur & local guide. See Laxman Jhula, Beatles Ashram & Ganga Aarti.",
 
   canonical:
-    "https://www.tajwonderheritagetour.com/tours/rishikesh-overnight-tour-from-delhi",
+    "https://www.tajwonderheritagetours.com/tours/rishikesh-overnight-tour-from-delhi",
 
   keywords: [
     "Rishikesh Overnight Tour",
@@ -23,6 +23,7 @@ export const rishikeshOvernightTourFromDelhi: Tour = {
     "Ganga Aarti Tour",
     "Beatles Ashram",
     "Spiritual Tour India",
+    "Rishikesh Car and Guide Tour",
   ],
 
   image: "/images/tours/rishikesh-overnight-tour-from-delhi.jpg",
@@ -31,12 +32,12 @@ export const rishikeshOvernightTourFromDelhi: Tour = {
 
   location: "Delhi • Rishikesh • Delhi",
 
-  price: "Contact for Best Price",
+  price: "From $155",
 
   featured: true,
 
   shortDescription:
-    "Experience the peaceful atmosphere of Rishikesh on a relaxing private overnight journey from Delhi including Ganga Aarti, Beatles Ashram and the famous suspension bridges.",
+    "Experience the peaceful atmosphere of Rishikesh on a private overnight journey from Delhi starting from $155 for private AC car, chauffeur and local guide—with optional add-ons for hotels, monument tickets and activities.",
 
   gallery: [
     "/images/tours/rishikesh-overnight-tour-from-delhi.jpg",
@@ -55,29 +56,31 @@ export const rishikeshOvernightTourFromDelhi: Tour = {
   reviewCount: 138,
 
   overview: `
-Escape the busy city life and discover the spiritual beauty of Rishikesh on this relaxing overnight journey from Delhi.
+Escape the busy city life and discover the spiritual beauty of Rishikesh on this private overnight journey from Delhi starting from $155 for your private air-conditioned vehicle, professional chauffeur and local guide.
 
 Visit famous suspension bridges, beautiful temples, peaceful ashrams, Beatles Ashram and experience the unforgettable evening Ganga Aarti while enjoying the tranquil atmosphere of the Himalayan foothills.
+
+Because the starting price covers private transport and guide support, you can easily add hotel accommodation, monument/entry tickets or meals according to your travel dates and preferences.
 `,
 
   highlights: [
+    "Starting price covers private AC car, chauffeur & local guide",
+    "Optional add-ons available for hotels & tickets",
     "Private Pickup from Delhi",
-    "Comfortable Air-Conditioned Vehicle",
     "Visit Laxman Jhula",
     "Explore Ram Jhula",
     "Beatles Ashram",
     "Parmarth Niketan",
     "Triveni Ghat",
     "Evening Ganga Aarti",
-    "Overnight Stay",
-    "Professional Local Guide",
-    "Private Tour",
+    "Overnight Stay (optional hotel add-on)",
   ],
-    itinerary: [
+
+  itinerary: [
     {
       title: "Day 1 – Delhi to Rishikesh",
       description:
-        "Your private chauffeur will pick you up from your hotel, airport or preferred location in Delhi before driving comfortably to Rishikesh. Upon arrival meet your local guide and visit Laxman Jhula, Ram Jhula, Parmarth Niketan Ashram and enjoy free time along the Ganges before witnessing the spectacular evening Ganga Aarti.",
+        "Your private chauffeur will pick you up from your hotel, airport or preferred location in Delhi before driving comfortably to Rishikesh. Upon arrival meet your local guide and visit Laxman Jhula, Ram Jhula, Parmarth Niketan Ashram and enjoy free time along the Ganges before witnessing the spectacular evening Ganga Aarti. Overnight in Rishikesh (optional hotel add-on).",
     },
 
     {
@@ -102,8 +105,8 @@ Visit famous suspension bridges, beautiful temples, peaceful ashrams, Beatles As
   ],
 
   excludes: [
-    "Accommodation",
-    "Monument Entrance Fees",
+    "Accommodation (optional add-on)",
+    "Monument Entrance Fees (optional add-on)",
     "Meals & Drinks",
     "Travel Insurance",
     "Personal Expenses",
@@ -111,6 +114,7 @@ Visit famous suspension bridges, beautiful temples, peaceful ashrams, Beatles As
   ],
 
   knowBefore: [
+    "Starting price (From $155) covers private car, driver and local guide; hotel accommodation and monument/entry tickets are extra unless added.",
     "Carry a valid Passport or Government ID.",
     "Wear comfortable walking shoes.",
     "Dress modestly while visiting temples and ashrams.",
@@ -118,16 +122,22 @@ Visit famous suspension bridges, beautiful temples, peaceful ashrams, Beatles As
     "Hotel accommodation can be arranged upon request.",
     "The itinerary can be customized according to your preferences.",
   ],
-    faqs: [
+
+  faqs: [
+    {
+      question: "What does the starting price (From $155) include?",
+      answer:
+        "The starting price includes a private air-conditioned vehicle, professional chauffeur, private local guide, hotel or airport pickup and drop-off, fuel, parking, tolls, state taxes, bottled water and tour assistance. Hotel accommodation, monument entrance fees and meals are not included in the base starting price.",
+    },
+    {
+      question: "Can I add a hotel or monument/entry tickets after this starting price?",
+      answer:
+        "Yes. You can add hotel accommodation for your overnight stay as well as monument/entry tickets or meals as optional extras when requesting your quote.",
+    },
     {
       question: "Is this a private tour?",
       answer:
         "Yes. This is a completely private overnight tour with your own chauffeur, private vehicle and professional local guide.",
-    },
-    {
-      question: "Can you arrange hotel accommodation?",
-      answer:
-        "Yes. We can arrange budget, deluxe or luxury hotels according to your requirements.",
     },
     {
       question: "Can I attend the Ganga Aarti?",

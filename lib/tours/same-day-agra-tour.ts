@@ -6,18 +6,18 @@ export const sameDayAgraTour: Tour = {
   title: "Agra Local Sightseeing Tour",
 
   shortDescription:
-    "Discover Agra's most iconic attractions including the Taj Mahal, Agra Fort, Baby Taj and Mehtab Bagh with a private guide and comfortable local transportation.",
+    "Discover Agra's most iconic attractions including the Taj Mahal, Agra Fort, Baby Taj and Mehtab Bagh starting from ₹3,500 for private AC car, chauffeur and local guide—with optional add-ons for monument tickets and hotels.",
 
   featured: true,
 
   seoTitle:
-    "Agra Local Sightseeing Tour | Taj Mahal, Agra Fort & Baby Taj | Taj Wonder Heritage Tours",
+    "Agra Local Sightseeing Tour from ₹3,500 | Car & Guide",
 
   seoDescription:
-    "Explore the best of Agra on a private local sightseeing tour including the Taj Mahal, Agra Fort, Baby Taj, Mehtab Bagh and comfortable transportation.",
+    "Private 8-hour Agra local sightseeing tour starting from ₹3,500 for AC car, chauffeur & local guide. Visit Taj Mahal, Agra Fort, Baby Taj & Mehtab Bagh; add tickets.",
 
   canonical:
-    "https://www.tajwonderheritagetour.com/tours/agra-local-sightseeing-tour",
+    "https://www.tajwonderheritagetours.com/tours/agra-local-sightseeing-tour",
 
   keywords: [
     "Agra Local Tour",
@@ -27,6 +27,7 @@ export const sameDayAgraTour: Tour = {
     "Baby Taj",
     "Mehtab Bagh",
     "Private Agra Tour",
+    "Agra Car and Guide Tour",
   ],
 
   image: "/images/tours/same-day-agra-tour.jpg",
@@ -50,19 +51,19 @@ export const sameDayAgraTour: Tour = {
 
   reviewCount: 31,
 
-  price: "Contact for Best Price",
-  
+  price: "From ₹3,500",
+
   overview:
-    "Experience the best of Agra with a private local sightseeing tour designed for travelers staying in the city. Visit the magnificent Taj Mahal, explore the historic Agra Fort, admire the beautiful Baby Taj, enjoy peaceful views from Mehtab Bagh and discover Agra's rich Mughal heritage with a professional chauffeur and optional local guide.",
+    "Experience the best of Agra with a private local sightseeing tour starting from ₹3,500 for your private air-conditioned vehicle, professional chauffeur and local guide. Visit the magnificent Taj Mahal, explore the historic Agra Fort, admire the beautiful Baby Taj, and enjoy peaceful views from Mehtab Bagh, with monument entrance tickets, hotels or meals available as optional add-ons.",
 
   highlights: [
+    "Starting price covers private AC car, chauffeur & local guide",
+    "Optional add-ons available for monument tickets & hotels",
     "Visit the Taj Mahal",
     "Explore Agra Fort",
     "Visit Baby Taj (Itimad-ud-Daulah)",
     "Enjoy Mehtab Bagh",
-    "Private Air-Conditioned Vehicle",
     "Pickup & Drop within Agra",
-    "Professional Chauffeur",
     "Flexible Departure Time",
     "Bottled Drinking Water",
   ],
@@ -76,7 +77,7 @@ export const sameDayAgraTour: Tour = {
     {
       title: "Visit the Taj Mahal",
       description:
-        "Explore the breathtaking Taj Mahal and learn about its fascinating history while enjoying plenty of time for photography.",
+        "Explore the breathtaking Taj Mahal with your local guide and learn about its fascinating history while enjoying time for photography.",
     },
     {
       title: "Explore Agra Fort",
@@ -108,6 +109,7 @@ export const sameDayAgraTour: Tour = {
   includes: [
     "Private Air-Conditioned Vehicle",
     "Professional Chauffeur",
+    "Local Sightseeing Guide",
     "Pickup & Drop within Agra",
     "Fuel Charges",
     "Parking Charges",
@@ -117,14 +119,15 @@ export const sameDayAgraTour: Tour = {
   ],
 
   excludes: [
-    "Monument Entrance Tickets",
-    "Professional Tour Guide (Available on Request)",
+    "Monument Entrance Tickets (optional add-on)",
+    "Hotel Accommodation (optional add-on)",
     "Meals & Drinks",
     "Personal Expenses",
     "Tips & Gratuities",
   ],
 
   knowBefore: [
+    "Starting price (From ₹3,500) covers car, driver and local guide; monument tickets and hotels are extra unless added.",
     "Carry a valid passport or photo ID.",
     "The Taj Mahal remains closed every Friday.",
     "Wear comfortable walking shoes.",
@@ -134,9 +137,19 @@ export const sameDayAgraTour: Tour = {
 
   faqs: [
     {
+      question: "What does the starting price (From ₹3,500) cover?",
+      answer:
+        "It covers your private air-conditioned vehicle, professional chauffeur, local sightseeing guide, pickup and drop-off within Agra, fuel, tolls, parking, state taxes and bottled water. Monument entrance tickets, hotels and meals are not included in the base starting price.",
+    },
+    {
+      question: "Can I add monument tickets or a hotel after this price?",
+      answer:
+        "Yes. You can add monument entrance tickets and hotel accommodation as optional extras when you request your quote.",
+    },
+    {
       question: "Is this a private tour?",
       answer:
-        "Yes. This is a completely private sightseeing tour with your own vehicle and chauffeur.",
+        "Yes. This is a completely private sightseeing tour with your own vehicle, chauffeur and local guide.",
     },
     {
       question: "Can I customize the itinerary?",
@@ -147,11 +160,6 @@ export const sameDayAgraTour: Tour = {
       question: "Where do you provide pickup?",
       answer:
         "We provide pickup and drop-off from hotels, Agra Cantt Railway Station and any preferred location within Agra city.",
-    },
-    {
-      question: "Is a professional guide included?",
-      answer:
-        "A licensed local guide can be arranged on request for an additional charge.",
     },
   ],
 };

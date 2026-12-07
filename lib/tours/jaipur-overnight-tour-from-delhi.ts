@@ -3,147 +3,148 @@ import { Tour } from "./types";
 export const jaipurOvernightTourFromDelhi: Tour = {
   slug: "jaipur-overnight-tour-from-delhi",
 
-  title: "Private Jaipur Overnight Tour from Delhi",
-
-  seoTitle:
-    "Private Jaipur Overnight Tour from Delhi | 2-Day Jaipur Heritage Tour",
-
-  seoDescription:
-    "Experience the royal city of Jaipur on a private 2-day overnight tour from Delhi. Visit Amber Fort, Hawa Mahal, City Palace, Jantar Mantar and explore the colorful Pink City at a relaxed pace.",
-
-  canonical:
-    "https://www.tajwonderheritagetour.com/tours/jaipur-overnight-tour-from-delhi",
-
-  keywords: [
-    "Jaipur Overnight Tour",
-    "Jaipur Tour from Delhi",
-    "2 Day Jaipur Tour",
-    "Amber Fort Tour",
-    "Private Jaipur Tour",
-    "Delhi Jaipur Tour",
-    "Pink City Tour",
-    "Jaipur Heritage Tour",
-  ],
-
-  image: "/images/tours/jaipur-overnight-tour-from-delhi.jpg",
-
-  duration: "2 Days",
-
-  location: "Delhi • Jaipur • Delhi",
-
-  price: "Contact for Best Price",
+  title: "Jaipur Full-Day Private Sightseeing Tour",
 
   featured: true,
 
   shortDescription:
-    "Discover Jaipur's magnificent forts, palaces and colorful markets on a relaxing 2-day private overnight tour from Delhi.",
+    "Explore the Pink City of Jaipur starting from $45 for private AC car, chauffeur and local guide—covering Amber Fort, Hawa Mahal, City Palace, Jantar Mantar and Jal Mahal, with optional add-ons for monument tickets and hotels.",
+
+  seoTitle:
+    "Jaipur Full-Day Private Tour | From $45 Car & Guide",
+
+  seoDescription:
+    "Private full-day Jaipur sightseeing tour starting from $45 for AC car, chauffeur & local guide. Visit Amber Fort, Hawa Mahal & City Palace; add tickets & extras.",
+
+  canonical:
+    "https://www.tajwonderheritagetours.com/tours/jaipur-full-day-tour",
+
+  keywords: [
+    "Jaipur Tour",
+    "Pink City Tour",
+    "Amber Fort Tour",
+    "Jaipur Sightseeing",
+    "Private Jaipur Tour",
+    "Jaipur Car and Guide Tour",
+  ],
+
+  image: "/images/tours/jaipur.webp",
 
   gallery: [
-    "/images/tours/jaipur-overnight-tour-from-delhi.jpg",
-    "/images/destinations/amber-fort.jpg",
-    "/images/destinations/hawa-mahal.jpg",
-    "/images/destinations/city-palace.jpg",
+    "/images/tours/jaipur.webp",
     "/images/destinations/jaipur.webp",
   ],
 
+  duration: "1 Day",
+
+  location: "Jaipur",
+
   language: "English",
 
-  tourType: "Private Overnight Tour",
+  tourType: "City Tour",
 
   rating: 4.9,
 
-  reviewCount: 146,
+  reviewCount: 124,
 
-  overview: `
-Experience the royal charm of Jaipur on this private overnight journey from Delhi. Explore magnificent forts, beautiful palaces, UNESCO World Heritage Sites and colorful bazaars while enjoying enough time to experience the Pink City's culture without rushing.
+  price: "From $45",
 
-Travel comfortably with your private chauffeur and experienced local guides for a memorable Rajasthan experience.
-`,
+  overview:
+    "Explore the Pink City of Jaipur starting from $45 for your private air-conditioned vehicle, professional chauffeur and local sightseeing guide. Visit Amber Fort, Hawa Mahal, City Palace, Jantar Mantar and Jal Mahal, with optional add-ons available for monument entrance tickets, hotel stays and meals.",
 
   highlights: [
-    "Private Pickup from Delhi",
-    "Amber Fort",
-    "Jal Mahal",
-    "Hawa Mahal",
-    "City Palace",
-    "Jantar Mantar",
-    "Patrika Gate",
-    "Albert Hall Museum",
-    "Colorful Local Markets",
-    "Overnight Stay in Jaipur",
-    "Private Chauffeur",
-    "Professional Local Guide",
+    "Starting price covers private AC car, chauffeur & local guide",
+    "Optional add-ons available for monument tickets & hotels",
+    "Visit the magnificent Amber Fort",
+    "Photo stop at Jal Mahal",
+    "Explore the City Palace",
+    "Visit Jantar Mantar Observatory",
+    "Photo stop at Hawa Mahal",
+    "Hotel Pickup & Drop",
   ],
-    itinerary: [
-    {
-      title: "Day 1 – Delhi to Jaipur",
-      description:
-        "Your private chauffeur will pick you up from your hotel, airport or preferred location in Delhi. Drive comfortably to Jaipur via the Delhi–Mumbai Expressway. Upon arrival, meet your local guide and visit Amber Fort, Jal Mahal, Hawa Mahal and explore Jaipur's colorful local markets before checking into your hotel.",
-    },
 
+  itinerary: [
     {
-      title: "Day 2 – Jaipur Sightseeing & Return to Delhi",
+      title: "Morning Pickup",
       description:
-        "After breakfast, visit the magnificent City Palace, the UNESCO World Heritage Site of Jantar Mantar, Albert Hall Museum (outside view or optional visit) and the beautiful Patrika Gate. Later begin your comfortable drive back to Delhi with hotel or airport drop-off.",
+        "Pickup from your Jaipur hotel or preferred location by your private chauffeur.",
+    },
+    {
+      title: "Amber Fort",
+      description:
+        "Explore the majestic Amber Fort with your private guide and enjoy panoramic views.",
+    },
+    {
+      title: "Jal Mahal",
+      description:
+        "Photo stop at the beautiful Water Palace located in the middle of Man Sagar Lake.",
+    },
+    {
+      title: "City Palace & Jantar Mantar",
+      description:
+        "Visit Jaipur's royal palace complex and the UNESCO-listed astronomical observatory.",
+    },
+    {
+      title: "Hawa Mahal & Local Market",
+      description:
+        "Stop at the iconic Palace of Winds before exploring Jaipur's colorful local bazaars.",
     },
   ],
 
   includes: [
     "Private Air-Conditioned Vehicle",
-    "Professional English Speaking Chauffeur",
-    "Private Local Tour Guide",
+    "Professional Chauffeur",
+    "Private Local Guide",
     "Hotel Pickup & Drop",
-    "Airport Pickup & Drop",
-    "Bottled Drinking Water",
     "Fuel Charges",
     "Parking Charges",
-    "All Toll Taxes",
-    "State Taxes",
-    "Personal Tour Assistance",
+    "Toll Taxes",
+    "Bottled Drinking Water",
   ],
 
   excludes: [
-    "Accommodation",
-    "Monument Entrance Fees",
+    "Monument Entrance Fees (optional add-on)",
+    "Hotel Accommodation (optional add-on)",
     "Meals & Drinks",
-    "Travel Insurance",
     "Personal Expenses",
+    "Travel Insurance",
     "Tips & Gratuities",
   ],
 
   knowBefore: [
-    "Carry a valid Passport or Government ID.",
-    "Comfortable walking shoes are recommended.",
-    "Bring sunscreen, sunglasses and a hat during summer.",
-    "Hotel accommodation can be arranged upon request.",
-    "Monument tickets are payable directly at the attractions.",
-    "The itinerary can be customized according to your preferences.",
+    "Starting price (From $45) covers private car, driver and local guide; monument tickets and hotels are extra unless added.",
+    "Wear comfortable walking shoes.",
+    "Carry your passport or valid ID.",
+    "Bring sunscreen and sunglasses.",
+    "Monuments may have security checks.",
+    "Photography fees may apply at some attractions.",
   ],
-    faqs: [
+
+  faqs: [
+    {
+      question: "What does the starting price (From $45) include?",
+      answer:
+        "It covers your private air-conditioned vehicle, professional chauffeur, private local guide, hotel pickup and drop-off, fuel, parking, tolls and bottled water. Monument entrance fees, hotels and meals are not included in the base starting price.",
+    },
+    {
+      question: "Can I add monument tickets or a hotel after this price?",
+      answer:
+        "Yes. You can add monument entrance tickets, hotel accommodation or meals as optional extras when requesting your quote.",
+    },
     {
       question: "Is this a private tour?",
       answer:
-        "Yes. This is a completely private overnight tour with your own chauffeur, vehicle and professional local guide.",
-    },
-    {
-      question: "Can you arrange hotel accommodation?",
-      answer:
-        "Yes. We can arrange budget, premium, heritage or luxury hotels according to your requirements.",
+        "Yes, this is a completely private sightseeing experience with your own guide and chauffeur.",
     },
     {
       question: "Can I customize the itinerary?",
       answer:
-        "Absolutely. Additional attractions and shopping stops can be added according to your interests.",
+        "Absolutely. The itinerary can be adjusted according to your interests and available time.",
     },
     {
-      question: "How long is the drive from Delhi to Jaipur?",
+      question: "Does the tour include hotel pickup?",
       answer:
-        "The drive usually takes around 4.5 to 5 hours depending on traffic conditions.",
-    },
-    {
-      question: "Do you provide airport pickup?",
-      answer:
-        "Yes. Pickup and drop-off are available from Delhi Airport, hotels, railway stations or any preferred location.",
+        "Yes, pickup and drop-off from Jaipur hotels is included.",
     },
   ],
 };

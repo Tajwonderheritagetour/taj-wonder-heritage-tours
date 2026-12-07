@@ -9,10 +9,10 @@ export default function Tours() {
     tours.sameDayTajMahal,
     tours.tajMahalSunrise,
     tours.agraOvernight,
-    tours.goldenTriangle3,
+    tours.goldenTriangle3DayTour,
     tours.goldenTriangle5DayTour,
     tours.goldenTriangleRanthambore,
-  ];
+  ].filter(Boolean);
 
   return (
     <section
@@ -60,7 +60,7 @@ export default function Tours() {
               fontWeight: 800,
             }}
           >
-            Discover India's Most Popular Tours
+            Discover India&apos;s Most Popular Tours
           </h2>
 
           <p

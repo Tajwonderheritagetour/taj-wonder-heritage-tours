@@ -6,13 +6,13 @@ export const sameDayRishikeshTourFromDelhi: Tour = {
   title: "Private Same Day Rishikesh Tour from Delhi",
 
   seoTitle:
-    "Private Same Day Rishikesh Tour from Delhi | Ganga Aarti, Laxman Jhula & Ram Jhula",
+    "Same Day Rishikesh Tour from Delhi | From $105 Car & Guide",
 
   seoDescription:
-    "Enjoy a private same day Rishikesh tour from Delhi featuring Laxman Jhula, Ram Jhula, Triveni Ghat, Parmarth Niketan and the famous Ganga Aarti ceremony.",
+    "Private same-day Rishikesh tour from Delhi starting from $105 for AC car, chauffeur & local guide. See Laxman Jhula, Ram Jhula & Ganga Aarti; add tickets.",
 
   canonical:
-    "https://www.tajwonderheritagetour.com/tours/same-day-rishikesh-tour-from-delhi",
+    "https://www.tajwonderheritagetours.com/tours/same-day-rishikesh-tour-from-delhi",
 
   keywords: [
     "Same Day Rishikesh Tour",
@@ -23,6 +23,7 @@ export const sameDayRishikeshTourFromDelhi: Tour = {
     "Laxman Jhula Tour",
     "Ram Jhula Tour",
     "One Day Rishikesh Tour",
+    "Rishikesh Car and Guide Tour",
   ],
 
   image: "/images/tours/same-day-rishikesh-tour-from-delhi.jpg",
@@ -31,12 +32,12 @@ export const sameDayRishikeshTourFromDelhi: Tour = {
 
   location: "Delhi • Rishikesh • Delhi",
 
-  price: "Contact for Best Price",
+  price: "From $105",
 
   featured: true,
 
   shortDescription:
-    "Experience the spiritual beauty of Rishikesh on a private same day tour from Delhi including Laxman Jhula, Ram Jhula, Triveni Ghat and the mesmerizing Ganga Aarti.",
+    "Experience the spiritual beauty of Rishikesh on a private same-day tour from Delhi starting from $105 for private AC car, chauffeur and local guide—covering Laxman Jhula, Ram Jhula, Triveni Ghat and the Ganga Aarti, with optional add-ons for tickets and hotels.",
 
   gallery: [
     "/images/tours/same-day-rishikesh-tour-from-delhi.jpg",
@@ -55,26 +56,26 @@ export const sameDayRishikeshTourFromDelhi: Tour = {
   reviewCount: 168,
 
   overview: `
-Escape the busy streets of Delhi and discover the peaceful spiritual atmosphere of Rishikesh, known as the Yoga Capital of the World.
+Escape the busy streets of Delhi and discover the peaceful spiritual atmosphere of Rishikesh, known as the Yoga Capital of the World, starting from $105 for your private air-conditioned vehicle, professional chauffeur and local guide.
 
 Visit famous suspension bridges, ancient temples, beautiful river ghats and experience the unforgettable Ganga Aarti ceremony before returning comfortably to Delhi the same evening.
 
-Perfect for travelers seeking spirituality, nature and Himalayan beauty in a single day.
+Because the starting price covers private transport and guide support, you can easily add monument/entry tickets, optional hotel stays or meals according to your travel dates and preferences.
 `,
 
   highlights: [
+    "Starting price covers private AC car, chauffeur & local guide",
+    "Optional add-ons available for tickets & hotels",
     "Private Pickup from Delhi",
-    "Comfortable Air-Conditioned Vehicle",
     "Visit Laxman Jhula",
     "Explore Ram Jhula",
     "Parmarth Niketan Ashram",
     "Triveni Ghat",
     "Ganga Aarti Ceremony",
-    "Professional Local Guide",
-    "Private Tour",
     "Return to Delhi Same Day",
   ],
-    itinerary: [
+
+  itinerary: [
     {
       title: "05:00 AM – Pickup from Delhi",
       description:
@@ -145,7 +146,8 @@ Perfect for travelers seeking spirituality, nature and Himalayan beauty in a sin
   ],
 
   excludes: [
-    "Monument Entrance Fees",
+    "Monument Entrance Fees (optional add-on)",
+    "Hotel Accommodation (optional add-on)",
     "Lunch & Drinks",
     "Personal Expenses",
     "Travel Insurance",
@@ -153,6 +155,7 @@ Perfect for travelers seeking spirituality, nature and Himalayan beauty in a sin
   ],
 
   knowBefore: [
+    "Starting price (From $105) covers private car, driver and local guide; monument/entry tickets and hotels are extra unless added.",
     "Carry a valid Passport or Government ID.",
     "Wear comfortable walking shoes.",
     "Dress modestly while visiting temples and ashrams.",
@@ -160,7 +163,18 @@ Perfect for travelers seeking spirituality, nature and Himalayan beauty in a sin
     "Photography restrictions may apply in certain religious places.",
     "Tour timing may vary depending on traffic conditions.",
   ],
-    faqs: [
+
+  faqs: [
+    {
+      question: "What does the starting price (From $105) include?",
+      answer:
+        "The starting price includes a private air-conditioned vehicle, professional chauffeur, private local guide, hotel or airport pickup and drop-off, fuel, parking, tolls, state taxes, bottled water and tour assistance. Monument entrance fees, hotels and meals are not included in the base starting price.",
+    },
+    {
+      question: "Can I add monument/entry tickets or a hotel after this starting price?",
+      answer:
+        "Yes. You can add any applicable monument/entry tickets as well as optional hotel stays or meals when requesting your quote.",
+    },
     {
       question: "Is this a private tour?",
       answer:

@@ -6,13 +6,13 @@ export const orchhaKhajurahoVaranasi: Tour = {
   title: "8-Day Orchha, Khajuraho & Varanasi Tour from Delhi",
 
   seoTitle:
-    "8-Day Orchha, Khajuraho & Varanasi Tour from Delhi | Private Heritage Tour",
+    "8-Day Orchha, Khajuraho & Varanasi Tour | From $560 Car & Guide",
 
   seoDescription:
-    "Discover India's magnificent heritage on this 8-day private tour covering Delhi, Agra, Orchha, Khajuraho and Varanasi with luxury transportation, expert local guides and unforgettable cultural experiences.",
+    "Private 8-day tour from Delhi starting from $560 for AC car, chauffeur & local guides. Visit Agra, Orchha, Khajuraho & Varanasi; add hotels, tickets & flights.",
 
   canonical:
-    "https://www.tajwonderheritagetour.com/tours/orchha-khajuraho-varanasi-tour",
+    "https://www.tajwonderheritagetours.com/tours/orchha-khajuraho-varanasi-tour",
 
   keywords: [
     "Orchha Tour",
@@ -23,6 +23,7 @@ export const orchhaKhajurahoVaranasi: Tour = {
     "Khajuraho Temple Tour",
     "Central India Tour",
     "Luxury India Tour",
+    "Orchha Khajuraho Varanasi Car and Guide Tour",
   ],
 
   image: "/images/tours/orchha-khajuraho-varanasi.jpg",
@@ -31,12 +32,12 @@ export const orchhaKhajurahoVaranasi: Tour = {
 
   location: "Delhi • Agra • Orchha • Khajuraho • Varanasi",
 
-  price: "Contact for Best Price",
+  price: "From $560",
 
   featured: true,
 
   shortDescription:
-    "Experience India's architectural wonders and spiritual traditions on this luxury 8-day private tour covering Delhi, Agra, Orchha, Khajuraho and Varanasi.",
+    "Experience India's architectural wonders and spiritual traditions on an 8-day private tour starting from $560 for private AC car, chauffeur and local guides—covering Delhi, Agra, Orchha, Khajuraho and Varanasi, with optional add-ons for hotels, monument tickets and flights.",
 
   gallery: [
     "/images/tours/orchha-khajuraho-varanasi.jpg",
@@ -56,31 +57,32 @@ export const orchhaKhajurahoVaranasi: Tour = {
   reviewCount: 186,
 
   overview: `
-Explore some of India's most fascinating cultural treasures on this carefully designed 8-Day Orchha, Khajuraho & Varanasi Tour from Delhi.
+Explore some of India's most fascinating cultural treasures on this carefully designed 8-Day Orchha, Khajuraho & Varanasi Tour from Delhi, starting from $560 for your private air-conditioned vehicle, experienced chauffeur and local sightseeing guides.
 
 Discover the historical landmarks of Delhi, witness the timeless beauty of the Taj Mahal, admire the royal palaces of Orchha, explore the UNESCO-listed temples of Khajuraho, and experience the spiritual atmosphere of Varanasi along the sacred River Ganges.
 
-Travel in complete comfort with your private chauffeur, experienced local guides and flexible itinerary while enjoying India's remarkable architecture, history and spirituality.
+Because the starting price covers private transport and guide support, you can easily add hotel stays, monument entrance tickets, domestic flights or train tickets, boat rides and meals according to your travel dates and preferences.
 `,
 
   highlights: [
+    "Starting price covers private AC car, chauffeur & local guides",
+    "Optional add-ons available for hotels, tickets & flights",
     "Visit the Taj Mahal at Sunrise",
     "Explore Agra Fort",
     "Discover Orchha Fort Complex",
     "Visit Raja Mahal & Jahangir Mahal",
     "Explore UNESCO Khajuraho Temples",
     "Evening Ganga Aarti Ceremony",
-    "Sunrise Boat Ride on River Ganges",
+    "Sunrise Boat Ride on River Ganges (optional add-on)",
     "Visit Sarnath",
-    "Private Luxury Vehicle",
-    "Professional Local Guides",
     "Flexible Private Tour",
   ],
-    itinerary: [
+
+  itinerary: [
     {
       title: "Day 1 – Arrival in Delhi & Sightseeing",
       description:
-        "Meet your private chauffeur at Delhi Airport or your hotel. Explore India's capital by visiting India Gate, Rashtrapati Bhavan, Humayun's Tomb, Lotus Temple and Qutub Minar. Enjoy an optional Rickshaw Ride through Old Delhi before your overnight stay.",
+        "Meet your private chauffeur at Delhi Airport or your hotel. Explore India's capital by visiting India Gate, Rashtrapati Bhavan, Humayun's Tomb, Lotus Temple and Qutub Minar. Enjoy an optional Rickshaw Ride through Old Delhi before your overnight stay (optional hotel add-on).",
     },
 
     {
@@ -98,7 +100,7 @@ Travel in complete comfort with your private chauffeur, experienced local guides
     {
       title: "Day 4 – Orchha Sightseeing & Khajuraho",
       description:
-        "Explore Jahangir Mahal, Raja Mahal, Chaturbhuj Temple and Ram Raja Temple. Later continue to Khajuraho for overnight stay.",
+        "Explore Jahangir Mahal, Raja Mahal, Chaturbhuj Temple and Ram Raja Temple. Later continue to Khajuraho for overnight stay (optional hotel add-on).",
     },
 
     {
@@ -110,13 +112,13 @@ Travel in complete comfort with your private chauffeur, experienced local guides
     {
       title: "Day 6 – Khajuraho to Varanasi",
       description:
-        "Travel to Varanasi by flight or train (according to your package). In the evening witness the spectacular Ganga Aarti ceremony at Dashashwamedh Ghat.",
+        "Travel to Varanasi by flight or train (optional add-on). In the evening witness the spectacular Ganga Aarti ceremony at Dashashwamedh Ghat.",
     },
 
     {
       title: "Day 7 – Sunrise Boat Ride & Sarnath",
       description:
-        "Enjoy an unforgettable sunrise boat ride on the sacred River Ganges. Later visit Sarnath where Lord Buddha delivered his first sermon. Evening free for local exploration.",
+        "Enjoy an optional sunrise boat ride on the sacred River Ganges. Later visit Sarnath where Lord Buddha delivered his first sermon. Evening free for local exploration.",
     },
 
     {
@@ -141,9 +143,10 @@ Travel in complete comfort with your private chauffeur, experienced local guides
   ],
 
   excludes: [
-    "Accommodation",
-    "Monument Entrance Fees",
-    "Domestic Flights / Train Tickets unless requested",
+    "Accommodation (optional add-on)",
+    "Monument Entrance Fees (optional add-on)",
+    "Domestic Flights / Train Tickets (optional add-on)",
+    "Boat Ride Charges (optional add-on)",
     "Meals & Drinks",
     "Travel Insurance",
     "Personal Expenses",
@@ -151,6 +154,7 @@ Travel in complete comfort with your private chauffeur, experienced local guides
   ],
 
   knowBefore: [
+    "Starting price (From $560) covers private car, driver and local guides; hotels, monument tickets, flights/trains and optional activities are extra unless added.",
     "Carry a valid Passport or Government ID.",
     "The Taj Mahal remains closed every Friday.",
     "Comfortable walking shoes are recommended.",
@@ -159,7 +163,18 @@ Travel in complete comfort with your private chauffeur, experienced local guides
     "Photography restrictions may apply at certain monuments.",
     "Domestic transport can be customized according to your preference.",
   ],
-    faqs: [
+
+  faqs: [
+    {
+      question: "What does the starting price (From $560) include?",
+      answer:
+        "The starting price includes a private air-conditioned vehicle, professional English-speaking chauffeur, private local tour guides, airport and hotel pickup/drop-off, fuel, parking, tolls, state taxes, bottled water and personal tour assistance. Hotels, monument entrance fees, domestic flights/trains, boat rides and meals are not included in the base starting price.",
+    },
+    {
+      question: "Can I add hotels, monument tickets or flights/trains after this price?",
+      answer:
+        "Yes. You can add hotel accommodation, monument entrance tickets, domestic flights or train tickets, boat rides and meals as optional extras when requesting your quote.",
+    },
     {
       question: "Is this a private tour?",
       answer:
@@ -173,17 +188,12 @@ Travel in complete comfort with your private chauffeur, experienced local guides
     {
       question: "Are flights or train tickets included?",
       answer:
-        "Flights or train tickets between Khajuraho and Varanasi can be arranged upon request but are not included unless mentioned in your booking.",
+        "Flights or train tickets between Khajuraho and Varanasi can be arranged as optional add-ons but are not included in the base starting price.",
     },
     {
       question: "What is the best time to take this tour?",
       answer:
         "October to March is the best season, offering pleasant weather for sightseeing, temple visits and the sunrise boat ride in Varanasi.",
-    },
-    {
-      question: "Is the Ganga Boat Ride included?",
-      answer:
-        "Yes, the sunrise boat ride on the River Ganges can be included according to your selected package.",
     },
   ],
 };
