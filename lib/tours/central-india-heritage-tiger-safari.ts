@@ -1,7 +1,7 @@
 import { Tour } from "./types";
 
 export const centralIndiaHeritageTigerSafari: Tour = {
-  slug: "central-india-heritage-tiger-safari-tour",
+ slug: "central-india-heritage-tiger-safari-tour",
 
   title: "12-Day Central India Heritage & Tiger Safari Tour",
 

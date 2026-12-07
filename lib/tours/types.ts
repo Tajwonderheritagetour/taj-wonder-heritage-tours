@@ -20,7 +20,7 @@ export interface Tour {
   rating: number;
   reviewCount: number;
 
-  price: string;
+  price?: string;
 
   overview: string;
 

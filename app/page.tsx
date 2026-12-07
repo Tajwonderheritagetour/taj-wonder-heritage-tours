@@ -1,3 +1,6 @@
+"use client";
+
+import React, { useState } from "react";
 import FeaturedTours from "@/components/Home/FeaturedTours";
 import Hero from "@/components/Hero";
 import TrustBar from "@/components/TrustBar";
@@ -12,9 +15,27 @@ import Tripadvisor from "@/components/Tripadvisor";
 import Link from "next/link";
 
 export default function Home() {
+  const [quickName, setQuickName] = useState("");
+  const [quickTour, setQuickTour] = useState("5-Day Golden Triangle Tour");
+  const [quickDate, setQuickDate] = useState("");
+  const [quickGuests, setQuickGuests] = useState("2 Adults");
+
+  const handleQuickWhatsApp = (e: React.FormEvent) => {
+    e.preventDefault();
+    const phone = "917830716981";
+    const message = `Hi Taj Wonder Heritage Tours! My name is ${
+      quickName || "a traveler"
+    }.\nI'd like a free custom quote for:\n• Tour: ${quickTour}\n• Travel Date: ${
+      quickDate || "Flexible"
+    }\n• Guests: ${quickGuests}`;
+    window.open(
+      `https://wa.me/${phone}?text=${encodeURIComponent(message)}`,
+      "_blank"
+    );
+  };
+
   return (
     <main>
-
       {/* Hero */}
       <Hero />
 
@@ -28,9 +49,160 @@ export default function Home() {
       <TrustBar />
 
       {/* =========================
+          Instant Trip Planner & Quote Bar
+      ========================== */}
+      <section
+        style={{
+          padding: "55px 20px",
+          background: "#08142d",
+          color: "#ffffff",
+        }}
+      >
+        <div
+          style={{
+            maxWidth: "1150px",
+            margin: "0 auto",
+            textAlign: "center",
+          }}
+        >
+          <span
+            style={{
+              color: "#d4af37",
+              fontWeight: 700,
+              letterSpacing: "2.5px",
+              textTransform: "uppercase",
+              fontSize: "13px",
+            }}
+          >
+            Fast 2-Hour Custom Quote • No Hidden Fees
+          </span>
+          <h2
+            style={{
+              fontSize: "34px",
+              marginTop: "10px",
+              marginBottom: "8px",
+            }}
+          >
+            Plan Your Custom Golden Triangle or Taj Mahal Tour
+          </h2>
+          <p
+            style={{
+              color: "#d7d7d7",
+              fontSize: "16px",
+              marginBottom: "28px",
+            }}
+          >
+            Choose private car + guide only, or an all-inclusive package with
+            handpicked 3★, 4★, or 5★ hotels.
+          </p>
+
+          <form
+            onSubmit={handleQuickWhatsApp}
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))",
+              gap: "12px",
+              background: "rgba(255,255,255,0.06)",
+              padding: "20px",
+              borderRadius: "16px",
+              border: "1px solid rgba(212, 175, 55, 0.3)",
+            }}
+          >
+            <input
+              type="text"
+              placeholder="Your Name *"
+              value={quickName}
+              onChange={(e) => setQuickName(e.target.value)}
+              required
+              style={{
+                padding: "13px 14px",
+                borderRadius: "8px",
+                border: "none",
+                fontSize: "15px",
+                color: "#08142d",
+              }}
+            />
+
+            <select
+              value={quickTour}
+              onChange={(e) => setQuickTour(e.target.value)}
+              style={{
+                padding: "13px 14px",
+                borderRadius: "8px",
+                border: "none",
+                fontSize: "15px",
+                color: "#08142d",
+              }}
+            >
+              <option value="3-Day Golden Triangle Tour">
+                3-Day Golden Triangle Tour
+              </option>
+              <option value="5-Day Golden Triangle Tour">
+                5-Day Golden Triangle Tour
+              </option>
+              <option value="Golden Triangle with Ranthambore">
+                Golden Triangle + Ranthambore Safari
+              </option>
+              <option value="Same Day Taj Mahal Tour from Delhi">
+                Same Day Taj Mahal Tour
+              </option>
+              <option value="Custom Rajasthan / India Tour">
+                Custom Rajasthan / India Tour
+              </option>
+            </select>
+
+            <input
+              type="date"
+              value={quickDate}
+              onChange={(e) => setQuickDate(e.target.value)}
+              style={{
+                padding: "13px 14px",
+                borderRadius: "8px",
+                border: "none",
+                fontSize: "15px",
+                color: "#08142d",
+              }}
+            />
+
+            <select
+              value={quickGuests}
+              onChange={(e) => setQuickGuests(e.target.value)}
+              style={{
+                padding: "13px 14px",
+                borderRadius: "8px",
+                border: "none",
+                fontSize: "15px",
+                color: "#08142d",
+              }}
+            >
+              <option value="2 Adults">2 Adults</option>
+              <option value="1 Solo Traveler">1 Solo Traveler</option>
+              <option value="3-4 Guests">3–4 Guests</option>
+              <option value="5+ Family / Group">5+ Family / Group</option>
+            </select>
+
+            <button
+              type="submit"
+              style={{
+                background: "#25D366",
+                color: "#ffffff",
+                border: "none",
+                borderRadius: "8px",
+                padding: "13px 18px",
+                fontWeight: 700,
+                fontSize: "15px",
+                cursor: "pointer",
+              }}
+            >
+              Get Quote on WhatsApp
+            </button>
+          </form>
+        </div>
+      </section>
+
+      {/* =========================
           About Taj Wonder Heritage Tours
       ========================== */}
-
       <section
         style={{
           padding: "90px 20px",
@@ -52,7 +224,7 @@ export default function Home() {
               textTransform: "uppercase",
             }}
           >
-            Private India Tours
+            Agra-Based Private India Tour Specialists
           </span>
 
           <h2
@@ -75,17 +247,25 @@ export default function Home() {
               color: "#555",
             }}
           >
-            Welcome to <strong>Taj Wonder Heritage Tours</strong>, your trusted
-            travel partner for unforgettable private India tours. We specialize
-            in luxury travel experiences across India's most iconic destinations,
-            including the Taj Mahal, Agra, Delhi, Jaipur, Rajasthan and many
-            more.
-
-            Whether you're planning a romantic getaway, a family vacation,
-            a cultural holiday or a luxury journey through India, our expert
-            team ensures every detail is carefully arranged.
-
-            Explore our{" "}
+            Welcome to <strong>Taj Wonder Heritage Tours</strong>. Based in
+            Tajganj, Agra and backed by a local team with over{" "}
+            <strong>10+ years of guiding and chauffeur experience</strong>{" "}
+            across Delhi, Agra, and Jaipur, we specialize in stress-free,
+            100% private tours without big-agency markups.
+            <br />
+            <br />
+            Whether you want a classic{" "}
+            <Link
+              href="/tours/golden-triangle-3-day-tour"
+              style={{
+                color: "#d4af37",
+                fontWeight: 700,
+                textDecoration: "none",
+              }}
+            >
+              3-Day Golden Triangle Tour
+            </Link>
+            , a relaxed{" "}
             <Link
               href="/tours/golden-triangle-5-day-tour"
               style={{
@@ -94,9 +274,9 @@ export default function Home() {
                 textDecoration: "none",
               }}
             >
-              Golden Triangle Tour
+              5-Day Golden Triangle Tour
             </Link>
-            {" "}or experience our{" "}
+            , or a{" "}
             <Link
               href="/tours/same-day-taj-mahal-tour"
               style={{
@@ -107,8 +287,8 @@ export default function Home() {
             >
               Same Day Taj Mahal Tour
             </Link>
-            {" "}with professional chauffeurs, licensed local guides and
-            comfortable air-conditioned vehicles.
+            , you travel in a sanitized, modern AC car with a uniformed
+            chauffeur and government-approved local guides.
           </p>
 
           <div
@@ -126,10 +306,10 @@ export default function Home() {
                 borderRadius: "15px",
               }}
             >
-              <h3>Private Tours</h3>
+              <h3>100% Private Tours</h3>
               <p>
-                Every itinerary is completely private and personalized to your
-                interests.
+                No shared buses or rushed schedules—every itinerary is tailored
+                to your pace and flight times.
               </p>
             </div>
 
@@ -140,10 +320,10 @@ export default function Home() {
                 borderRadius: "15px",
               }}
             >
-              <h3>Luxury Vehicles</h3>
+              <h3>Modern AC Fleet</h3>
               <p>
-                Modern air-conditioned vehicles driven by experienced
-                professional chauffeurs.
+                Well-maintained Dzire, Kia Carens, and Innova Crysta vehicles
+                driven by experienced chauffeurs.
               </p>
             </div>
 
@@ -154,10 +334,10 @@ export default function Home() {
                 borderRadius: "15px",
               }}
             >
-              <h3>Local Guides</h3>
+              <h3>Licensed Local Guides</h3>
               <p>
-                Licensed local guides helping you discover India's rich history,
-                culture and heritage.
+                Skip long ticket lines and uncover the real history of the Taj
+                Mahal, Agra Fort, and Amber Fort.
               </p>
             </div>
 
@@ -168,10 +348,10 @@ export default function Home() {
                 borderRadius: "15px",
               }}
             >
-              <h3>24/7 Support</h3>
+              <h3>24/7 Local Support</h3>
               <p>
-                Our travel team is always available before, during and after
-                your journey.
+                Direct WhatsApp access to our Agra operations team before,
+                during, and after your trip.
               </p>
             </div>
           </div>
@@ -181,14 +361,12 @@ export default function Home() {
       {/* Tours Section */}
       <Tours />
 
-      {/* ======= PART 2 STARTS HERE ======= */}
-            {/* Destinations */}
+      {/* Destinations */}
       <Destinations />
 
       {/* =========================
           Why Travel with Us
       ========================== */}
-
       <section
         style={{
           padding: "90px 20px",
@@ -234,11 +412,11 @@ export default function Home() {
             }}
           >
             Every traveler is different, which is why we create personalized
-            private India tours that match your interests, travel pace and
-            budget. Whether you dream of watching the sunrise over the Taj
-            Mahal, exploring Jaipur's royal palaces, discovering Delhi's
-            historical monuments or enjoying a wildlife safari in Ranthambore,
-            we help create unforgettable experiences across India.
+            private India tours that match your interests, travel pace, and
+            budget. Whether you dream of watching sunrise over the Taj Mahal,
+            exploring Jaipur's royal palaces, discovering Delhi's historical
+            monuments, or spotting Bengal tigers in Ranthambore, we handle
+            every detail seamlessly.
           </p>
 
           <div
@@ -250,15 +428,16 @@ export default function Home() {
             }}
           >
             {[
-              "🏛 Taj Mahal Tours",
-              "🏰 Golden Triangle Tours",
-              "🐅 Ranthambore Safari",
-              "🏜 Rajasthan Tours",
-              "🚘 Private Chauffeur Service",
-              "✈ Airport Transfers",
+              { label: "🏛 Taj Mahal Tours", href: "/tours/same-day-taj-mahal-tour" },
+              { label: "🏰 Golden Triangle Tours", href: "/tours/golden-triangle-5-day-tour" },
+              { label: "🐅 Ranthambore Safari", href: "/tours/golden-triangle-with-ranthambore" },
+              { label: "🏜 Rajasthan Tours", href: "/destinations/rajasthan" },
+              { label: "🚘 Private Chauffeur Service", href: "/contact" },
+              { label: "✈ Delhi Airport Transfers", href: "/contact" },
             ].map((item) => (
-              <div
-                key={item}
+              <Link
+                key={item.label}
+                href={item.href}
                 style={{
                   background: "#fff",
                   padding: "25px",
@@ -266,10 +445,13 @@ export default function Home() {
                   boxShadow: "0 5px 20px rgba(0,0,0,.06)",
                   fontWeight: 600,
                   fontSize: "18px",
+                  color: "#08142d",
+                  textDecoration: "none",
+                  display: "block",
                 }}
               >
-                {item}
-              </div>
+                {item.label}
+              </Link>
             ))}
           </div>
         </div>
@@ -282,15 +464,14 @@ export default function Home() {
       <Fleet />
 
       {/* Testimonials */}
-<Testimonials />
+      <Testimonials />
 
-{/* Tripadvisor Reviews */}
-<Tripadvisor />
+      {/* Tripadvisor Reviews */}
+      <Tripadvisor />
 
       {/* =========================
           Popular Destinations
       ========================== */}
-
       <section
         style={{
           padding: "90px 20px",
@@ -324,10 +505,8 @@ export default function Home() {
             }}
           >
             Discover world-famous destinations including Agra, Delhi, Jaipur,
-            Rajasthan, Fatehpur Sikri, Ranthambore National Park and many
-            hidden gems across India. Every journey is carefully planned to
-            provide authentic cultural experiences, comfortable travel and
-            unforgettable memories.
+            Rajasthan, Fatehpur Sikri, Ranthambore National Park, and hidden
+            gems across North India with transparent pricing and local care.
           </p>
 
           <div
@@ -335,7 +514,7 @@ export default function Home() {
               marginTop: "40px",
               display: "flex",
               justifyContent: "center",
-              gap: "20px",
+              gap: "25px",
               flexWrap: "wrap",
             }}
           >
@@ -345,6 +524,7 @@ export default function Home() {
                 color: "#d4af37",
                 fontWeight: 700,
                 textDecoration: "none",
+                fontSize: "18px",
               }}
             >
               Agra
@@ -356,6 +536,7 @@ export default function Home() {
                 color: "#d4af37",
                 fontWeight: 700,
                 textDecoration: "none",
+                fontSize: "18px",
               }}
             >
               Delhi
@@ -367,6 +548,7 @@ export default function Home() {
                 color: "#d4af37",
                 fontWeight: 700,
                 textDecoration: "none",
+                fontSize: "18px",
               }}
             >
               Jaipur
@@ -378,6 +560,7 @@ export default function Home() {
                 color: "#d4af37",
                 fontWeight: 700,
                 textDecoration: "none",
+                fontSize: "18px",
               }}
             >
               Rajasthan
@@ -386,8 +569,9 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ======= PART 3 STARTS HERE ======= */}
-            {/* Why Choose Us */}
+      {/* =========================
+          Why Choose Us
+      ========================== */}
       <section
         style={{
           padding: "100px 20px",
@@ -432,10 +616,9 @@ export default function Home() {
               lineHeight: "32px",
             }}
           >
-            We believe every journey should be comfortable, safe and memorable.
-            From your first inquiry until the end of your trip, our team is
-            committed to providing exceptional service and authentic travel
-            experiences across India.
+            We believe every journey should be comfortable, safe, and
+            memorable. From your first inquiry until your airport drop-off, our
+            team provides transparent pricing and authentic local hospitality.
           </p>
 
           <div
@@ -449,11 +632,11 @@ export default function Home() {
               "🚘 100% Private Tours",
               "🏛 Licensed Local Guides",
               "👨‍✈️ Professional Chauffeurs",
-              "⭐ Excellent Guest Reviews",
+              "⭐ Verified 5-Star Guest Reviews",
               "📞 24/7 WhatsApp Assistance",
-              "💰 Transparent Pricing",
+              "💰 Transparent Pricing (No Hidden Fees)",
               "🛡 Safe & Comfortable Travel",
-              "📍 Customized Itineraries",
+              "📍 100% Customized Itineraries",
             ].map((item) => (
               <div
                 key={item}
@@ -507,10 +690,9 @@ export default function Home() {
               marginBottom: "45px",
             }}
           >
-            Contact Taj Wonder Heritage Tours today and let us create your
-            perfect India holiday. Whether you're planning a Taj Mahal tour,
-            Golden Triangle adventure or a custom private itinerary, we're here
-            to help.
+            Contact Taj Wonder Heritage Tours today for a free, no-obligation
+            itinerary and quote within 2 hours. Whether you're planning a Taj
+            Mahal day trip or a Golden Triangle holiday, we're here to help.
           </p>
 
           <div
@@ -522,7 +704,7 @@ export default function Home() {
             }}
           >
             <a
-              href="https://wa.me/917830716981"
+              href="https://wa.me/917830716981?text=Hi%20Taj%20Wonder%20Heritage%20Tours!%20I'd%20like%20a%20custom%20quote%20for%20a%20Golden%20Triangle%20%2F%20Taj%20Mahal%20tour."
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -535,7 +717,7 @@ export default function Home() {
                 fontSize: "18px",
               }}
             >
-              WhatsApp Now
+              WhatsApp for Instant Quote
             </a>
 
             <Link
@@ -550,12 +732,11 @@ export default function Home() {
                 fontSize: "18px",
               }}
             >
-              Contact Us
+              Get Free Custom Quote
             </Link>
           </div>
         </div>
       </section>
-
     </main>
   );
 }

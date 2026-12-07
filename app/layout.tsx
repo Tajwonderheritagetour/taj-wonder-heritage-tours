@@ -41,7 +41,7 @@ export const metadata: Metadata = {
 
   publisher: "Taj Wonder Heritage Tours",
 
-  metadataBase: new URL("https://tajwonderheritagetours.com"),
+  metadataBase: new URL("https://www.tajwonderheritagetours.com"),
 
   alternates: {
     canonical: "/",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     description:
       "Luxury Private India Tours | Taj Mahal | Golden Triangle | Rajasthan | Same Day Tours",
 
-    url: "https://tajwonderheritagetours.com",
+    url: "https://www.tajwonderheritagetours.com",
 
     siteName: "Taj Wonder Heritage Tours",
 
@@ -100,24 +100,22 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" data-scroll-behavior="smooth">
       <body>
+        <GoogleAnalytics />
 
-  <GoogleAnalytics />
+        <OrganizationSchema />
 
-  <OrganizationSchema />
+        <Navbar />
 
-  <Navbar />
+        <main>{children}</main>
 
-  <main>{children}</main>
+        <BackToTop />
 
-  <BackToTop />
+        <WhatsAppButton />
 
-  <WhatsAppButton />
-
-  <Footer />
-
-</body>
+        <Footer />
+      </body>
     </html>
   );
 }

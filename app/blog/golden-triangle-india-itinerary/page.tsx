@@ -467,7 +467,7 @@ export default function GoldenTriangleItineraryPage() {
           </p>
 
           <Link
-            href="/tours/golden-triangle-tour"
+            href="/tours/golden-triangle-5-day-tour"
             style={{
               display: "inline-block",
               background: "#d4af37",

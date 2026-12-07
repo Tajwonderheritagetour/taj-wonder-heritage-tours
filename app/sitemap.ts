@@ -19,8 +19,9 @@ const baseUrl = "https://www.tajwonderheritagetours.com";
 
     // Tour Pages
     "/tours/same-day-taj-mahal-tour",
+    "/tours/golden-triangle-5-day-tour",
     "/tours/agra-overnight-tour",
-    "/tours/golden-triangle-tour",
+    "/tours/golden-triangle-5-day-tour",
     "/tours/golden-triangle-ranthambore-tour",
   
 // Blog
