@@ -8,19 +8,24 @@ import {
   MessageCircle,
   Mail,
 } from "lucide-react";
+import { trackGAEvent } from "@/lib/analytics";
 
 interface PremiumBookingSidebarProps {
   tourTitle: string;
+  price?: string;
 }
 
 export default function PremiumBookingSidebar({
   tourTitle,
+  price,
 }: PremiumBookingSidebarProps) {
   const [travelDate, setTravelDate] = useState("");
   const [guests, setGuests] = useState("2 Adults");
   const [packageTier, setPackageTier] = useState("Private Car + Guide Only");
 
-  const message = `Hello Taj Wonder Heritage Tours! I am interested in the ${tourTitle}.\n• Travel Date: ${
+  const message = `Hello Taj Wonder Heritage Tours! I am interested in the ${tourTitle}${
+    price ? ` (${price})` : ""
+  }.\n• Travel Date: ${
     travelDate || "Flexible dates"
   }\n• Group Size: ${guests}\n• Package Option: ${packageTier}\n\nPlease share the itinerary, availability and best price.`;
 
@@ -39,13 +44,22 @@ export default function PremiumBookingSidebar({
           Plan Your Private Tour
         </h2>
 
-        <p className="mt-1 text-sm font-semibold text-[#b38b22]">
-          Free Custom Quote Within 2 Hours
-        </p>
+        {price ? (
+          <p className="mt-1 text-lg font-extrabold text-[#08142d]">
+            {price}{" "}
+            <span className="text-xs font-semibold text-[#b38b22]">
+              • Car, Chauffeur &amp; Guide
+            </span>
+          </p>
+        ) : (
+          <p className="mt-1 text-sm font-semibold text-[#b38b22]">
+            Free Custom Quote Within 2 Hours
+          </p>
+        )}
 
-        <p className="mt-3 text-sm leading-6 text-gray-600">
-          Customize the <strong>{tourTitle}</strong> with your preferred dates,
-          pickup city, and hotel category.
+        <p className="mt-2 text-sm leading-6 text-gray-600">
+          Customize the <strong>{tourTitle}</strong> with optional add-ons for
+          monument tickets, hotel stays, and meals.
         </p>
 
         {/* INTERACTIVE TRIP SELECTORS */}
@@ -89,6 +103,7 @@ export default function PremiumBookingSidebar({
                 className="w-full rounded-lg border border-gray-300 bg-white px-2.5 py-2 text-sm text-gray-800 focus:border-[#d4af37] focus:outline-none"
               >
                 <option value="Private Car + Guide Only">Car + Guide Only</option>
+                <option value="Car + Guide + Tickets">Car + Guide + Tickets</option>
                 <option value="With 3-Star Hotels">With 3★ Hotels</option>
                 <option value="With 4-Star Hotels">With 4★ Hotels</option>
                 <option value="With 5-Star Hotels">With 5★ Hotels</option>
@@ -104,6 +119,13 @@ export default function PremiumBookingSidebar({
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`Enquire about ${tourTitle} on WhatsApp`}
+            onClick={() =>
+              trackGAEvent("whatsapp_click", {
+                location: "booking_sidebar",
+                tour_name: tourTitle,
+                package_type: packageTier,
+              })
+            }
             className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#25D366] py-3.5 font-bold text-white shadow-sm transition hover:bg-[#1ebe5d]"
           >
             <MessageCircle className="h-5 w-5" />
@@ -132,7 +154,7 @@ export default function PremiumBookingSidebar({
 
           <div className="flex items-center gap-3">
             <ShieldCheck className="h-4 w-4 shrink-0 text-[#b38b22]" />
-            <span>No Hidden Charges • Pay Safely</span>
+            <span>Optional Tickets, Hotels &amp; Meals Add-Ons</span>
           </div>
         </div>
 

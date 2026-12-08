@@ -1,5 +1,4 @@
-﻿
-"use client";
+﻿"use client";
 
 import { useState, type ChangeEvent, type FormEvent } from "react";
 import { trackGAEvent } from "@/lib/analytics";
@@ -17,6 +16,7 @@ export default function TourInquiryForm({
     phone: "",
     travelDate: "",
     travelers: "2",
+    packageType: "Private Car + Guide Only",
     message: "",
   });
 
@@ -40,6 +40,14 @@ export default function TourInquiryForm({
     setSuccess("");
     setError("");
 
+    const combinedMessage = [
+      `Package Preference: ${form.packageType}`,
+      `Travel Date: ${form.travelDate || "Flexible"}`,
+      `Travellers: ${form.travelers}`,
+      "",
+      form.message,
+    ].join("\n");
+
     try {
       const response = await fetch("/api/contact", {
         method: "POST",
@@ -53,7 +61,7 @@ export default function TourInquiryForm({
           destination: tourTitle,
           travelDate: form.travelDate,
           travelers: form.travelers,
-          message: form.message,
+          message: combinedMessage,
         }),
       });
 
@@ -68,10 +76,12 @@ export default function TourInquiryForm({
 
       trackGAEvent("generate_lead", {
         form_name: "tour_inquiry_form",
+        tour_name: tourTitle,
+        package_type: form.packageType,
       });
 
       setSuccess(
-        "Thank you! Your inquiry has been sent successfully. Our team will contact you soon."
+        "Thank you! Your inquiry has been sent successfully. Our Agra team will reply with your custom quote within 2 hours."
       );
 
       setForm({
@@ -80,12 +90,13 @@ export default function TourInquiryForm({
         phone: "",
         travelDate: "",
         travelers: "2",
+        packageType: "Private Car + Guide Only",
         message: "",
       });
     } catch (err) {
       console.error("Tour inquiry error:", err);
       setError(
-        "Something went wrong. Please try again or contact us on WhatsApp."
+        "Something went wrong. Please try again or contact us directly on WhatsApp."
       );
     } finally {
       setLoading(false);
@@ -144,7 +155,7 @@ export default function TourInquiryForm({
               marginBottom: "12px",
             }}
           >
-            PLAN YOUR INDIA JOURNEY
+            FAST 2-HOUR RESPONSE • NO HIDDEN FEES
           </p>
 
           <h2
@@ -156,7 +167,7 @@ export default function TourInquiryForm({
               margin: "0 0 14px",
             }}
           >
-            Get Your Free Tour Quote
+            Get Your Free Custom Quote
           </h2>
 
           <p
@@ -168,8 +179,9 @@ export default function TourInquiryForm({
               margin: "0 auto",
             }}
           >
-            Interested in {tourTitle}? Share your travel plans with us.
-            We will help you plan a private journey with a personalized quotation.
+            Interested in <strong>{tourTitle}</strong>? Share your travel dates
+            and preferences below—we will send a tailored itinerary and transparent
+            quote within 2 hours.
           </p>
         </div>
 
@@ -262,7 +274,7 @@ export default function TourInquiryForm({
                 id="tour-phone"
                 type="tel"
                 name="phone"
-                placeholder="Include your country code"
+                placeholder="Include country code (e.g., +1, +44)"
                 required
                 maxLength={30}
                 autoComplete="tel"
@@ -306,15 +318,45 @@ export default function TourInquiryForm({
               </select>
             </div>
 
+            <div>
+              <label htmlFor="tour-package-type" style={labelStyle}>
+                Package Preference
+              </label>
+              <select
+                id="tour-package-type"
+                name="packageType"
+                value={form.packageType}
+                onChange={handleChange}
+                style={fieldStyle}
+              >
+                <option value="Private Car + Guide Only">
+                  Private Car + Guide Only
+                </option>
+                <option value="Private Car + Guide + Monument Tickets">
+                  Car + Guide + Monument Tickets
+                </option>
+                <option value="All-Inclusive with 3-Star Hotels">
+                  All-Inclusive with 3★ Hotels
+                </option>
+                <option value="All-Inclusive with 4-Star Hotels">
+                  All-Inclusive with 4★ Hotels
+                </option>
+                <option value="All-Inclusive with 5-Star Hotels">
+                  All-Inclusive with 5★ Hotels
+                </option>
+              </select>
+            </div>
+
             <div style={{ gridColumn: "1 / -1" }}>
               <label htmlFor="tour-message" style={labelStyle}>
-                Tell Us About Your Travel Plans (Optional)
+                Tell Us About Your Travel Plans *
               </label>
               <textarea
                 id="tour-message"
                 name="message"
                 rows={5}
-                placeholder="Share your travel plans, hotel preferences, pickup location or special requirements (optional)..."
+                placeholder="Share your pickup city (Delhi / Agra / Jaipur), flight times, hotel preferences, or any special requests..."
+                required
                 maxLength={3000}
                 value={form.message}
                 onChange={handleChange}
@@ -357,7 +399,8 @@ export default function TourInquiryForm({
               marginTop: "15px",
             }}
           >
-            No obligation to book. Share your plans and receive a personalized response.
+            100% free &amp; no obligation to book • Direct quote from our Agra
+            operations team within 2 hours.
           </p>
         </form>
 
@@ -369,25 +412,25 @@ export default function TourInquiryForm({
             textAlign: "center",
           }}
         >
-          <p
-            style={{
-              color: "#647084",
-              fontSize: "14px",
-              marginBottom: "12px",
-            }}
-          >
-            Prefer to chat directly?
+          <p style={{ color: "#647084", fontSize: "14px", marginBottom: "12px" }}>
+            Prefer to chat directly on WhatsApp?
           </p>
 
           <a
             href={`https://wa.me/917830716981?text=${encodeURIComponent(
-              `Hello Taj Wonder Heritage Tours, I am interested in ${tourTitle}. Please share details and a quotation.`
+              `Hello Taj Wonder Heritage Tours, I am interested in ${tourTitle} (${form.packageType}). Please share details and a quotation.`
             )}`}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() =>
+              trackGAEvent("whatsapp_click", {
+                location: "tour_inquiry_form",
+                tour_name: tourTitle,
+              })
+            }
             style={{
               display: "inline-block",
-              padding: "12px 22px",
+              padding: "12px 24px",
               borderRadius: "30px",
               backgroundColor: "#eaf8ef",
               color: "#168344",
@@ -397,7 +440,7 @@ export default function TourInquiryForm({
               textDecoration: "none",
             }}
           >
-            Chat on WhatsApp
+            Chat &amp; Get Quote on WhatsApp
           </a>
         </div>
       </div>
