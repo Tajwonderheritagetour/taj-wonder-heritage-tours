@@ -77,6 +77,11 @@ const faqSchema = {
   })),
 };
 
+const inlineLinkStyle = {
+  color: "#b08d1e",
+  fontWeight: 600,
+};
+
 export default function HowToReachTajMahalFromDelhiPage() {
   return (
     <main>
@@ -248,7 +253,7 @@ export default function HowToReachTajMahalFromDelhiPage() {
               <a href="#faq">Frequently Asked Questions</a>
             </li>
             <li>
-              <a href="#related-guides">Related Travel Guides</a>
+              <a href="#related-guides">Related Travel Guides &amp; Tours</a>
             </li>
           </ul>
         </nav>
@@ -381,9 +386,17 @@ export default function HowToReachTajMahalFromDelhiPage() {
             }}
           >
             Travelling by private car is a convenient option for visitors who
-            want a flexible Delhi to Agra journey. You can be picked up from
-            your hotel, airport or another location in Delhi and travel
-            directly to Agra.
+            want a flexible Delhi to Agra journey. You can be picked up from your
+            hotel, airport or another location in Delhi and travel directly to
+            Agra—whether on a{" "}
+            <Link href="/tours/same-day-taj-mahal-tour" style={inlineLinkStyle}>
+              private Same Day Taj Mahal Tour
+            </Link>{" "}
+            or an{" "}
+            <Link href="/tours/taj-mahal-sunrise-tour" style={inlineLinkStyle}>
+              early-morning sunrise trip
+            </Link>
+            .
           </p>
 
           <p
@@ -396,7 +409,14 @@ export default function HowToReachTajMahalFromDelhiPage() {
           >
             A private vehicle also makes it easier to combine the Taj Mahal
             with other Agra attractions such as Agra Fort, Mehtab Bagh and
-            Itmad-ud-Daulah.
+            Itmad-ud-Daulah, or continue onward on a{" "}
+            <Link
+              href="/tours/golden-triangle-5-day-tour"
+              style={inlineLinkStyle}
+            >
+              5-Day Golden Triangle Tour
+            </Link>
+            .
           </p>
 
           <div
@@ -510,7 +530,12 @@ export default function HowToReachTajMahalFromDelhiPage() {
             }}
           >
             Yes. A Delhi to Agra same-day trip is possible and is a popular
-            choice for travellers with limited time in India.
+            choice for travellers with limited time in India. If you prefer a
+            slower pace, you can also look into an{" "}
+            <Link href="/tours/agra-overnight-tour" style={inlineLinkStyle}>
+              overnight Agra stay
+            </Link>
+            .
           </p>
 
           <p
@@ -620,7 +645,7 @@ export default function HowToReachTajMahalFromDelhiPage() {
               color: "#08142d",
             }}
           >
-            Related Travel Guides
+            Related Travel Guides &amp; Tours
           </h2>
 
           <ul
@@ -665,6 +690,12 @@ export default function HowToReachTajMahalFromDelhiPage() {
                 Same Day Taj Mahal Tour
               </Link>
             </li>
+
+            <li>
+              <Link href="/tours/golden-triangle-5-day-tour">
+                5-Day Golden Triangle Tour
+              </Link>
+            </li>
           </ul>
         </section>
 
@@ -698,15 +729,15 @@ export default function HowToReachTajMahalFromDelhiPage() {
             }}
           >
             Taj Wonder Heritage Tours offers private Delhi to Agra tours,
-            professional local guides and comfortable transportation for your
-            Taj Mahal visit.
+            professional local guides and comfortable transportation with
+            optional hotel and ticket add-ons.
           </p>
 
           <div
             style={{
               display: "flex",
               justifyContent: "center",
-              gap: "20px",
+              gap: "16px",
               flexWrap: "wrap",
             }}
           >
@@ -724,6 +755,25 @@ export default function HowToReachTajMahalFromDelhiPage() {
             >
               Same Day Taj Mahal Tour →
             </Link>
+
+            <a
+              href={`https://wa.me/917830716981?text=${encodeURIComponent(
+                "Hello Taj Wonder Heritage Tours! I read your Delhi to Taj Mahal guide and would like a quote."
+              )}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                display: "inline-block",
+                background: "#25D366",
+                color: "#fff",
+                textDecoration: "none",
+                padding: "16px 32px",
+                borderRadius: "50px",
+                fontWeight: "bold",
+              }}
+            >
+              Chat on WhatsApp
+            </a>
 
             <Link
               href="/contact"
@@ -747,7 +797,7 @@ export default function HowToReachTajMahalFromDelhiPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(faqSchema),
+          __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c"),
         }}
       />
     </main>

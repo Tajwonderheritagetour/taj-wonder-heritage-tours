@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -11,6 +10,7 @@ const title =
 
 const description =
   "Planning a Taj Mahal visit? Discover the best months to visit Agra, seasonal weather, sunrise and sunset views, photography tips and travel advice.";
+
 export const metadata: Metadata = {
   title,
   description,
@@ -112,6 +112,11 @@ const paragraphStyle = {
   marginTop: "18px",
 };
 
+const linkStyle = {
+  color: "#b08d1e",
+  fontWeight: 600,
+};
+
 const tableStyle = {
   width: "100%",
   minWidth: "540px",
@@ -150,34 +155,32 @@ export default function BestTimeToVisitTajMahalPage() {
         }}
       >
         <div style={{ maxWidth: "900px", margin: "0 auto" }}>
-        
-<p
-  style={{
-    color: "#d4af37",
-    letterSpacing: "2px",
-    fontWeight: 700,
-    textTransform: "uppercase",
-    fontSize: "15px",
-    lineHeight: 1.5,
-    margin: "0 0 12px",
-    display: "block",
-    width: "100%",
-    textAlign: "center",
-  }}
->
-  TAJ MAHAL TRAVEL GUIDE
-</p>
-
+          <p
+            style={{
+              color: "#d4af37",
+              letterSpacing: "2px",
+              fontWeight: 700,
+              textTransform: "uppercase",
+              fontSize: "15px",
+              lineHeight: 1.5,
+              margin: "0 0 12px",
+              display: "block",
+              width: "100%",
+              textAlign: "center",
+            }}
+          >
+            TAJ MAHAL TRAVEL GUIDE
+          </p>
 
           <h1
-           style={{
-  fontSize: "clamp(34px, 5vw, 52px)",
-  lineHeight: 1.2,
-  margin: "18px 0",
-  width: "100%",
-  textAlign: "center",
-  overflowWrap: "break-word",
-}}
+            style={{
+              fontSize: "clamp(34px, 5vw, 52px)",
+              lineHeight: 1.2,
+              margin: "18px 0",
+              width: "100%",
+              textAlign: "center",
+              overflowWrap: "break-word",
+            }}
           >
             Best Time to Visit the Taj Mahal
           </h1>
@@ -240,10 +243,13 @@ export default function BestTimeToVisitTajMahalPage() {
 
           <p style={paragraphStyle}>
             If you want cooler temperatures and soft morning light,
-            consider an early visit. If you are travelling in summer,
-            plan around the heat. There is no single perfect time for
-            everyone: weather, visibility, crowd levels and your
-            itinerary all matter.
+            consider an early visit such as our{" "}
+            <Link href="/tours/taj-mahal-sunrise-tour" style={linkStyle}>
+              private Taj Mahal Sunrise Tour
+            </Link>
+            . If you are travelling in summer, plan around the heat.
+            There is no single perfect time for everyone: weather,
+            visibility, crowd levels and your itinerary all matter.
           </p>
 
           <div
@@ -431,7 +437,11 @@ export default function BestTimeToVisitTajMahalPage() {
           <p style={paragraphStyle}>
             These months are often comfortable for sightseeing before
             the stronger summer heat arrives. They can work well for
-            combining the Taj Mahal with other Agra monuments.
+            combining the Taj Mahal with other Agra monuments or a{" "}
+            <Link href="/tours/golden-triangle-5-day-tour" style={linkStyle}>
+              Golden Triangle trip
+            </Link>
+            .
           </p>
 
           <h3 style={{ ...headingStyle, fontSize: "23px", marginTop: "28px" }}>
@@ -453,94 +463,94 @@ export default function BestTimeToVisitTajMahalPage() {
           </p>
         </section>
 
-<section id="september-december" style={sectionStyle}>
-  <h2 style={{ ...headingStyle, fontSize: "32px" }}>
-    Best Time to Visit the Taj Mahal in September and December
-  </h2>
+        <section id="september-december" style={sectionStyle}>
+          <h2 style={{ ...headingStyle, fontSize: "32px" }}>
+            Best Time to Visit the Taj Mahal in September and December
+          </h2>
 
-  <h3 style={{ ...headingStyle, fontSize: "23px", marginTop: "28px" }}>
-    Visiting the Taj Mahal in September
-  </h3>
+          <h3 style={{ ...headingStyle, fontSize: "23px", marginTop: "28px" }}>
+            Visiting the Taj Mahal in September
+          </h3>
 
-  <p style={paragraphStyle}>
-    September falls towards the end of the monsoon season in Agra.
-    The weather can be humid, with occasional rain and cloudy skies.
-    The gardens around the Taj Mahal may look greener after rainfall,
-    making this month interesting for travellers who enjoy seasonal
-    scenery.
-  </p>
+          <p style={paragraphStyle}>
+            September falls towards the end of the monsoon season in Agra.
+            The weather can be humid, with occasional rain and cloudy skies.
+            The gardens around the Taj Mahal may look greener after rainfall,
+            making this month interesting for travellers who enjoy seasonal
+            scenery.
+          </p>
 
-  <p style={paragraphStyle}>
-    If you visit the Taj Mahal in September, check the local weather
-    forecast before your trip. Carry an umbrella or light raincoat,
-    wear comfortable footwear and allow extra time for possible
-    rain-related travel delays. Early morning visits can be pleasant,
-    although weather conditions vary.
-  </p>
+          <p style={paragraphStyle}>
+            If you visit the Taj Mahal in September, check the local weather
+            forecast before your trip. Carry an umbrella or light raincoat,
+            wear comfortable footwear and allow extra time for possible
+            rain-related travel delays. Early morning visits can be pleasant,
+            although weather conditions vary.
+          </p>
 
-  <h3 style={{ ...headingStyle, fontSize: "23px", marginTop: "28px" }}>
-    Visiting the Taj Mahal in December
-  </h3>
+          <h3 style={{ ...headingStyle, fontSize: "23px", marginTop: "28px" }}>
+            Visiting the Taj Mahal in December
+          </h3>
 
-  <p style={paragraphStyle}>
-    December is a popular month for visiting Agra because daytime
-    temperatures are generally cooler than during summer. However,
-    early mornings can be cold, and winter fog sometimes reduces
-    visibility around the Taj Mahal.
-  </p>
+          <p style={paragraphStyle}>
+            December is a popular month for visiting Agra because daytime
+            temperatures are generally cooler than during summer. However,
+            early mornings can be cold, and winter fog sometimes reduces
+            visibility around the Taj Mahal.
+          </p>
 
-  <p style={paragraphStyle}>
-    If you plan a sunrise visit in December, remember that fog may
-    affect the view and photography conditions. Carry warm clothing
-    and allow some flexibility in your itinerary. Late morning visits
-    may offer better visibility on days when the fog clears.
-  </p>
+          <p style={paragraphStyle}>
+            If you plan a sunrise visit in December, remember that fog may
+            affect the view and photography conditions. Carry warm clothing
+            and allow some flexibility in your itinerary. Late morning visits
+            may offer better visibility on days when the fog clears.
+          </p>
 
-  <h3 style={{ ...headingStyle, fontSize: "23px", marginTop: "28px" }}>
-    September vs December: Which Month Should You Choose?
-  </h3>
+          <h3 style={{ ...headingStyle, fontSize: "23px", marginTop: "28px" }}>
+            September vs December: Which Month Should You Choose?
+          </h3>
 
-  <div style={{ overflowX: "auto", marginTop: "20px" }}>
-    <table style={tableStyle}>
-      <thead>
-        <tr style={{ background: "#08142d", color: "#fff" }}>
-          <th style={cellStyle}>What to consider</th>
-          <th style={cellStyle}>September</th>
-          <th style={cellStyle}>December</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style={cellStyle}>Weather</td>
-          <td style={cellStyle}>Humid with possible rain</td>
-          <td style={cellStyle}>Cool, especially in the morning</td>
-        </tr>
-        <tr style={{ background: "#f8f9fb" }}>
-          <td style={cellStyle}>Visibility</td>
-          <td style={cellStyle}>Clouds or rain may affect views</td>
-          <td style={cellStyle}>Fog may affect early views</td>
-        </tr>
-        <tr>
-          <td style={cellStyle}>What to carry</td>
-          <td style={cellStyle}>Umbrella and comfortable footwear</td>
-          <td style={cellStyle}>Warm clothing</td>
-        </tr>
-        <tr style={{ background: "#f8f9fb" }}>
-          <td style={cellStyle}>Planning advice</td>
-          <td style={cellStyle}>Allow flexibility for rain</td>
-          <td style={cellStyle}>Allow flexibility for winter fog</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
+          <div style={{ overflowX: "auto", marginTop: "20px" }}>
+            <table style={tableStyle}>
+              <thead>
+                <tr style={{ background: "#08142d", color: "#fff" }}>
+                  <th style={cellStyle}>What to consider</th>
+                  <th style={cellStyle}>September</th>
+                  <th style={cellStyle}>December</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style={cellStyle}>Weather</td>
+                  <td style={cellStyle}>Humid with possible rain</td>
+                  <td style={cellStyle}>Cool, especially in the morning</td>
+                </tr>
+                <tr style={{ background: "#f8f9fb" }}>
+                  <td style={cellStyle}>Visibility</td>
+                  <td style={cellStyle}>Clouds or rain may affect views</td>
+                  <td style={cellStyle}>Fog may affect early views</td>
+                </tr>
+                <tr>
+                  <td style={cellStyle}>What to carry</td>
+                  <td style={cellStyle}>Umbrella and comfortable footwear</td>
+                  <td style={cellStyle}>Warm clothing</td>
+                </tr>
+                <tr style={{ background: "#f8f9fb" }}>
+                  <td style={cellStyle}>Planning advice</td>
+                  <td style={cellStyle}>Allow flexibility for rain</td>
+                  <td style={cellStyle}>Allow flexibility for winter fog</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
-  <p style={paragraphStyle}>
-    Both months can be suitable for visiting the Taj Mahal. Your
-    choice depends on your preference for monsoon scenery or cooler
-    winter weather. Check the forecast shortly before travelling
-    and plan your visit accordingly.
-  </p>
-</section>
+          <p style={paragraphStyle}>
+            Both months can be suitable for visiting the Taj Mahal. Your
+            choice depends on your preference for monsoon scenery or cooler
+            winter weather. Check the forecast shortly before travelling
+            and plan your visit accordingly.
+          </p>
+        </section>
 
         <section id="crowds" style={sectionStyle}>
           <h2 style={{ ...headingStyle, fontSize: "32px" }}>
@@ -565,16 +575,15 @@ export default function BestTimeToVisitTajMahalPage() {
 
           <p style={paragraphStyle}>
             For current ticket prices, entry conditions and visiting
-            hours, consult the official
-            {" "}
+            hours, consult the official{" "}
             <a
               href="https://www.tajmahal.gov.in/"
               target="_blank"
               rel="noopener noreferrer"
             >
               Taj Mahal website
-            </a>
-            {" "}before your visit.
+            </a>{" "}
+            before your visit.
           </p>
         </section>
 
@@ -621,22 +630,27 @@ export default function BestTimeToVisitTajMahalPage() {
 
           <p style={paragraphStyle}>
             Explore our{" "}
-            <Link href="/tours/same-day-taj-mahal-tour">
+            <Link href="/tours/same-day-taj-mahal-tour" style={linkStyle}>
               Same Day Taj Mahal Tour from Delhi
             </Link>{" "}
-            if you want to visit Agra and return to Delhi on the same day.
+            if you want to visit Agra and return to Delhi on the same day,
+            or consider an{" "}
+            <Link href="/tours/agra-overnight-tour" style={linkStyle}>
+              overnight Agra stay
+            </Link>{" "}
+            for a slower pace.
           </p>
 
           <p style={paragraphStyle}>
             You can also read our guides to{" "}
-            <Link href="/blog/best-places-to-visit-in-agra">
+            <Link href="/blog/best-places-to-visit-in-agra" style={linkStyle}>
               the best places to visit in Agra
-            </Link>
-            {" "}and{" "}
-            <Link href="/blog/taj-mahal-sunrise-vs-sunset">
+            </Link>{" "}
+            and{" "}
+            <Link href="/blog/taj-mahal-sunrise-vs-sunset" style={linkStyle}>
               Taj Mahal sunrise versus sunset
-            </Link>
-            {" "}to plan the rest of your visit.
+            </Link>{" "}
+            to plan the rest of your visit.
           </p>
         </section>
 
@@ -717,6 +731,36 @@ export default function BestTimeToVisitTajMahalPage() {
               }}
             >
               View Same-Day Tour
+            </Link>
+
+            <Link
+              href="/tours/taj-mahal-sunrise-tour"
+              style={{
+                background: "rgba(255,255,255,0.12)",
+                color: "#fff",
+                padding: "14px 22px",
+                borderRadius: "30px",
+                textDecoration: "none",
+                fontWeight: 700,
+                border: "1px solid rgba(255,255,255,0.25)",
+              }}
+            >
+              Sunrise Tour
+            </Link>
+
+            <Link
+              href="/tours/golden-triangle-5-day-tour"
+              style={{
+                background: "rgba(255,255,255,0.12)",
+                color: "#fff",
+                padding: "14px 22px",
+                borderRadius: "30px",
+                textDecoration: "none",
+                fontWeight: 700,
+                border: "1px solid rgba(255,255,255,0.25)",
+              }}
+            >
+              Golden Triangle Tour
             </Link>
 
             <Link

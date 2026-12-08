@@ -1,57 +1,41 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 
 const canonicalUrl =
   "https://www.tajwonderheritagetours.com/blog/best-places-to-visit-in-agra";
 
+const ogImageUrl =
+  "https://www.tajwonderheritagetours.com/images/blog/best-places-to-visit-in-agra.webp";
+
 export const metadata: Metadata = {
   title: "10 Best Places to Visit in Agra | Top Attractions & Tips",
-
-description:
-  "Explore the 10 best places to visit in Agra, including the Taj Mahal, Agra Fort, Mehtab Bagh, Baby Taj and Fatehpur Sikri, with helpful sightseeing tips.",
+  description:
+    "Explore the 10 best places to visit in Agra, including the Taj Mahal, Agra Fort, Mehtab Bagh, Baby Taj and Fatehpur Sikri, with helpful sightseeing tips.",
   alternates: {
     canonical: canonicalUrl,
   },
-
   openGraph: {
     title: "10 Best Places to Visit in Agra in 2026 | Top Attractions",
-
     description:
       "Discover the 10 best places to visit in Agra in 2026, including the Taj Mahal, Agra Fort, Mehtab Bagh, Baby Taj and Fatehpur Sikri.",
-
     url: canonicalUrl,
-
     type: "article",
-
     images: [
       {
-        url: `${canonicalUrl.replace(
-          "/blog/best-places-to-visit-in-agra",
-          ""
-        )}/images/blog/best-places-to-visit-in-agra.webp`,
+        url: ogImageUrl,
         width: 1200,
         height: 630,
         alt: "10 Best Places to Visit in Agra",
       },
     ],
   },
-
   twitter: {
     card: "summary_large_image",
-
     title: "10 Best Places to Visit in Agra in 2026 | Top Attractions",
-
     description:
       "Discover the 10 best places to visit in Agra in 2026, including the Taj Mahal, Agra Fort, Mehtab Bagh, Baby Taj and Fatehpur Sikri.",
-
-    images: [
-      `${canonicalUrl.replace(
-        "/blog/best-places-to-visit-in-agra",
-        ""
-      )}/images/blog/best-places-to-visit-in-agra.webp`,
-    ],
+    images: [ogImageUrl],
   },
 };
 
@@ -64,7 +48,7 @@ const faqs = [
   {
     question: "What is Agra famous for?",
     answer:
-      "Agra is famous for the Taj Mahal, Agra Fort, Mughal architecture, historic monuments, marble handicrafts and its rich connection with India's Mughal history.",
+      "Agra is famous for the Taj Mahal, Agra Fort, Mughal architecture, historic monuments, marble handicrafts and its connection with India's Mughal history.",
   },
   {
     question: "What are the best places to visit in Agra?",
@@ -81,11 +65,9 @@ const faqs = [
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-
   mainEntity: faqs.map((faq) => ({
     "@type": "Question",
     name: faq.question,
-
     acceptedAnswer: {
       "@type": "Answer",
       text: faq.answer,
@@ -93,20 +75,23 @@ const faqSchema = {
   })),
 };
 
+const linkStyle = {
+  color: "#b08d1e",
+  fontWeight: 600,
+};
+
 export default function BestPlacesAgra() {
   return (
     <>
-      <Script
-        id="agra-blog-faq-schema"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(faqSchema),
+          __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c"),
         }}
       />
 
       <main>
         {/* Hero */}
-
         <section
           style={{
             background: "#08142d",
@@ -140,7 +125,7 @@ export default function BestPlacesAgra() {
                 lineHeight: "1.15",
               }}
             >
-              10 Best Places to Visit in Agra: Top Attractions & Travel Tips
+              10 Best Places to Visit in Agra: Top Attractions &amp; Travel Tips
             </h1>
 
             <p
@@ -158,7 +143,6 @@ export default function BestPlacesAgra() {
         </section>
 
         {/* Article */}
-
         <div
           style={{
             maxWidth: "1100px",
@@ -213,23 +197,11 @@ export default function BestPlacesAgra() {
             }}
           >
             Whether you are planning a{" "}
-            <Link
-              href="/tours/same-day-taj-mahal-tour"
-              style={{
-                color: "#b08d1e",
-                fontWeight: 600,
-              }}
-            >
+            <Link href="/tours/same-day-taj-mahal-tour" style={linkStyle}>
               Same Day Taj Mahal Tour
             </Link>{" "}
             from Delhi or exploring Agra as part of a{" "}
-            <Link
-              href="/tours/golden-triangle-5-day-tour"
-              style={{
-                color: "#b08d1e",
-                fontWeight: 600,
-              }}
-            >
+            <Link href="/tours/golden-triangle-5-day-tour" style={linkStyle}>
               Golden Triangle Tour
             </Link>
             , this Agra travel guide will help you decide which attractions to
@@ -239,7 +211,6 @@ export default function BestPlacesAgra() {
           <hr style={{ margin: "50px 0" }} />
 
           {/* 1 */}
-
           <h2>1. Taj Mahal</h2>
 
           <p>
@@ -247,7 +218,11 @@ export default function BestPlacesAgra() {
             world&apos;s best-known monuments. Built by Mughal Emperor Shah
             Jahan in memory of Mumtaz Mahal, the white marble mausoleum is
             admired for its symmetry, detailed craftsmanship and beautiful
-            setting beside the Yamuna River.
+            setting beside the Yamuna River. Many travelers experience it on a{" "}
+            <Link href="/tours/taj-mahal-sunrise-tour" style={linkStyle}>
+              private Taj Mahal sunrise tour
+            </Link>{" "}
+            to beat afternoon heat and crowds.
           </p>
 
           <ul>
@@ -259,7 +234,6 @@ export default function BestPlacesAgra() {
           <hr style={{ margin: "50px 0" }} />
 
           {/* 2 */}
-
           <h2>2. Agra Fort</h2>
 
           <p>
@@ -279,7 +253,6 @@ export default function BestPlacesAgra() {
           <hr style={{ margin: "50px 0" }} />
 
           {/* 3 */}
-
           <h2>3. Mehtab Bagh</h2>
 
           <p>
@@ -299,7 +272,6 @@ export default function BestPlacesAgra() {
           <hr style={{ margin: "50px 0" }} />
 
           {/* 4 */}
-
           <h2>4. Itmad-ud-Daulah (Baby Taj)</h2>
 
           <p>
@@ -316,15 +288,24 @@ export default function BestPlacesAgra() {
           </ul>
 
           <hr style={{ margin: "50px 0" }} />
-                    {/* 5 */}
 
+          {/* 5 */}
           <h2>5. Fatehpur Sikri</h2>
 
           <p>
             Located about 40 km from Agra, Fatehpur Sikri is a remarkable
             historic city associated with Emperor Akbar. The complex includes
             impressive courtyards, palaces, gates and religious buildings and
-            is recognized as a UNESCO World Heritage Site.
+            is recognized as a UNESCO World Heritage Site. It is frequently
+            included on a{" "}
+            <Link href="/tours/agra-overnight-tour" style={linkStyle}>
+              relaxed overnight Agra trip
+            </Link>{" "}
+            or a{" "}
+            <Link href="/tours/jaipur-overnight-tour-from-delhi" style={linkStyle}>
+              Delhi–Agra–Jaipur journey
+            </Link>
+            .
           </p>
 
           <ul>
@@ -336,7 +317,6 @@ export default function BestPlacesAgra() {
           <hr style={{ margin: "50px 0" }} />
 
           {/* 6 */}
-
           <h2>6. Akbar&apos;s Tomb (Sikandra)</h2>
 
           <p>
@@ -355,7 +335,6 @@ export default function BestPlacesAgra() {
           <hr style={{ margin: "50px 0" }} />
 
           {/* 7 */}
-
           <h2>7. Jama Masjid</h2>
 
           <p>
@@ -368,7 +347,6 @@ export default function BestPlacesAgra() {
           <hr style={{ margin: "50px 0" }} />
 
           {/* 8 */}
-
           <h2>8. Kinari Bazaar</h2>
 
           <p>
@@ -382,7 +360,6 @@ export default function BestPlacesAgra() {
           <hr style={{ margin: "50px 0" }} />
 
           {/* 9 */}
-
           <h2>9. Chini Ka Rauza</h2>
 
           <p>
@@ -396,7 +373,6 @@ export default function BestPlacesAgra() {
           <hr style={{ margin: "50px 0" }} />
 
           {/* 10 */}
-
           <h2>10. Wildlife SOS Elephant Conservation Center</h2>
 
           <p>
@@ -409,60 +385,59 @@ export default function BestPlacesAgra() {
 
           <hr style={{ margin: "60px 0" }} />
 
-{/* Agra Sightseeing Guide */}
+          {/* Agra Sightseeing Guide */}
+          <section style={{ marginBottom: "50px" }}>
+            <h2>How Many Days Are Enough to Visit Agra?</h2>
 
-<section style={{ marginBottom: "50px" }}>
-  <h2>How Many Days Are Enough to Visit Agra?</h2>
+            <p>
+              One full day is enough to explore Agra&apos;s main attractions,
+              including the Taj Mahal and Agra Fort. If you have more time,
+              you can visit Mehtab Bagh, the Baby Taj and other historic
+              landmarks at a relaxed pace.
+            </p>
 
-  <p>
-    One full day is enough to explore Agra&apos;s main attractions,
-    including the Taj Mahal and Agra Fort. If you have more time,
-    you can visit Mehtab Bagh, the Baby Taj and other historic
-    landmarks at a relaxed pace.
-  </p>
+            <h3>Suggested Agra Sightseeing Plans</h3>
 
-  <h3>Suggested Agra Sightseeing Plans</h3>
+            <ul>
+              <li>
+                <strong>Half day:</strong> Visit the Taj Mahal and explore
+                its main areas.
+              </li>
+              <li>
+                <strong>One day:</strong> Visit the Taj Mahal, Agra Fort,
+                the Baby Taj and Mehtab Bagh.
+              </li>
+              <li>
+                <strong>Two days:</strong> Explore Agra&apos;s main monuments
+                and add Fatehpur Sikri, Akbar&apos;s Tomb or local markets.
+              </li>
+            </ul>
 
-  <ul>
-    <li>
-      <strong>Half day:</strong> Visit the Taj Mahal and explore
-      its main areas.
-    </li>
-    <li>
-      <strong>One day:</strong> Visit the Taj Mahal, Agra Fort,
-      the Baby Taj and Mehtab Bagh.
-    </li>
-    <li>
-      <strong>Two days:</strong> Explore Agra&apos;s main monuments
-      and add Fatehpur Sikri, Akbar&apos;s Tomb or local markets.
-    </li>
-  </ul>
+            <h3>Best Way to Explore Agra</h3>
 
-  <h3>Best Way to Explore Agra</h3>
+            <p>
+              A private car with a local guide can make sightseeing more
+              comfortable, especially when visiting several monuments in
+              one day. Plan your route in advance and check monument opening
+              days and ticket information before travelling.
+            </p>
 
-  <p>
-    A private car with a local guide can make sightseeing more
-    comfortable, especially when visiting several monuments in
-    one day. Plan your route in advance and check monument opening
-    days and ticket information before travelling.
-  </p>
+            <p>
+              Travelling from Delhi? You can explore our{" "}
+              <Link href="/tours/same-day-taj-mahal-tour" style={linkStyle}>
+                private Same Day Taj Mahal Tour
+              </Link>{" "}
+              for a planned Agra sightseeing experience, or browse all{" "}
+              <Link href="/tours" style={linkStyle}>
+                private Agra and Golden Triangle tours
+              </Link>{" "}
+              with optional hotel and monument ticket add-ons.
+            </p>
+          </section>
 
-  <p>
-    Travelling from Delhi? You can explore our{" "}
-    <Link
-      href="/tours/same-day-taj-mahal-tour"
-      style={{ color: "#b08d1e", fontWeight: 600 }}
-    >
-      private Same Day Taj Mahal Tour
-    </Link>{" "}
-    for a planned Agra sightseeing experience.
-  </p>
-</section>
-
-<hr style={{ margin: "60px 0" }} />
+          <hr style={{ margin: "60px 0" }} />
 
           {/* Best Time */}
-
           <h2>Best Time to Visit Agra</h2>
 
           <p>
@@ -486,30 +461,13 @@ export default function BestPlacesAgra() {
                   color: "#fff",
                 }}
               >
-                <th
-                  style={{
-                    padding: "14px",
-                    textAlign: "left",
-                  }}
-                >
+                <th style={{ padding: "14px", textAlign: "left" }}>
                   Season
                 </th>
-
-                <th
-                  style={{
-                    padding: "14px",
-                    textAlign: "left",
-                  }}
-                >
+                <th style={{ padding: "14px", textAlign: "left" }}>
                   Weather
                 </th>
-
-                <th
-                  style={{
-                    padding: "14px",
-                    textAlign: "left",
-                  }}
-                >
+                <th style={{ padding: "14px", textAlign: "left" }}>
                   Recommendation
                 </th>
               </tr>
@@ -539,7 +497,6 @@ export default function BestPlacesAgra() {
           <hr style={{ margin: "60px 0" }} />
 
           {/* FAQ */}
-
           <h2>Frequently Asked Questions</h2>
 
           <h3>Is one day enough to visit Agra?</h3>
@@ -579,7 +536,6 @@ export default function BestPlacesAgra() {
           <hr style={{ margin: "60px 0" }} />
 
           {/* CTA */}
-
           <section
             style={{
               background: "#08142d",
@@ -590,11 +546,7 @@ export default function BestPlacesAgra() {
               marginBottom: "60px",
             }}
           >
-            <h2
-              style={{
-                color: "#fff",
-              }}
-            >
+            <h2 style={{ color: "#fff" }}>
               Explore Agra with Local Experts
             </h2>
 
@@ -613,9 +565,9 @@ export default function BestPlacesAgra() {
               style={{
                 display: "flex",
                 justifyContent: "center",
-                gap: "20px",
+                gap: "14px",
                 flexWrap: "wrap",
-                marginTop: "30px",
+                marginTop: "28px",
               }}
             >
               <Link
@@ -623,7 +575,7 @@ export default function BestPlacesAgra() {
                 style={{
                   background: "#d4af37",
                   color: "#08142d",
-                  padding: "15px 30px",
+                  padding: "14px 26px",
                   borderRadius: "40px",
                   textDecoration: "none",
                   fontWeight: 700,
@@ -633,18 +585,52 @@ export default function BestPlacesAgra() {
               </Link>
 
               <Link
-                href="/contact"
+                href="/tours/taj-mahal-sunrise-tour"
+                style={{
+                  background: "rgba(255,255,255,0.12)",
+                  color: "#fff",
+                  padding: "14px 26px",
+                  borderRadius: "40px",
+                  textDecoration: "none",
+                  fontWeight: 700,
+                  border: "1px solid rgba(255,255,255,0.25)",
+                }}
+              >
+                Taj Mahal Sunrise Tour
+              </Link>
+
+              <Link
+                href="/tours/golden-triangle-5-day-tour"
+                style={{
+                  background: "rgba(255,255,255,0.12)",
+                  color: "#fff",
+                  padding: "14px 26px",
+                  borderRadius: "40px",
+                  textDecoration: "none",
+                  fontWeight: 700,
+                  border: "1px solid rgba(255,255,255,0.25)",
+                }}
+              >
+                5-Day Golden Triangle Tour
+              </Link>
+
+              <a
+                href={`https://wa.me/917830716981?text=${encodeURIComponent(
+                  "Hello Taj Wonder Heritage Tours! I read your Agra attractions guide and would like a custom tour quote."
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
                 style={{
                   background: "#25D366",
                   color: "#fff",
-                  padding: "15px 30px",
+                  padding: "14px 26px",
                   borderRadius: "40px",
                   textDecoration: "none",
                   fontWeight: 700,
                 }}
               >
-                Contact Us
-              </Link>
+                Chat on WhatsApp
+              </a>
             </div>
           </section>
         </div>
