@@ -39,15 +39,19 @@ export default function TourSchema({ tour }: TourSchemaProps) {
     offer.priceCurrency = "USD";
   }
 
-  const schema: Record<string, unknown> = {
+ const schema: Record<string, unknown> = {
     "@context": "https://schema.org",
-    "@type": "TouristTrip",
+    "@type": ["TouristTrip", "Product"],
     "@id": `${tour.canonical}#tour`,
     name: tour.title,
     description: tour.seoDescription,
     image: [imageUrl],
     url: tour.canonical,
     touristType: tour.tourType || "Private Tour",
+    brand: {
+      "@type": "Brand",
+      name: "Taj Wonder Heritage Tours",
+    },
     provider: {
       "@type": "TravelAgency",
       name: "Taj Wonder Heritage Tours",
