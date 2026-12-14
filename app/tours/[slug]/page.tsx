@@ -1,3 +1,4 @@
+
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 
@@ -112,7 +113,125 @@ export default async function TourPage({
         location={tour.location}
       />
 
-      {/* GOLDEN TRIANGLE PACKAGE SUMMARY */}
+      {/* 3-DAY GOLDEN TRIANGLE PACKAGE SUMMARY */}
+      {tour.slug === "golden-triangle-3-day-tour" && (
+        <section className="bg-[#08142d] text-white py-10 md:py-12">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto text-center">
+              <p className="text-[#d4af37] font-semibold uppercase tracking-widest text-sm mb-3">
+                Your Private Golden Triangle Experience
+              </p>
+
+              <h2 className="text-2xl md:text-3xl font-bold">
+                3-Day Delhi, Agra and Jaipur Private Tour
+              </h2>
+
+              <div className="my-6">
+                <p className="text-sm text-gray-300 mb-1">
+                  Tour starting price
+                </p>
+                <p className="text-4xl md:text-5xl font-extrabold text-[#d4af37]">
+                  Starting from US$149
+                </p>
+                <p className="text-sm text-gray-300 mt-2">
+                  Indicative starting price. Final quotation depends on your
+                  travel dates, group size and selected services.
+                </p>
+              </div>
+
+              <p className="text-gray-300 mt-4 mb-8 max-w-2xl mx-auto">
+                Explore India's famous Golden Triangle with your own private
+                vehicle, professional chauffeur and private local sightseeing
+                guides in Delhi, Agra and Jaipur.
+              </p>
+
+              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 text-left">
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Private AC Vehicle
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Travel in a private air-conditioned vehicle with a
+                    professional chauffeur.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Local Tour Guides
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Private local sightseeing guides in Delhi, Agra and Jaipur.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Taj Mahal and Agra Fort
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Discover the Taj Mahal and the magnificent Mughal
+                    architecture of Agra Fort.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Jaipur Heritage
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Explore Amber Fort, City Palace, Hawa Mahal and other
+                    famous Jaipur attractions.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Hotels and Tickets
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Hotel accommodation and monument entrance tickets can be
+                    arranged separately on request.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Flexible Itinerary
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Discuss your preferred pickup, drop-off and sightseeing
+                    arrangements with our team.
+                  </p>
+                </div>
+              </div>
+
+              <div className="mt-8">
+                <p className="text-sm text-gray-300 mb-5 max-w-3xl mx-auto">
+                  The final quotation is prepared according to your travel
+                  dates, group size and selected services. Hotels, meals and
+                  monument entrance tickets are not included unless separately
+                  arranged.
+                </p>
+
+                <a
+                  href="#tour-inquiry"
+                  className="inline-flex items-center justify-center rounded-lg bg-[#d4af37] px-8 py-4 font-bold text-[#08142d] transition hover:bg-white"
+                >
+                  Request Your Free Quote
+                </a>
+
+                <p className="text-xs text-gray-400 mt-3">
+                  Share your travel dates and group size for a personalized
+                  quotation.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* 5-DAY GOLDEN TRIANGLE PACKAGE SUMMARY */}
       {tour.slug === "golden-triangle-5-day-tour" && (
         <section className="bg-[#08142d] text-white py-10 md:py-12">
           <div className="container mx-auto px-4">
@@ -128,7 +247,7 @@ export default async function TourPage({
 
                 <p className="text-gray-300 mt-3 max-w-2xl mx-auto">
                   Discover Delhi, Agra and Jaipur ({tour.price}) with a private
-                  AC vehicle, professional chauffeur and licensed local guides—plus
+                  AC vehicle, professional chauffeur and local guides — plus
                   optional hotel and monument ticket add-ons.
                 </p>
               </div>
@@ -148,7 +267,7 @@ export default async function TourPage({
                     Local Tour Guides
                   </h3>
                   <p className="text-sm text-gray-200">
-                    Approved local sightseeing guides in Delhi, Agra & Jaipur
+                    Approved local sightseeing guides in Delhi, Agra and Jaipur
                   </p>
                 </div>
 
@@ -166,7 +285,7 @@ export default async function TourPage({
                     Flexible Hotels (Optional)
                   </h3>
                   <p className="text-sm text-gray-200">
-                    Add 3-star, 4-star, 5-star or heritage stays in Delhi, Agra & Jaipur
+                    Add 3-star, 4-star, 5-star or heritage stays in Delhi, Agra and Jaipur
                   </p>
                 </div>
 
