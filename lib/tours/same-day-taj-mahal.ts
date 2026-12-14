@@ -1,3 +1,4 @@
+
 import { Tour } from "./types";
 
 export const sameDayTajMahal: Tour = {
@@ -6,15 +7,15 @@ export const sameDayTajMahal: Tour = {
   title: "Same Day Taj Mahal Tour from Delhi",
 
   shortDescription:
-    "Discover the Taj Mahal and Agra Fort on a private same-day trip from Delhi starting from $65 for private AC car, chauffeur and local guide. Optional add-ons available for monument tickets, hotels and meals.",
+    "Book a private Same Day Taj Mahal Tour from Delhi and discover the Taj Mahal and Agra Fort in one day. Starting from $65, including a private AC car, chauffeur and local guide. Optional monument tickets, hotels and meals are available.",
 
   featured: true,
 
   seoTitle:
-    "Same Day Taj Mahal Tour from Delhi | From $65 Car & Guide",
+    "Same Day Taj Mahal Tour from Delhi | Private Agra Trip",
 
   seoDescription:
-    "Private 12-hour same-day Taj Mahal tour from Delhi starting from $65 for AC car, chauffeur & local guide. Add monument tickets, hotels or meals as needed.",
+    "Book a private 12-hour Same Day Taj Mahal Tour from Delhi. Visit the Taj Mahal and Agra Fort with an AC car, chauffeur and local guide. From $65.",
 
   canonical:
     "https://www.tajwonderheritagetours.com/tours/same-day-taj-mahal-tour",
@@ -22,13 +23,18 @@ export const sameDayTajMahal: Tour = {
   keywords: [
     "Same Day Taj Mahal Tour from Delhi",
     "Same Day Taj Mahal Tour",
-    "Taj Mahal Tour from Delhi",
-    "Delhi to Agra Same Day Tour",
+    "Same Day Taj Mahal Trip",
+    "Taj Mahal Day Tour",
+    "Taj Mahal One Day Tour from Delhi",
+    "Same Day Taj Mahal Tour from Delhi India",
+    "Taj Mahal Same Day Tour",
     "Same Day Agra Tour from Delhi",
+    "Delhi to Agra Same Day Tour",
     "Private Taj Mahal Tour",
     "Private Agra Day Trip",
     "Agra Day Trip from Delhi",
     "Agra Sightseeing Tour",
+    "Taj Mahal and Agra Fort Tour",
     "Taj Wonder Heritage Tours",
   ],
 
@@ -54,16 +60,17 @@ export const sameDayTajMahal: Tour = {
   reviewCount: 41,
 
   overview:
-    "Discover Agra on a private same-day tour from Delhi with Taj Wonder Heritage Tours, starting from $65 for your private air-conditioned vehicle, professional chauffeur and local guide. Enjoy pickup from your hotel, airport or preferred location in Delhi, Noida or Gurugram, followed by a drive to Agra via the Yamuna Expressway. Visit the world-famous Taj Mahal and explore the historic Agra Fort, both UNESCO World Heritage Sites, before returning comfortably to Delhi. You can easily add monument entrance tickets, hotel stays or meals as optional extras according to your travel dates and preferences.",
+    "Experience the famous Taj Mahal on a private Same Day Taj Mahal Tour from Delhi with Taj Wonder Heritage Tours. This private one-day Agra trip is ideal for travellers who want to explore the Taj Mahal and Agra Fort without staying overnight. Your journey starts with pickup from your hotel, airport or preferred location in Delhi, Noida or Gurugram. Travel comfortably to Agra via the Yamuna Expressway in a private air-conditioned vehicle with a professional chauffeur and local sightseeing guide. Explore the magnificent Taj Mahal, one of India's most celebrated monuments, followed by a visit to the historic Agra Fort, both UNESCO World Heritage Sites. After sightseeing, enjoy a comfortable return journey to Delhi with drop-off at your preferred agreed location. The approximately 12-hour Taj Mahal day tour starts from $65. The starting price includes private AC transportation, chauffeur and local guide. Monument entrance tickets, accommodation and meals can be arranged as optional extras.",
 
   highlights: [
-    "Starting price covers private AC car, chauffeur & local guide",
-    "Optional add-ons available for monument tickets & hotels",
-    "Private Same-Day Agra Tour from Delhi",
+    "Private Same Day Taj Mahal Tour from Delhi",
     "Visit the World-Famous Taj Mahal",
     "Explore Historic Agra Fort",
+    "Private AC Car with Professional Chauffeur",
+    "Local Sightseeing Guide Included",
     "Hotel or Airport Pickup and Drop-off",
     "Flexible Pickup Time",
+    "Optional Monument Tickets and Hotel Add-ons",
     "Mineral Water Included",
   ],
 
@@ -123,24 +130,29 @@ export const sameDayTajMahal: Tour = {
 
   faqs: [
     {
-      question: "What does the starting price (From $65) include?",
+      question: "What does the Same Day Taj Mahal Tour from Delhi include?",
       answer:
         "The starting price includes a private air-conditioned vehicle, professional chauffeur, local sightseeing guide, agreed pickup and drop-off, fuel, parking, toll taxes and mineral water. Monument entrance tickets, hotels and meals are not included in the base starting price.",
     },
     {
-      question: "Can I add monument tickets or a hotel after this starting price?",
+      question: "How much does a private Taj Mahal tour from Delhi cost?",
       answer:
-        "Yes. You can add Taj Mahal and Agra Fort entrance tickets as well as hotel accommodation as optional extras when you request your quote.",
+        "Our private Same Day Taj Mahal Tour starts from $65. The starting price covers private AC transportation, chauffeur and local guide. Monument entrance tickets, hotels and meals can be added as optional extras. Contact us for a quotation based on your travel date and requirements.",
     },
     {
-      question: "Is this a private Taj Mahal tour from Delhi?",
+      question: "Can I visit the Taj Mahal and Agra Fort in one day from Delhi?",
       answer:
-        "Yes. This is a private same-day trip from Delhi to Agra with your own air-conditioned vehicle, professional chauffeur and local guide. It is not a shared group tour.",
+        "Yes. This private one-day Agra tour is designed to cover both the Taj Mahal and Agra Fort on the same day, subject to opening days, traffic and available sightseeing time.",
     },
     {
-      question: "How long does the same-day Taj Mahal tour take?",
+      question: "How long does a Same Day Taj Mahal Tour from Delhi take?",
       answer:
         "The tour is planned for approximately 12 hours, including the drive between Delhi and Agra and visits to the Taj Mahal and Agra Fort. The actual duration depends on traffic, pickup location and sightseeing time.",
+    },
+    {
+      question: "Is this a private Taj Mahal day trip or a shared group tour?",
+      answer:
+        "This is a private Taj Mahal day trip from Delhi. You get your own air-conditioned vehicle, professional chauffeur and local sightseeing guide. It is not a shared group tour.",
     },
     {
       question: "Can I customize my pickup time?",
@@ -148,19 +160,24 @@ export const sameDayTajMahal: Tour = {
         "Yes. Pickup time can be arranged in advance according to your travel plans. Pickup is available from an agreed location in Delhi, Noida or Gurugram.",
     },
     {
-      question: "Can I visit the Taj Mahal and Agra Fort in one day?",
-      answer:
-        "Yes. The itinerary is designed to cover both monuments on a same-day trip from Delhi, subject to opening days, traffic and the time available for sightseeing.",
-    },
-    {
       question: "Is airport pickup and drop-off available?",
       answer:
-        "Airport pickup and drop-off in Delhi can be arranged in advance. Please provide your flight details and confirm the pickup location when enquiring.",
+        "Yes. Airport pickup and drop-off in Delhi can be arranged in advance. Please provide your flight details and confirm the pickup location when enquiring.",
+    },
+    {
+      question: "Can I add Taj Mahal and Agra Fort entrance tickets?",
+      answer:
+        "Yes. Taj Mahal and Agra Fort entrance tickets can be arranged as optional extras when you request your tour quotation.",
     },
     {
       question: "Is the Taj Mahal open every day?",
       answer:
         "The Taj Mahal is closed every Friday for general visitors. Please check the official monument information before finalizing your travel date.",
+    },
+    {
+      question: "How can I book a Same Day Taj Mahal Tour from Delhi?",
+      answer:
+        "You can contact Taj Wonder Heritage Tours through our website enquiry form or WhatsApp. Share your travel date, number of travellers and pickup location. We will provide tour availability and a quotation.",
     },
   ],
 };
