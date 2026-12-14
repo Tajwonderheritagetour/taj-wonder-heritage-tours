@@ -1,3 +1,4 @@
+
 export const goldenTriangleRanthambore = {
   slug: "golden-triangle-ranthambore-tour",
 
@@ -6,13 +7,13 @@ export const goldenTriangleRanthambore = {
   featured: true,
 
   shortDescription:
-    "Experience a private 6-day Golden Triangle Tour with Ranthambore Tiger Safari starting from $340 for private AC car, chauffeur and local guides—with optional add-ons for hotels, monument tickets and safari permits.",
+    "Discover Delhi, Agra, Ranthambore and Jaipur on a private 6-day India tour. Visit the Taj Mahal, explore royal heritage and enjoy an optional Ranthambore tiger safari. Starting from US$340.",
 
   seoTitle:
-    "6-Day Golden Triangle Tour with Ranthambore | From $340 Car & Guide",
+    "Golden Triangle Tour with Ranthambore | 6-Day Private Tour",
 
   seoDescription:
-    "Private 6-day Golden Triangle & Ranthambore tour starting from $340 for AC car, chauffeur & local guides. Visit Taj Mahal & Jaipur; add hotels & safari tickets.",
+    "Book a private 6-day Golden Triangle Tour with Ranthambore. Explore Delhi, the Taj Mahal, Agra Fort and Jaipur, with an optional tiger safari. Starting from US$340.",
 
   canonical:
     "https://www.tajwonderheritagetours.com/tours/golden-triangle-ranthambore-tour",
@@ -20,13 +21,14 @@ export const goldenTriangleRanthambore = {
   keywords: [
     "Golden Triangle Tour with Ranthambore",
     "6 Day Golden Triangle Tour",
-    "Golden Triangle Tour with Tiger Safari",
+    "Golden Triangle India Tour with Tiger Safari",
     "Ranthambore Tiger Safari Tour",
-    "Delhi Agra Jaipur Ranthambore Tour",
-    "6 Day India Tour",
+    "Delhi Agra Ranthambore Jaipur Tour",
+    "6 Day India Private Tour",
     "Private Golden Triangle Tour",
     "Ranthambore National Park Tour",
-    "Golden Triangle Ranthambore Car and Guide Tour",
+    "Taj Mahal and Ranthambore Tour",
+    "India Wildlife and Heritage Tour",
   ],
 
   image: "/images/tours/ranthambore.jpg",
@@ -50,71 +52,78 @@ export const goldenTriangleRanthambore = {
 
   reviewCount: 152,
 
-  price: "From $340",
+  price: "Starting from US$340",
 
   overview: `
-Experience the highlights of North India on a private 6-Day Golden Triangle Tour with Ranthambore Tiger Safari, starting from $340 for your private air-conditioned vehicle, experienced chauffeur and local sightseeing guides. Explore Delhi's historic landmarks, see the Taj Mahal at sunrise in Agra, discover Agra Fort and Fatehpur Sikri, enjoy a wildlife safari in Ranthambore National Park, and explore the royal heritage of Jaipur.
+Discover four remarkable destinations on this private 6-Day Golden Triangle Tour with Ranthambore Tiger Safari. Travel through Delhi, Agra, Ranthambore and Jaipur while experiencing India's famous monuments, Mughal history, royal architecture and wildlife.
 
-Because the starting price covers private transport and guide support, you can easily add hotel stays, monument entrance tickets, Ranthambore safari entry tickets/permits and meals according to your travel dates, group size and preferences.
+Begin with sightseeing in Delhi before travelling to Agra, home of the magnificent Taj Mahal. Explore Agra Fort and visit the Taj Mahal at sunrise. Continue towards Ranthambore National Park, where you can experience an optional wildlife safari in search of Bengal tigers and other animals in their natural habitat.
+
+Complete your journey in Jaipur, Rajasthan's famous Pink City, with visits to Amber Fort, Hawa Mahal, City Palace and Jantar Mantar.
+
+Starting from US$340, the package includes a private air-conditioned vehicle, professional chauffeur and private local sightseeing guides. Hotel accommodation, monument entrance tickets, Ranthambore safari permits and meals can be arranged separately at additional cost.
+
+The itinerary can be customized according to your travel dates, interests and preferences.
 `,
 
   highlights: [
-    "Starting price covers private AC car, chauffeur & local guides",
-    "Optional add-ons available for hotels, tickets & safari permits",
+    "Explore Delhi, Agra, Ranthambore and Jaipur in 6 days",
+    "Private air-conditioned vehicle with professional chauffeur",
+    "Private local sightseeing guides in Delhi, Agra and Jaipur",
     "Visit the Taj Mahal at sunrise",
-    "Explore the UNESCO-listed Agra Fort",
-    "Discover historic Fatehpur Sikri",
-    "Enjoy a Ranthambore Tiger Safari (optional permit add-on)",
-    "Visit Jaipur's magnificent Amber Fort",
-    "Photo stop at the iconic Hawa Mahal",
+    "Discover the historic Agra Fort",
+    "Explore the UNESCO-listed Fatehpur Sikri",
+    "Optional wildlife safari in Ranthambore National Park",
+    "Opportunity to spot Bengal tigers and other wildlife",
+    "Discover Jaipur's Amber Fort and royal heritage",
+    "See the iconic Hawa Mahal and Jal Mahal",
     "Explore Jaipur City Palace and Jantar Mantar",
-    "Discover Delhi's historic landmarks",
-    "Flexible private pickup and drop-off",
+    "Flexible private pickup and drop-off in Delhi",
   ],
 
   itinerary: [
     {
-      title: "Day 1 – Arrival in Delhi & Delhi Sightseeing",
+      title: "Day 1 – Delhi Arrival and Sightseeing",
       description:
-        "Meet your private chauffeur at Delhi Airport, railway station or hotel and begin your Delhi sightseeing tour. Visit India Gate, Qutub Minar, Lotus Temple and Humayun's Tomb before returning to your hotel (optional hotel add-on).",
+        "Meet your private chauffeur at Delhi Airport, railway station or your hotel. Begin exploring the capital's historic landmarks, including India Gate, Qutub Minar, Lotus Temple and Humayun's Tomb, depending on your arrival time and sightseeing preferences. After the tour, transfer to your hotel. Overnight stay in Delhi (accommodation can be arranged separately).",
     },
 
     {
-      title: "Day 2 – Delhi to Agra & Mughal Heritage",
+      title: "Day 2 – Delhi to Agra and Mughal Heritage",
       description:
-        "Travel from Delhi to Agra in your private air-conditioned vehicle. Explore the magnificent Agra Fort with your local guide and visit Mehtab Bagh for views of the Taj Mahal across the Yamuna River.",
+        "After breakfast, travel from Delhi to Agra in your private air-conditioned vehicle. On arrival, meet your local guide and explore the magnificent Agra Fort. Later, visit Mehtab Bagh for beautiful views of the Taj Mahal across the Yamuna River. Overnight stay in Agra (accommodation can be arranged separately).",
     },
 
     {
-      title: "Day 3 – Taj Mahal Sunrise, Fatehpur Sikri & Ranthambore",
+      title: "Day 3 – Taj Mahal Sunrise, Fatehpur Sikri and Ranthambore",
       description:
-        "Visit the Taj Mahal at sunrise (closed on Fridays) and experience one of India's most iconic monuments in the early morning light. After breakfast, travel toward Ranthambore with a stop at historic Fatehpur Sikri before continuing to your hotel or lodge (optional add-on).",
+        "Start early with a sunrise visit to the world-famous Taj Mahal, a masterpiece of Mughal architecture (closed every Friday). Return for breakfast before travelling towards Ranthambore. En route, explore Fatehpur Sikri, the historic Mughal capital known for its impressive palaces and monuments. Continue to Ranthambore and check in to your hotel or wildlife lodge. Overnight stay in Ranthambore (accommodation can be arranged separately).",
     },
 
     {
-      title: "Day 4 – Ranthambore Tiger Safari & Transfer to Jaipur",
+      title: "Day 4 – Ranthambore Safari and Drive to Jaipur",
       description:
-        "Enjoy a morning wildlife safari in Ranthambore National Park (safari tickets/permits available as an optional add-on), famous for its Bengal tigers and diverse wildlife. After the safari, continue by private vehicle to Jaipur, the historic Pink City of Rajasthan.",
+        "Enjoy an optional morning wildlife safari in Ranthambore National Park. The park is famous for its Bengal tigers, leopards, deer, crocodiles and diverse birdlife. Safari permits and entry tickets are additional and subject to availability and park regulations. After the safari, continue by private vehicle to Jaipur, Rajasthan's historic Pink City. Overnight stay in Jaipur (accommodation can be arranged separately).",
     },
 
     {
-      title: "Day 5 – Jaipur Sightseeing & Royal Heritage",
+      title: "Day 5 – Jaipur Sightseeing and Royal Heritage",
       description:
-        "Discover Jaipur's royal heritage with visits to Amber Fort, Jal Mahal, Hawa Mahal, City Palace and Jantar Mantar. Explore the Pink City with your private local guide at a comfortable pace.",
+        "Explore Jaipur with your private local guide. Visit Amber Fort, admire the beautiful Jal Mahal from its lakeside viewpoint, and see the famous Hawa Mahal. Continue to City Palace and Jantar Mantar to discover Jaipur's royal history, architecture and astronomical heritage. Overnight stay in Jaipur (accommodation can be arranged separately).",
     },
 
     {
-      title: "Day 6 – Jaipur to Delhi & Departure",
+      title: "Day 6 – Jaipur to Delhi and Departure",
       description:
-        "After breakfast, travel from Jaipur to Delhi in your private air-conditioned vehicle. Enjoy a convenient drop-off at Delhi Airport, railway station, hotel or another preferred location.",
+        "After breakfast, travel from Jaipur to Delhi in your private air-conditioned vehicle. Enjoy a convenient drop-off at Delhi Airport, railway station, hotel or another preferred location in Delhi, according to your travel plans.",
     },
   ],
 
   includes: [
     "Private Air-Conditioned Vehicle",
     "Professional Chauffeur",
-    "Private Local Guides",
-    "Hotel Pickup & Drop",
+    "Private Local Sightseeing Guides in Delhi, Agra and Jaipur",
+    "Hotel Pickup and Drop-off",
     "Fuel Charges",
     "Parking Charges",
     "Toll Taxes",
@@ -123,71 +132,81 @@ Because the starting price covers private transport and guide support, you can e
   ],
 
   excludes: [
-    "Accommodation (optional add-on)",
-    "Monument Entrance Fees (optional add-on)",
-    "Safari Entry Tickets (optional add-on)",
-    "Meals & Drinks",
+    "Hotel Accommodation (can be arranged separately)",
+    "Monument Entrance Fees",
+    "Ranthambore Safari Entry Tickets and Permits",
+    "Meals and Drinks",
     "Travel Insurance",
     "Personal Expenses",
-    "Tips & Gratuities",
+    "Tips and Gratuities",
   ],
 
   knowBefore: [
-    "Starting price (From $340) covers private car, driver and local guides; hotel accommodation, monument entrance tickets and safari permits are extra unless added.",
-    "Tiger sightings cannot be guaranteed.",
-    "Carry your passport or valid ID.",
-    "Wear comfortable clothing and walking shoes.",
-    "Taj Mahal remains closed every Friday.",
-    "Safari timings vary according to the season.",
+    "The tour starts from US$340. The starting price covers private transportation, chauffeur and local sightseeing guides.",
+    "Hotel accommodation, monument entrance fees, safari permits and meals are additional unless included in a separately confirmed quotation.",
+    "Ranthambore safari permits are subject to availability and park regulations. Advance booking is recommended.",
+    "Tiger sightings cannot be guaranteed because Ranthambore is a natural wildlife habitat.",
+    "Safari timings and zones may vary according to the season and forest department regulations.",
+    "Carry your passport or another valid identification document for safari arrangements.",
+    "Wear comfortable clothing and walking shoes for sightseeing.",
+    "The Taj Mahal remains closed every Friday.",
     "Camera fees may apply at some monuments.",
-    "Safari availability and permit booking are subject to Ranthambore National Park regulations and seat/vehicle availability.",
+    "The Day 3 journey from Agra to Ranthambore includes a visit to Fatehpur Sikri and takes a substantial part of the day.",
+    "Please share your travel dates and preferred hotel arrangements when requesting a quotation.",
   ],
 
   faqs: [
     {
       question:
-        "What does the starting price (From $340) include for the Golden Triangle Tour with Ranthambore?",
+        "What is included in the Golden Triangle Tour with Ranthambore starting price?",
       answer:
-        "The starting price covers private air-conditioned transportation, an experienced chauffeur, professional local guides, hotel pickup and drop-off, fuel, parking, toll taxes, bottled water and personal tour assistance. Hotel accommodation, monument entrance fees, Ranthambore safari entry tickets and meals are not included in the base starting price.",
+        "The tour starts from US$340. The starting price includes a private air-conditioned vehicle, professional chauffeur, private local sightseeing guides in Delhi, Agra and Jaipur, hotel pickup and drop-off, fuel, parking, toll taxes, bottled drinking water and personal tour assistance. Hotel accommodation, monument entrance tickets, Ranthambore safari permits and meals are additional unless confirmed in your quotation.",
     },
 
     {
       question:
-        "Can I add hotels, monument tickets or Ranthambore safari permits after this price?",
+        "Can I add hotels, monument tickets and safari permits to the tour?",
       answer:
-        "Yes. You can add hotel accommodation across your stops, monument entrance tickets, Ranthambore safari entry tickets/permits and meals as optional extras when requesting your quote.",
+        "Yes. Hotel accommodation, monument entrance tickets, Ranthambore safari entry tickets and permits, and meals can be arranged separately. Please share your travel dates and preferences so that we can prepare a customized quotation.",
     },
 
     {
       question:
         "How many days are needed for a Golden Triangle Tour with Ranthambore?",
       answer:
-        "Six days is a comfortable duration to combine Delhi, Agra, Ranthambore and Jaipur. This itinerary allows time for major monuments, the Taj Mahal at sunrise and a Ranthambore jungle safari without making the journey unnecessarily rushed.",
+        "Six days is a convenient way to combine Delhi, Agra, Ranthambore and Jaipur. This itinerary includes major sightseeing attractions, a sunrise visit to the Taj Mahal and an opportunity to experience a wildlife safari in Ranthambore.",
     },
 
     {
       question:
         "Is the Golden Triangle with Ranthambore a private tour?",
       answer:
-        "Yes. This is a completely private India tour with your own air-conditioned vehicle, professional chauffeur and private local guides. The itinerary can be customized according to your travel preferences.",
+        "Yes. The tour includes a private air-conditioned vehicle and professional chauffeur, along with private local sightseeing guides in Delhi, Agra and Jaipur. The itinerary can be customized according to your travel preferences.",
     },
 
     {
       question: "Is a tiger sighting guaranteed in Ranthambore?",
       answer:
-        "No. Ranthambore National Park is a natural wildlife habitat, so tiger sightings cannot be guaranteed. However, the park is one of India's most popular destinations for tiger safaris and offers opportunities to see a variety of wildlife.",
+        "No. Ranthambore is a natural wildlife habitat, and tiger sightings cannot be guaranteed. Visitors may also see leopards, deer, crocodiles, birds and other wildlife during a safari.",
     },
 
     {
       question:
-        "Can I customize the Golden Triangle and Ranthambore tour?",
+        "Are Ranthambore safari tickets included in the starting price?",
       answer:
-        "Yes. The itinerary can be customized to suit your travel dates, hotel preferences, sightseeing interests, safari requirements and preferred pace.",
+        "No. Ranthambore safari entry tickets and permits are additional. Safari arrangements can be requested when booking your tour and are subject to availability and park regulations.",
     },
 
     {
       question:
-        "Is airport pickup available for this India Golden Triangle tour?",
+        "Can I customize the Golden Triangle and Ranthambore itinerary?",
+      answer:
+        "Yes. You can request changes to sightseeing, hotel arrangements, safari preferences and pickup or drop-off locations. We can prepare a customized itinerary according to your travel dates and interests.",
+    },
+
+    {
+      question:
+        "Is airport pickup available for this India tour?",
       answer:
         "Yes. Private pickup and drop-off can be arranged from Delhi Airport, hotels, railway stations or another preferred location in Delhi.",
     },
@@ -195,7 +214,14 @@ Because the starting price covers private transport and guide support, you can e
     {
       question: "Is the Taj Mahal open every day?",
       answer:
-        "The Taj Mahal is generally open from sunrise to sunset except on Fridays, when it is closed to visitors. Your itinerary can be adjusted around the Taj Mahal's visiting schedule.",
+        "The Taj Mahal is generally open from sunrise to sunset except on Fridays, when it is closed to visitors. We can plan your itinerary around the Taj Mahal's visiting schedule.",
+    },
+
+    {
+      question:
+        "How can I book the Golden Triangle Tour with Ranthambore?",
+      answer:
+        "Send us your preferred travel dates, number of travellers and hotel or safari preferences through the enquiry form or WhatsApp. We will help you with availability, itinerary details and a customized quotation.",
     },
   ],
 };
