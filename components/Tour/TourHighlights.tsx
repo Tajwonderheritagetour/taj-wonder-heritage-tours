@@ -3,20 +3,63 @@ interface TourHighlightsProps {
   highlights: string[];
 }
 
-function getHighlightTitle(highlight: string, index: number) {
+const highlightTitleRules: {
+  keywords: string[];
+  title: string;
+}[] = [
+  { keywords: ["taj mahal"], title: "Experience the Iconic Taj Mahal" },
+  { keywords: ["agra fort"], title: "Explore the Historic Agra Fort" },
+  { keywords: ["baby taj", "itmad-ud-daulah", "itmad ud daulah"], title: "Discover the Beautiful Baby Taj" },
+  { keywords: ["mehtab bagh"], title: "Enjoy the Taj Mahal Sunset View" },
+  { keywords: ["fatehpur sikri"], title: "Discover Fatehpur Sikri Heritage" },
+  { keywords: ["amber fort", "amer fort"], title: "Explore Jaipur's Magnificent Amber Fort" },
+  { keywords: ["hawa mahal"], title: "See Jaipur's Iconic Hawa Mahal" },
+  { keywords: ["city palace"], title: "Discover Jaipur's Royal City Palace" },
+  { keywords: ["jantar mantar"], title: "Visit the Historic Jantar Mantar" },
+  { keywords: ["jal mahal"], title: "Admire the Beautiful Jal Mahal" },
+  { keywords: ["old delhi"], title: "Explore the Streets of Old Delhi" },
+  { keywords: ["qutub minar"], title: "Discover the Qutub Minar" },
+  { keywords: ["humayun"], title: "Explore Humayun's Tomb" },
+  { keywords: ["lotus temple"], title: "Visit the Peaceful Lotus Temple" },
+  { keywords: ["jaipur"], title: "Experience the Royal Heritage of Jaipur" },
+  { keywords: ["agra"], title: "Discover the Heritage of Agra" },
+  { keywords: ["delhi"], title: "Discover the Historic Capital of Delhi" },
+  { keywords: ["sunrise"], title: "Experience an Unforgettable Sunrise" },
+  { keywords: ["sunset"], title: "Enjoy a Beautiful Sunset Experience" },
+  { keywords: ["guide"], title: "Explore with Private Local Tour Guides" },
+  { keywords: ["vehicle", "transport", "chauffeur", "car"], title: "Travel in Private Air-Conditioned Comfort" },
+  { keywords: ["pickup", "pick-up", "drop-off", "drop off"], title: "Enjoy Convenient Pickup and Drop-off" },
+  { keywords: ["hotel", "accommodation"], title: "Enjoy a Comfortable Hotel Stay" },
+  { keywords: ["private tour"], title: "Enjoy Your Own Private Tour" },
+  { keywords: ["heritage"], title: "Discover India's Rich Cultural Heritage" },
+  { keywords: ["sightseeing"], title: "Explore Famous Attractions and Landmarks" },
+];
+
+function getHighlightTitle(highlight: string) {
   const text = highlight.toLowerCase();
 
-  if (text.includes("delhi")) return "Discover Historic Delhi";
-  if (text.includes("taj mahal")) return "Experience the Taj Mahal";
-  if (text.includes("agra fort")) return "Explore Mughal Heritage";
-  if (text.includes("amber fort")) return "Visit Royal Amber Fort";
-  if (text.includes("hawa mahal")) return "See the Iconic Hawa Mahal";
-  if (text.includes("city palace")) return "Discover Jaipur's Royal Heritage";
-  if (text.includes("vehicle")) return "Travel in Private Comfort";
-  if (text.includes("guide")) return "Explore with Local Guides";
-  if (text.includes("pickup")) return "Convenient Pickup & Drop-off";
+  const matchedRule = highlightTitleRules.find((rule) =>
+    rule.keywords.some((keyword) => text.includes(keyword))
+  );
 
-  return `Tour Experience ${index + 1}`;
+  if (matchedRule) {
+    return matchedRule.title;
+  }
+
+  // Use the actual highlight text instead of a generic heading.
+  const firstClause = highlight
+    .trim()
+    .replace(/\s+/g, " ")
+    .split(/[.!?;]/)[0]
+    .trim();
+
+  const words = firstClause.split(" ");
+
+  if (words.length <= 7) {
+    return firstClause;
+  }
+
+  return `${words.slice(0, 7).join(" ")}...`;
 }
 
 export default function TourHighlights({
@@ -43,12 +86,12 @@ export default function TourHighlights({
               key={`${highlight}-${index}`}
               className="flex min-h-[150px] flex-col rounded-2xl border-t-4 border-[#d4af37] bg-[#f8f9fb] p-6 shadow-[0_8px_22px_rgba(8,20,45,0.06)] transition duration-300 hover:-translate-y-1 hover:shadow-lg"
             >
-              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-[#08142d] text-xl">
-                ⭐
+              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-[#08142d] text-sm font-bold text-[#d4af37]">
+                {String(index + 1).padStart(2, "0")}
               </div>
 
               <h3 className="mb-2 text-lg font-extrabold text-[#08142d]">
-                {getHighlightTitle(highlight, index)}
+                {getHighlightTitle(highlight)}
               </h3>
 
               <p className="m-0 text-base leading-relaxed text-gray-600">
