@@ -1,3 +1,4 @@
+
 import { Tour } from "./types";
 
 export const goldenTriangle3DayTour: Tour = {
@@ -5,10 +6,11 @@ export const goldenTriangle3DayTour: Tour = {
 
   title: "3-Day Golden Triangle Tour from Delhi",
 
-  seoTitle: "3-Day Golden Triangle Tour from Delhi | Car & Guide",
+  seoTitle:
+    "3-Day Golden Triangle Tour from Delhi | Starting from US$149",
 
   seoDescription:
-    "Private 3-Day Golden Triangle Tour from Delhi covering Delhi, Agra & Jaipur with AC car, driver & local guides. Starting from $149; add hotels & tickets as needed.",
+    "Explore Delhi, Agra and Jaipur on a private 3-Day Golden Triangle Tour. Includes private AC car, chauffeur and local guides in all three cities. Starting from US$149. Request your personalized quotation.",
 
   canonical:
     "https://www.tajwonderheritagetours.com/tours/golden-triangle-3-day-tour",
@@ -16,26 +18,17 @@ export const goldenTriangle3DayTour: Tour = {
   keywords: [
     "3-Day Golden Triangle Tour",
     "3 Day Golden Triangle Tour from Delhi",
-    "Golden Triangle Tour from Delhi",
+    "Private 3-Day Golden Triangle Tour",
     "Delhi Agra Jaipur 3 Day Tour",
-    "Private Golden Triangle Tour",
-    "Golden Triangle India Tour",
-    "Delhi Agra Jaipur Private Tour",
-    "India Heritage Tour",
+    "3 Days Delhi Agra Jaipur Tour",
+    "Golden Triangle Tour from Delhi",
+    "Private Delhi Agra Jaipur Tour",
+    "Taj Mahal and Jaipur Tour",
+    "India Golden Triangle Private Tour",
+    "3 Day India Tour from Delhi",
   ],
 
   image: "/images/tours/golden-triangle.jpg",
-
-  duration: "3 Days",
-
-  location: "Delhi • Agra • Jaipur",
-
-  price: "From $149",
-
-  featured: true,
-
-  shortDescription:
-    "Explore Delhi, Agra and Jaipur on a private 3-Day Golden Triangle Tour from Delhi starting from $149 for your private air-conditioned car, chauffeur and local guides. Hotels and monument tickets can be added as optional extras.",
 
   gallery: [
     "/images/tours/golden-triangle.jpg",
@@ -44,71 +37,84 @@ export const goldenTriangle3DayTour: Tour = {
     "/images/destinations/jaipur.webp",
   ],
 
+  duration: "3 Days",
+
+  location: "Delhi - Agra - Jaipur",
+
   language: "English",
 
   tourType: "Heritage Tour",
+
+  price: "Starting from US$149",
+
+  featured: true,
+
+  shortDescription:
+    "Discover Delhi, Agra and Jaipur on a private 3-Day Golden Triangle Tour from Delhi. Enjoy a private AC vehicle, professional chauffeur and private local sightseeing guides in all three cities. Starting from US$149. This is an indicative starting price, not a fixed package price. Hotels and monument tickets can be arranged separately according to your preferences.",
 
   rating: 4.9,
 
   reviewCount: 186,
 
   overview: `
-Cover India's most famous travel circuit on this private 3-Day Golden Triangle Tour from Delhi, starting from $149 for your private air-conditioned vehicle, professional chauffeur and local sightseeing guides.
+Experience India's famous Golden Triangle on a private 3-day journey covering Delhi, Agra and Jaipur.
 
-Because this starting price covers car, driver and local guides, you can easily add hotels (budget, 3-star, 4-star or 5-star), monument entrance tickets and meals after choosing your dates and group size.
+Discover the historic landmarks of Delhi, admire the magnificent Taj Mahal and Agra Fort, and explore Jaipur's royal heritage and colorful architecture.
 
-Visit key Delhi landmarks, experience the Taj Mahal and Agra Fort in Agra, and explore Jaipur's highlights including Amber Fort, Hawa Mahal, City Palace and Jantar Mantar before returning to Delhi.
+Travel comfortably in a private air-conditioned vehicle with a professional chauffeur and private local tour guides in Delhi, Agra and Jaipur.
+
+The itinerary can be customized according to your travel dates, interests and sightseeing preferences.
+
+The tour has an indicative starting price of US$149. This is a starting price, not a fixed package quotation. Your final quotation depends on your travel dates, group size and selected services.
+
+Hotel accommodation and monument entrance tickets are optional and can be arranged separately. Contact us for a personalized quotation.
 `,
 
   highlights: [
-    "Starting price covers private AC car, driver & local guides",
-    "Optional add-ons available for hotels & monument tickets",
-    "Visit Delhi's famous historical monuments",
-    "Explore the magnificent Taj Mahal",
-    "Visit UNESCO-listed Agra Fort",
-    "Visit the magnificent Amber Fort",
-    "Photo stop at Hawa Mahal (Palace of Winds)",
-    "Explore City Palace & Jantar Mantar",
-    "Hotel / Airport Pickup & Drop",
+    "Explore the historic attractions of Delhi with a private local guide.",
+    "Visit the world-famous Taj Mahal in Agra.",
+    "Discover the impressive Mughal architecture of Agra Fort.",
+    "Experience Jaipur's royal heritage at Amber Fort, City Palace and Hawa Mahal.",
+    "Enjoy private AC transportation with a professional chauffeur throughout the journey.",
+    "Benefit from private local sightseeing guides in Delhi, Agra and Jaipur.",
+    "Customize your hotels, monument tickets and sightseeing arrangements.",
   ],
 
   itinerary: [
     {
-      title: "Day 1 – Delhi Sightseeing & Drive to Agra",
+      title: "Day 1 - Delhi Sightseeing and Drive to Agra",
       description:
-        "Meet your private chauffeur at Delhi Airport, your hotel or another preferred location. Visit key Delhi landmarks such as India Gate, Rashtrapati Bhavan, Humayun's Tomb and Qutub Minar as time permits, then drive to Agra via the Yamuna Expressway. Overnight in Agra (optional hotel add-on).",
+        "Begin your Golden Triangle journey with pickup from your preferred location in Delhi, including the airport or your hotel. Explore the capital's famous attractions, such as India Gate, Qutub Minar, Humayun's Tomb and Lotus Temple, depending on your arrival time and sightseeing preferences. After Delhi sightseeing, drive to Agra in your private air-conditioned vehicle via the Yamuna Expressway. On arrival, check in to your hotel if accommodation has been arranged separately. Overnight stay in Agra.",
     },
-
     {
-      title: "Day 2 – Taj Mahal, Agra Fort & Drive to Jaipur",
+      title: "Day 2 - Taj Mahal, Agra Fort and Drive to Jaipur",
       description:
-        "Visit the Taj Mahal (subject to opening hours and availability; closed on Fridays) and explore Agra Fort with your private local guide, followed by a scenic stop at Mehtab Bagh if time allows. Continue by road toward Jaipur for your overnight stay (optional hotel add-on).",
+        "Start your day with a visit to the magnificent Taj Mahal, one of India's most celebrated monuments. After exploring the Taj Mahal, visit the historic Agra Fort and discover its impressive Mughal architecture with your private local guide. If time permits, you can also visit Mehtab Bagh for beautiful views of the Taj Mahal across the Yamuna River. Later, travel to Jaipur, the famous Pink City of Rajasthan. On arrival, transfer to your hotel if accommodation has been arranged separately. Overnight stay in Jaipur.",
     },
-
     {
-      title: "Day 3 – Jaipur Sightseeing & Return to Delhi",
+      title: "Day 3 - Jaipur Sightseeing and Return to Delhi",
       description:
-        "Explore Jaipur with your private local guide, including Amber Fort, a photo stop at Hawa Mahal, City Palace, Jantar Mantar and a lakeside view of Jal Mahal as time permits. Drive back to Delhi for drop-off at Delhi Airport, your hotel or another preferred location.",
+        "After breakfast, explore Jaipur with your private local guide. Visit the impressive Amber Fort, admire the beautiful Hawa Mahal from outside, discover the City Palace and explore the historic Jantar Mantar. Enjoy a photo stop at Jal Mahal and experience Jaipur's royal heritage, architecture and colorful culture. After sightseeing, begin your private drive back to Delhi. Drop-off can be arranged at Delhi Airport, your hotel or another preferred location. Your 3-day Golden Triangle journey concludes with a comfortable return to Delhi.",
     },
   ],
 
   includes: [
-    "Private air-conditioned vehicle",
+    "Private air-conditioned vehicle for the tour",
     "Professional English-speaking chauffeur",
-    "Private local tour guides",
-    "Hotel pickup and drop-off",
-    "Delhi Airport pickup and drop-off",
-    "Bottled drinking water",
+    "Private local tour guides in Delhi, Agra and Jaipur",
+    "Pickup and drop-off from your preferred location in Delhi",
+    "Delhi Airport pickup and drop-off arrangements",
+    "Bottled drinking water during the journey",
     "Fuel charges",
     "Parking charges",
-    "Toll taxes",
-    "State taxes",
+    "Highway toll taxes",
+    "Applicable state taxes",
     "Personal tour assistance",
   ],
 
   excludes: [
-    "Accommodation (optional add-on)",
-    "Monument entrance fees (optional add-on)",
+    "Hotel accommodation unless separately booked",
+    "Monument entrance fees unless separately arranged",
     "Meals and drinks",
     "Personal expenses",
     "Travel insurance",
@@ -116,53 +122,68 @@ Visit key Delhi landmarks, experience the Taj Mahal and Agra Fort in Agra, and e
   ],
 
   knowBefore: [
-    "Starting price covers the private car, driver and local guides; hotels and monument tickets are extra unless added.",
+    "The displayed price of US$149 is an indicative starting price, not a fixed package quotation.",
+    "The final quotation depends on your travel dates, group size and selected services.",
+    "Hotel accommodation and monument entrance tickets are not included in the standard arrangements but can be organized on request.",
     "Carry a valid passport or government-issued photo ID.",
     "The Taj Mahal remains closed every Friday.",
-    "Wear comfortable walking shoes for sightseeing.",
-    "Sunrise and sunset times vary according to the season.",
-    "Some monuments have separate camera or photography restrictions.",
+    "Taj Mahal sunrise visits can be discussed when planning your itinerary.",
+    "Wear comfortable walking shoes for monument visits.",
+    "Travel times between cities may vary depending on traffic and road conditions.",
+    "Some monuments have separate photography restrictions.",
     "Modest clothing is recommended when visiting religious sites.",
-    "The itinerary can be customized according to your travel plans.",
+    "The itinerary can be customized according to your travel dates, interests and sightseeing preferences.",
+    "Pickup and drop-off locations can be discussed before confirming your tour.",
   ],
 
   faqs: [
     {
       question:
-        "What does the starting price for the 3-Day Golden Triangle Tour include?",
+        "What is the starting price of the 3-Day Golden Triangle Tour?",
       answer:
-        "The starting price covers private air-conditioned transportation, a professional English-speaking chauffeur, private local guides, pickup and drop-off, tolls, parking, fuel charges, state taxes, bottled water and personal tour assistance. Hotels and monument entrance fees are not included in the base starting price.",
+        "The tour has a starting price of US$149. This is an indicative starting price, not a fixed package price. Your final quotation depends on your travel dates, group size and selected services. Contact us for a personalized quotation.",
     },
-
     {
       question:
-        "Can I add hotels or monument tickets after the starting price?",
+        "What is included in the 3-Day Golden Triangle Tour?",
       answer:
-        "Yes. After reviewing the starting car and guide price, you can add hotels (any star category) and monument entrance tickets to fit your dates, group size and budget.",
+        "The standard tour includes a private air-conditioned vehicle, professional English-speaking chauffeur, private local sightseeing guides in Delhi, Agra and Jaipur, agreed pickup and drop-off arrangements, fuel, tolls, parking, applicable state taxes, bottled water and personal tour assistance. Hotel accommodation, monument entrance fees and meals are not included unless separately arranged.",
     },
-
     {
-      question: "Is the 3-Day Golden Triangle Tour private?",
+      question:
+        "Are private local guides included in all three cities?",
       answer:
-        "Yes. This is a completely private Delhi Agra Jaipur tour with your own air-conditioned vehicle, professional chauffeur and private local guides.",
+        "Yes. Private local sightseeing guides are included in Delhi, Agra and Jaipur, allowing you to explore the major attractions with knowledgeable local assistance.",
     },
-
     {
-      question: "Can I customize the Golden Triangle itinerary?",
+      question:
+        "Is this a private Golden Triangle Tour?",
       answer:
-        "Yes. The itinerary can be customized according to your interests, preferred sightseeing pace, hotel category, pickup location and travel schedule.",
+        "Yes. This is a private tour with your own air-conditioned vehicle and professional chauffeur. You do not share your vehicle with other travelers.",
     },
-
     {
-      question: "Does the tour include the Taj Mahal?",
+      question:
+        "Can hotels and monument tickets be arranged?",
       answer:
-        "Yes. The itinerary includes a visit to the Taj Mahal in Agra (closed every Friday).",
+        "Yes. Hotel accommodation and monument entrance tickets can be arranged separately on request. We can help organize suitable options according to your preferences and travel budget.",
     },
-
     {
-      question: "Is airport pickup available for the Golden Triangle Tour?",
+      question:
+        "Can I customize the 3-day itinerary?",
       answer:
-        "Yes. Pickup and drop-off are available from Delhi Airport, hotels or another preferred location in Delhi.",
+        "Yes. The itinerary can be customized according to your interests, sightseeing preferences, pickup and drop-off locations and travel schedule. Contact us to discuss your preferred arrangements.",
+    },
+    {
+      question:
+        "Is airport pickup available in Delhi?",
+      answer:
+        "Yes. Pickup and drop-off can be arranged from Delhi Airport, hotels or another agreed location in Delhi.",
+    },
+    {
+      question:
+        "Is the Taj Mahal closed on any day?",
+      answer:
+        "Yes. The Taj Mahal remains closed every Friday. Please plan your travel dates accordingly.",
     },
   ],
 };
