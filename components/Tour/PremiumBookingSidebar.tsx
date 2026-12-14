@@ -1,3 +1,4 @@
+
 "use client";
 
 import React, { useState } from "react";
@@ -15,19 +16,50 @@ interface PremiumBookingSidebarProps {
   price?: string;
 }
 
+const packageOptions = [
+  {
+    value: "Private Car + Guide Only",
+    label: "Car + Guide Only",
+  },
+  {
+    value: "Private Car + Guide + Monument Tickets",
+    label: "Car + Guide + Monument Tickets",
+  },
+  {
+    value: "Private Car + Guide + 3-Star Hotel + Breakfast",
+    label: "3-Star Hotel + Breakfast",
+  },
+  {
+    value: "Private Car + Guide + 4-Star Hotel + Breakfast",
+    label: "4-Star Hotel + Breakfast",
+  },
+  {
+    value: "Private Car + Guide + 5-Star Hotel + Breakfast",
+    label: "5-Star Hotel + Breakfast",
+  },
+];
+
 export default function PremiumBookingSidebar({
   tourTitle,
   price,
 }: PremiumBookingSidebarProps) {
   const [travelDate, setTravelDate] = useState("");
-  const [guests, setGuests] = useState("2 Adults");
-  const [packageTier, setPackageTier] = useState("Private Car + Guide Only");
+  const [guests, setGuests] = useState("2 Travellers");
+  const [packageTier, setPackageTier] = useState(
+    "Private Car + Guide Only"
+  );
 
-  const message = `Hello Taj Wonder Heritage Tours! I am interested in the ${tourTitle}${
+  const message = `Hello Taj Wonder Heritage Tours!
+
+I am interested in the ${tourTitle}${
     price ? ` (${price})` : ""
-  }.\n• Travel Date: ${
-    travelDate || "Flexible dates"
-  }\n• Group Size: ${guests}\n• Package Option: ${packageTier}\n\nPlease share the itinerary, availability and best price.`;
+  }.
+
+Travel Date: ${travelDate || "Flexible dates"}
+Number of Travellers: ${guests}
+Package Preference: ${packageTier}
+
+Please share the itinerary, availability and your best quotation.`;
 
   const whatsappLink = `https://wa.me/917830716981?text=${encodeURIComponent(
     message
@@ -46,10 +78,7 @@ export default function PremiumBookingSidebar({
 
         {price ? (
           <p className="mt-1 text-lg font-extrabold text-[#08142d]">
-            {price}{" "}
-            <span className="text-xs font-semibold text-[#b38b22]">
-              • Car, Chauffeur &amp; Guide
-            </span>
+            {price}
           </p>
         ) : (
           <p className="mt-1 text-sm font-semibold text-[#b38b22]">
@@ -58,16 +87,17 @@ export default function PremiumBookingSidebar({
         )}
 
         <p className="mt-2 text-sm leading-6 text-gray-600">
-          Customize the <strong>{tourTitle}</strong> with optional add-ons for
-          monument tickets, hotel stays, and meals.
+          Customize your <strong>{tourTitle}</strong> with private
+          transport, local guides, monument tickets or hotel
+          accommodation according to your preferences.
         </p>
 
-        {/* INTERACTIVE TRIP SELECTORS */}
-        <div className="mt-5 space-y-3 rounded-xl bg-gray-50 p-4 border border-gray-100">
+        <div className="mt-5 space-y-3 rounded-xl border border-gray-100 bg-gray-50 p-4">
           <div>
-            <label className="block text-xs font-semibold text-gray-700 mb-1">
+            <label className="mb-1 block text-xs font-semibold text-gray-700">
               Preferred Travel Date
             </label>
+
             <input
               type="date"
               value={travelDate}
@@ -76,43 +106,51 @@ export default function PremiumBookingSidebar({
             />
           </div>
 
-          <div className="grid grid-cols-2 gap-2">
-            <div>
-              <label className="block text-xs font-semibold text-gray-700 mb-1">
-                Travelers
-              </label>
-              <select
-                value={guests}
-                onChange={(e) => setGuests(e.target.value)}
-                className="w-full rounded-lg border border-gray-300 bg-white px-2.5 py-2 text-sm text-gray-800 focus:border-[#d4af37] focus:outline-none"
-              >
-                <option value="2 Adults">2 Adults</option>
-                <option value="1 Solo">1 Solo</option>
-                <option value="3-4 Guests">3–4 Guests</option>
-                <option value="5+ Group">5+ Group</option>
-              </select>
-            </div>
+          <div>
+            <label className="mb-1 block text-xs font-semibold text-gray-700">
+              Number of Travellers
+            </label>
 
-            <div>
-              <label className="block text-xs font-semibold text-gray-700 mb-1">
-                Package Option
-              </label>
-              <select
-                value={packageTier}
-                onChange={(e) => setPackageTier(e.target.value)}
-                className="w-full rounded-lg border border-gray-300 bg-white px-2.5 py-2 text-sm text-gray-800 focus:border-[#d4af37] focus:outline-none"
-              >
-                <option value="Private Car + Guide Only">Car + Guide Only</option>
-                <option value="Car + Guide + Tickets">Car + Guide + Tickets</option>
-                <option value="With 3-Star Hotels">With 3★ Hotels</option>
-                <option value="With 4-Star Hotels">With 4★ Hotels</option>
-                <option value="With 5-Star Hotels">With 5★ Hotels</option>
-              </select>
-            </div>
+            <select
+              value={guests}
+              onChange={(e) => setGuests(e.target.value)}
+              className="w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-800 focus:border-[#d4af37] focus:outline-none"
+            >
+              <option value="1 Traveller">1 Traveller</option>
+              <option value="2 Travellers">2 Travellers</option>
+              <option value="3 Travellers">3 Travellers</option>
+              <option value="4 Travellers">4 Travellers</option>
+              <option value="5 Travellers">5 Travellers</option>
+              <option value="6+ Travellers">6 or more Travellers</option>
+            </select>
+          </div>
+
+          <div>
+            <label className="mb-1 block text-xs font-semibold text-gray-700">
+              Package Preference
+            </label>
+
+            <select
+              value={packageTier}
+              onChange={(e) => setPackageTier(e.target.value)}
+              className="w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-800 focus:border-[#d4af37] focus:outline-none"
+            >
+              {packageOptions.map((option) => (
+                <option key={option.value} value={option.value}>
+                  {option.label}
+                </option>
+              ))}
+            </select>
           </div>
         </div>
 
-        {/* ENQUIRY BUTTONS */}
+        <p className="mt-3 text-xs leading-5 text-gray-500">
+          Hotel packages include accommodation and breakfast.
+          Hotel rates vary by category and travel dates. Monument
+          tickets and other meals are quoted separately unless
+          specifically included in your quotation.
+        </p>
+
         <div className="mt-5 space-y-3">
           <a
             href={whatsappLink}
@@ -129,36 +167,34 @@ export default function PremiumBookingSidebar({
             className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#25D366] py-3.5 font-bold text-white shadow-sm transition hover:bg-[#1ebe5d]"
           >
             <MessageCircle className="h-5 w-5" />
-            Instant Quote on WhatsApp
+            Get Your Quote on WhatsApp
           </a>
 
           <a
             href="#tour-inquiry"
             className="block w-full rounded-xl bg-[#08142d] py-3.5 text-center font-semibold text-white transition hover:bg-[#14264a]"
           >
-            Send Email Inquiry Below
+            Send Email Inquiry
           </a>
         </div>
 
-        {/* TOUR BENEFITS */}
         <div className="mt-6 space-y-3 border-t pt-5 text-sm text-gray-800">
           <div className="flex items-center gap-3">
             <CalendarCheck className="h-4 w-4 shrink-0 text-[#b38b22]" />
-            <span>Flexible Dates &amp; Free Itinerary Changes</span>
+            <span>Flexible Dates &amp; Custom Itineraries</span>
           </div>
 
           <div className="flex items-center gap-3">
             <ShieldCheck className="h-4 w-4 shrink-0 text-[#b38b22]" />
-            <span>Private AC Car &amp; Licensed Local Guides</span>
+            <span>Private AC Car &amp; Local Tour Guides</span>
           </div>
 
           <div className="flex items-center gap-3">
             <ShieldCheck className="h-4 w-4 shrink-0 text-[#b38b22]" />
-            <span>Optional Tickets, Hotels &amp; Meals Add-Ons</span>
+            <span>3-Star, 4-Star &amp; 5-Star Hotel Options</span>
           </div>
         </div>
 
-        {/* DIRECT CONTACT */}
         <div className="mt-6 border-t pt-5">
           <h3 className="text-sm font-semibold text-gray-900">
             Need Help Customizing?
@@ -183,15 +219,14 @@ export default function PremiumBookingSidebar({
           </div>
         </div>
 
-        {/* TRUST SECTION */}
         <div className="mt-6 rounded-xl bg-[#fdf8e9] p-4 text-center">
           <p className="text-sm font-semibold text-[#08142d]">
             Local Agra Tour Specialists
           </p>
 
           <p className="mt-1 text-xs leading-5 text-gray-600">
-            Direct communication with our Tajganj, Agra team—no third-party
-            middleman markups.
+            Direct communication with our Tajganj, Agra team.
+            No third-party middleman markups.
           </p>
         </div>
       </div>

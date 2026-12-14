@@ -1,4 +1,5 @@
-﻿"use client";
+
+"use client";
 
 import { useState, type ChangeEvent, type FormEvent } from "react";
 import { trackGAEvent } from "@/lib/analytics";
@@ -6,6 +7,29 @@ import { trackGAEvent } from "@/lib/analytics";
 interface TourInquiryFormProps {
   tourTitle?: string;
 }
+
+const packageOptions = [
+  {
+    value: "Private Car + Guide Only",
+    label: "Private Car + Guide Only",
+  },
+  {
+    value: "Private Car + Guide + Monument Tickets",
+    label: "Private Car + Guide + Monument Tickets",
+  },
+  {
+    value: "Private Car + Guide + 3-Star Hotel + Breakfast",
+    label: "3-Star Hotel Package + Breakfast",
+  },
+  {
+    value: "Private Car + Guide + 4-Star Hotel + Breakfast",
+    label: "4-Star Hotel Package + Breakfast",
+  },
+  {
+    value: "Private Car + Guide + 5-Star Hotel + Breakfast",
+    label: "5-Star Hotel Package + Breakfast",
+  },
+];
 
 export default function TourInquiryForm({
   tourTitle = "Private India Tour",
@@ -42,7 +66,7 @@ export default function TourInquiryForm({
 
     const combinedMessage = [
       `Package Preference: ${form.packageType}`,
-      `Travel Date: ${form.travelDate || "Flexible"}`,
+      `Travel Date: ${form.travelDate || "Flexible dates"}`,
       `Travellers: ${form.travelers}`,
       "",
       form.message,
@@ -81,7 +105,7 @@ export default function TourInquiryForm({
       });
 
       setSuccess(
-        "Thank you! Your inquiry has been sent successfully. Our Agra team will reply with your custom quote within 2 hours."
+        "Thank you! Your inquiry has been sent successfully. Our Agra team will reply with your custom quotation within 2 hours."
       );
 
       setForm({
@@ -95,6 +119,7 @@ export default function TourInquiryForm({
       });
     } catch (err) {
       console.error("Tour inquiry error:", err);
+
       setError(
         "Something went wrong. Please try again or contact us directly on WhatsApp."
       );
@@ -102,6 +127,20 @@ export default function TourInquiryForm({
       setLoading(false);
     }
   }
+
+  const whatsappMessage = `Hello Taj Wonder Heritage Tours!
+
+I am interested in ${tourTitle}.
+
+Travel Date: ${form.travelDate || "Flexible dates"}
+Number of Travellers: ${form.travelers}
+Package Preference: ${form.packageType}
+
+Please share the itinerary, availability and your best quotation.`;
+
+  const whatsappLink = `https://wa.me/917830716981?text=${encodeURIComponent(
+    whatsappMessage
+  )}`;
 
   const fieldStyle = {
     width: "100%",
@@ -155,7 +194,7 @@ export default function TourInquiryForm({
               marginBottom: "12px",
             }}
           >
-            FAST 2-HOUR RESPONSE • NO HIDDEN FEES
+            FAST 2-HOUR RESPONSE - NO HIDDEN FEES
           </p>
 
           <h2
@@ -179,9 +218,10 @@ export default function TourInquiryForm({
               margin: "0 auto",
             }}
           >
-            Interested in <strong>{tourTitle}</strong>? Share your travel dates
-            and preferences below—we will send a tailored itinerary and transparent
-            quote within 2 hours.
+            Interested in <strong>{tourTitle}</strong>? Share your
+            travel dates and preferences below. We will prepare a
+            personalized itinerary and transparent quotation within
+            2 hours.
           </p>
         </div>
 
@@ -234,6 +274,7 @@ export default function TourInquiryForm({
               <label htmlFor="tour-name" style={labelStyle}>
                 Full Name *
               </label>
+
               <input
                 id="tour-name"
                 type="text"
@@ -252,6 +293,7 @@ export default function TourInquiryForm({
               <label htmlFor="tour-email" style={labelStyle}>
                 Email Address *
               </label>
+
               <input
                 id="tour-email"
                 type="email"
@@ -270,6 +312,7 @@ export default function TourInquiryForm({
               <label htmlFor="tour-phone" style={labelStyle}>
                 WhatsApp / Phone Number *
               </label>
+
               <input
                 id="tour-phone"
                 type="tel"
@@ -288,6 +331,7 @@ export default function TourInquiryForm({
               <label htmlFor="tour-date" style={labelStyle}>
                 Expected Travel Date
               </label>
+
               <input
                 id="tour-date"
                 type="date"
@@ -302,6 +346,7 @@ export default function TourInquiryForm({
               <label htmlFor="tour-travelers" style={labelStyle}>
                 Number of Travellers
               </label>
+
               <select
                 id="tour-travelers"
                 name="travelers"
@@ -322,6 +367,7 @@ export default function TourInquiryForm({
               <label htmlFor="tour-package-type" style={labelStyle}>
                 Package Preference
               </label>
+
               <select
                 id="tour-package-type"
                 name="packageType"
@@ -329,21 +375,11 @@ export default function TourInquiryForm({
                 onChange={handleChange}
                 style={fieldStyle}
               >
-                <option value="Private Car + Guide Only">
-                  Private Car + Guide Only
-                </option>
-                <option value="Private Car + Guide + Monument Tickets">
-                  Car + Guide + Monument Tickets
-                </option>
-                <option value="All-Inclusive with 3-Star Hotels">
-                  All-Inclusive with 3★ Hotels
-                </option>
-                <option value="All-Inclusive with 4-Star Hotels">
-                  All-Inclusive with 4★ Hotels
-                </option>
-                <option value="All-Inclusive with 5-Star Hotels">
-                  All-Inclusive with 5★ Hotels
-                </option>
+                {packageOptions.map((option) => (
+                  <option key={option.value} value={option.value}>
+                    {option.label}
+                  </option>
+                ))}
               </select>
             </div>
 
@@ -351,6 +387,7 @@ export default function TourInquiryForm({
               <label htmlFor="tour-message" style={labelStyle}>
                 Tell Us About Your Travel Plans *
               </label>
+
               <textarea
                 id="tour-message"
                 name="message"
@@ -370,6 +407,21 @@ export default function TourInquiryForm({
             </div>
           </div>
 
+          <p
+            style={{
+              color: "#647084",
+              fontSize: "12px",
+              lineHeight: 1.7,
+              marginTop: "16px",
+            }}
+          >
+            Hotel packages include accommodation and breakfast.
+            The quotation varies according to hotel category,
+            travel dates and group size. Monument tickets and
+            other meals are quoted separately unless confirmed
+            in your package.
+          </p>
+
           <button
             type="submit"
             disabled={loading}
@@ -387,7 +439,7 @@ export default function TourInquiryForm({
               transition: "background-color 0.2s ease",
             }}
           >
-            {loading ? "Sending Your Inquiry..." : "Get My Free Tour Quote →"}
+            {loading ? "Sending Your Inquiry..." : "Get My Free Tour Quote"}
           </button>
 
           <p
@@ -399,8 +451,8 @@ export default function TourInquiryForm({
               marginTop: "15px",
             }}
           >
-            100% free &amp; no obligation to book • Direct quote from our Agra
-            operations team within 2 hours.
+            100% free and no obligation to book.
+            Direct quotation from our Agra operations team within 2 hours.
           </p>
         </form>
 
@@ -412,20 +464,25 @@ export default function TourInquiryForm({
             textAlign: "center",
           }}
         >
-          <p style={{ color: "#647084", fontSize: "14px", marginBottom: "12px" }}>
+          <p
+            style={{
+              color: "#647084",
+              fontSize: "14px",
+              marginBottom: "12px",
+            }}
+          >
             Prefer to chat directly on WhatsApp?
           </p>
 
           <a
-            href={`https://wa.me/917830716981?text=${encodeURIComponent(
-              `Hello Taj Wonder Heritage Tours, I am interested in ${tourTitle} (${form.packageType}). Please share details and a quotation.`
-            )}`}
+            href={whatsappLink}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() =>
               trackGAEvent("whatsapp_click", {
                 location: "tour_inquiry_form",
                 tour_name: tourTitle,
+                package_type: form.packageType,
               })
             }
             style={{
