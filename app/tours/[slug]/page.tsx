@@ -1,237 +1,371 @@
 
-"use client";
+import { notFound } from "next/navigation";
+import type { Metadata } from "next";
 
-import React, { useState } from "react";
-import {
-  CalendarCheck,
-  ShieldCheck,
-  Phone,
-  MessageCircle,
-  Mail,
-} from "lucide-react";
-import { trackGAEvent } from "@/lib/analytics";
+import { tours } from "@/lib/tours";
 
-interface PremiumBookingSidebarProps {
-  tourTitle: string;
-  price?: string;
+import Navbar from "@/components/layout/Navbar";
+import RelatedTours from "@/components/Tour/RelatedTours";
+import TourHero from "@/components/Tour/TourHero";
+import TourOverview from "@/components/Tour/TourOverview";
+import TourHighlights from "@/components/Tour/TourHighlights";
+import TourItinerary from "@/components/Tour/TourItinerary";
+import TourIncludes from "@/components/Tour/TourIncludes";
+import TourKnowBefore from "@/components/Tour/TourKnowBefore";
+import TourFAQ from "@/components/Tour/TourFAQ";
+import PremiumBookingSidebar from "@/components/Tour/PremiumBookingSidebar";
+import TourInquiryForm from "@/components/Tour/TourInquiryForm";
+import TourSchema from "@/components/seo/TourSchema";
+
+interface PageProps {
+  params: Promise<{
+    slug: string;
+  }>;
 }
 
-const packageOptions = [
-  {
-    value: "Private Car + Guide Only",
-    label: "Car + Guide Only",
-  },
-  {
-    value: "Private Car + Guide + Monument Tickets",
-    label: "Car + Guide + Monument Tickets",
-  },
-  {
-    value: "Private Car + Guide + 3-Star Hotel + Breakfast",
-    label: "3-Star Hotel + Breakfast",
-  },
-  {
-    value: "Private Car + Guide + 4-Star Hotel + Breakfast",
-    label: "4-Star Hotel + Breakfast",
-  },
-  {
-    value: "Private Car + Guide + 5-Star Hotel + Breakfast",
-    label: "5-Star Hotel + Breakfast",
-  },
-];
+export async function generateMetadata({
+  params,
+}: PageProps): Promise<Metadata> {
+  const { slug } = await params;
 
-export default function PremiumBookingSidebar({
-  tourTitle,
-  price,
-}: PremiumBookingSidebarProps) {
-  const [travelDate, setTravelDate] = useState("");
-  const [guests, setGuests] = useState("2 Travellers");
-  const [packageTier, setPackageTier] = useState(
-    "Private Car + Guide Only"
+  const tour = Object.values(tours).find(
+    (item) => item.slug === slug
   );
 
-  const message = `Hello Taj Wonder Heritage Tours!
+  if (!tour) {
+    return {};
+  }
 
-I am interested in the ${tourTitle}${
-    price ? ` (${price})` : ""
-  }.
+  return {
+    title: tour.seoTitle,
+    description: tour.seoDescription,
+    keywords: tour.keywords,
 
-Travel Date: ${travelDate || "Flexible dates"}
-Number of Travellers: ${guests}
-Package Preference: ${packageTier}
+    alternates: {
+      canonical: tour.canonical,
+    },
 
-Please share the itinerary, availability and your best quotation.`;
+    openGraph: {
+      title: tour.seoTitle,
+      description: tour.seoDescription,
+      url: tour.canonical,
+      images: [
+        {
+          url: tour.image,
+          width: 1200,
+          height: 630,
+        },
+      ],
+    },
 
-  const whatsappLink = `https://wa.me/917830716981?text=${encodeURIComponent(
-    message
-  )}`;
+    twitter: {
+      card: "summary_large_image",
+      title: tour.seoTitle,
+      description: tour.seoDescription,
+      images: [tour.image],
+    },
+  };
+}
+
+export default async function TourPage({
+  params,
+}: PageProps) {
+  const { slug } = await params;
+
+  const tour = Object.values(tours).find(
+    (item) => item.slug === slug
+  );
+
+  if (!tour) {
+    notFound();
+  }
+
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: tour.faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
+  };
 
   return (
-    <aside className="relative min-w-0 lg:sticky lg:top-28 lg:self-start">
-      <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-lg sm:p-6">
+    <>
+      <TourSchema tour={tour} />
 
-        <div className="mb-4">
-          <span className="inline-block rounded-full bg-[#fdf8e9] px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#b38b22]">
-            100% Private &amp; Customizable
-          </span>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c"),
+        }}
+      />
 
-          <h2 className="mt-3 text-2xl font-bold leading-tight text-[#08142d]">
-            Plan Your Private Tour
-          </h2>
+      <Navbar />
 
-          <p className="mt-2 text-sm font-semibold text-[#b38b22]">
-            {price || "Free Custom Quote Within 2 Hours"}
-          </p>
+      <TourHero
+        title={tour.title}
+        image={tour.image}
+        duration={tour.duration}
+        location={tour.location}
+      />
 
-          <p className="mt-3 text-sm leading-6 text-gray-600">
-            Customize your <strong>{tourTitle}</strong> with private
-            transport, local guides, monument tickets or hotel
-            accommodation according to your preferences.
-          </p>
-        </div>
+      {/* 3-DAY GOLDEN TRIANGLE PACKAGE SUMMARY */}
+      {tour.slug === "golden-triangle-3-day-tour" && (
+        <section className="bg-[#08142d] text-white py-10 md:py-12">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto text-center">
+              <p className="text-[#d4af37] font-semibold uppercase tracking-widest text-sm mb-3">
+                Your Private Golden Triangle Experience
+              </p>
 
-        <div className="space-y-4 rounded-xl border border-gray-100 bg-gray-50 p-4">
+              <h2 className="text-2xl md:text-3xl font-bold">
+                3-Day Delhi, Agra and Jaipur Private Tour
+              </h2>
 
-          <div>
-            <label className="mb-2 block text-sm font-semibold text-gray-700">
-              Preferred Travel Date
-            </label>
+              <div className="my-6">
+                <p className="text-sm text-gray-300 mb-1">
+                  Tour starting price
+                </p>
+                <p className="text-4xl md:text-5xl font-extrabold text-[#d4af37]">
+                  Starting from US$149
+                </p>
+                <p className="text-sm text-gray-300 mt-2">
+                  Indicative starting price. Final quotation depends on your
+                  travel dates, group size and selected services.
+                </p>
+              </div>
 
-            <input
-              type="date"
-              value={travelDate}
-              onChange={(e) => setTravelDate(e.target.value)}
-              className="w-full rounded-lg border border-gray-300 bg-white px-3 py-3 text-sm text-gray-800 focus:border-[#d4af37] focus:outline-none focus:ring-2 focus:ring-[#d4af37]/20"
+              <p className="text-gray-300 mt-4 mb-8 max-w-2xl mx-auto">
+                Explore India's famous Golden Triangle with your own private
+                vehicle, professional chauffeur and private local sightseeing
+                guides in Delhi, Agra and Jaipur.
+              </p>
+
+              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 text-left">
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Private AC Vehicle
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Travel in a private air-conditioned vehicle with a
+                    professional chauffeur.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Local Tour Guides
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Private local sightseeing guides in Delhi, Agra and Jaipur.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Taj Mahal and Agra Fort
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Discover the Taj Mahal and the magnificent Mughal
+                    architecture of Agra Fort.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Jaipur Heritage
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Explore Amber Fort, City Palace, Hawa Mahal and other
+                    famous Jaipur attractions.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Hotels and Tickets
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Hotel accommodation and monument entrance tickets can be
+                    arranged separately on request.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Flexible Itinerary
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Discuss your preferred pickup, drop-off and sightseeing
+                    arrangements with our team.
+                  </p>
+                </div>
+              </div>
+
+              <div className="mt-8">
+                <p className="text-sm text-gray-300 mb-5 max-w-3xl mx-auto">
+                  The final quotation is prepared according to your travel
+                  dates, group size and selected services. Hotels, meals and
+                  monument entrance tickets are not included unless separately
+                  arranged.
+                </p>
+
+                <a
+                  href="#tour-inquiry"
+                  className="inline-flex items-center justify-center rounded-lg bg-[#d4af37] px-8 py-4 font-bold text-[#08142d] transition hover:bg-white"
+                >
+                  Request Your Free Quote
+                </a>
+
+                <p className="text-xs text-gray-400 mt-3">
+                  Share your travel dates and group size for a personalized
+                  quotation.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* 5-DAY GOLDEN TRIANGLE PACKAGE SUMMARY */}
+      {tour.slug === "golden-triangle-5-day-tour" && (
+        <section className="bg-[#08142d] text-white py-10 md:py-12">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <div className="text-center mb-8">
+                <p className="text-[#d4af37] font-semibold uppercase tracking-widest text-sm mb-3">
+                  Your Private Golden Triangle Experience
+                </p>
+
+                <h2 className="text-2xl md:text-3xl font-bold">
+                  5-Day Golden Triangle Private Tour
+                </h2>
+
+                <p className="text-gray-300 mt-3 max-w-2xl mx-auto">
+                  Discover Delhi, Agra and Jaipur ({tour.price}) with a private
+                  AC vehicle, professional chauffeur and local guides — plus
+                  optional hotel and monument ticket add-ons.
+                </p>
+              </div>
+
+              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Private AC Vehicle
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Dedicated Sedan, Innova Crysta or Tempo Traveller for 5 days
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Local Tour Guides
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Approved local sightseeing guides in Delhi, Agra and Jaipur
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Taj Mahal Sunrise
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Memorable early morning Taj Mahal visit with skip-the-line guidance
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    Flexible Hotels (Optional)
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Add 3-star, 4-star, 5-star or heritage stays in Delhi, Agra and Jaipur
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    All Tolls & Parking
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Fuel, interstate taxes, parking and driver allowance included
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-white/15 bg-white/5 p-5">
+                  <h3 className="font-bold text-[#d4af37] mb-2">
+                    100% Customizable
+                  </h3>
+                  <p className="text-sm text-gray-200">
+                    Adjust pacing, pickup city, or add monument tickets on request
+                  </p>
+                </div>
+              </div>
+
+              <div className="text-center mt-8">
+                <p className="text-sm text-gray-300 mb-5 max-w-3xl mx-auto">
+                  Base starting price covers private car, chauffeur and local guides.
+                  Hotels, meals and monument entrance tickets can be added on request.
+                </p>
+
+                <a
+                  href="#tour-inquiry"
+                  className="inline-flex items-center justify-center rounded-lg bg-[#d4af37] px-8 py-4 font-bold text-[#08142d] transition hover:bg-white"
+                >
+                  Get Your Best Price
+                </a>
+
+                <p className="text-xs text-gray-400 mt-3">
+                  Contact us for a personalised quotation.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* MAIN TOUR CONTENT */}
+      <div className="container mx-auto px-4 py-12">
+        <div className="grid lg:grid-cols-3 gap-10">
+          {/* LEFT CONTENT */}
+          <div className="lg:col-span-2 space-y-10">
+            <TourOverview
+              overview={tour.overview}
+              image={tour.image}
+              title={tour.title}
             />
+
+            <TourHighlights highlights={tour.highlights} />
+
+            <TourItinerary itinerary={tour.itinerary} />
+
+            <TourIncludes
+              includes={tour.includes}
+              excludes={tour.excludes}
+            />
+
+            <TourKnowBefore items={tour.knowBefore} />
+
+            <TourFAQ faqs={tour.faqs} />
+
+            {/* INQUIRY FORM */}
+            <div id="tour-inquiry">
+              <TourInquiryForm tourTitle={tour.title} />
+            </div>
+
+            <RelatedTours currentSlug={tour.slug} />
           </div>
 
-          <div>
-            <label className="mb-2 block text-sm font-semibold text-gray-700">
-              Number of Travellers
-            </label>
-
-            <select
-              value={guests}
-              onChange={(e) => setGuests(e.target.value)}
-              className="w-full rounded-lg border border-gray-300 bg-white px-3 py-3 text-sm text-gray-800 focus:border-[#d4af37] focus:outline-none focus:ring-2 focus:ring-[#d4af37]/20"
-            >
-              <option value="1 Traveller">1 Traveller</option>
-              <option value="2 Travellers">2 Travellers</option>
-              <option value="3 Travellers">3 Travellers</option>
-              <option value="4 Travellers">4 Travellers</option>
-              <option value="5 Travellers">5 Travellers</option>
-              <option value="6+ Travellers">6 or more Travellers</option>
-            </select>
-          </div>
-
-          <div>
-            <label className="mb-2 block text-sm font-semibold text-gray-700">
-              Package Preference
-            </label>
-
-            <select
-              value={packageTier}
-              onChange={(e) => setPackageTier(e.target.value)}
-              className="w-full rounded-lg border border-gray-300 bg-white px-3 py-3 text-sm text-gray-800 focus:border-[#d4af37] focus:outline-none focus:ring-2 focus:ring-[#d4af37]/20"
-            >
-              {packageOptions.map((option) => (
-                <option key={option.value} value={option.value}>
-                  {option.label}
-                </option>
-              ))}
-            </select>
-          </div>
+          {/* RIGHT SIDEBAR */}
+          <PremiumBookingSidebar tourTitle={tour.title} />
         </div>
-
-        <p className="mt-4 text-xs leading-5 text-gray-500">
-          Hotel packages include accommodation and breakfast.
-          Hotel rates vary by category and travel dates. Monument
-          tickets and other meals are quoted separately unless
-          specifically included in your quotation.
-        </p>
-
-        <div className="mt-5 space-y-3">
-
-          <a
-            href={whatsappLink}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`Enquire about ${tourTitle} on WhatsApp`}
-            onClick={() =>
-              trackGAEvent("whatsapp_click", {
-                location: "booking_sidebar",
-                tour_name: tourTitle,
-                package_type: packageTier,
-              })
-            }
-            className="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[#25D366] px-3 py-3 text-center text-sm font-bold text-white shadow-sm transition hover:bg-[#1ebe5d]"
-          >
-            <MessageCircle className="h-5 w-5 shrink-0" />
-            Get Your Quote on WhatsApp
-          </a>
-
-          <a
-            href="#tour-inquiry"
-            className="flex min-h-12 w-full items-center justify-center rounded-xl bg-[#08142d] px-3 py-3 text-center text-sm font-semibold text-white transition hover:bg-[#14264a]"
-          >
-            Send Email Inquiry
-          </a>
-        </div>
-
-        <div className="mt-6 space-y-4 border-t border-gray-200 pt-5 text-sm text-gray-800">
-
-          <div className="flex items-start gap-3">
-            <CalendarCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#b38b22]" />
-            <span>Flexible Dates &amp; Custom Itineraries</span>
-          </div>
-
-          <div className="flex items-start gap-3">
-            <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#b38b22]" />
-            <span>Private AC Car &amp; Local Tour Guides</span>
-          </div>
-
-          <div className="flex items-start gap-3">
-            <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#b38b22]" />
-            <span>3-Star, 4-Star &amp; 5-Star Hotel Options</span>
-          </div>
-        </div>
-
-        <div className="mt-6 border-t border-gray-200 pt-5">
-          <h3 className="text-sm font-bold text-gray-900">
-            Need Help Customizing?
-          </h3>
-
-          <div className="mt-4 space-y-4 text-sm">
-
-            <a
-              href="tel:+917830716981"
-              className="flex items-center gap-3 text-gray-700 transition hover:text-[#b38b22]"
-            >
-              <Phone className="h-5 w-5 shrink-0 text-[#b38b22]" />
-              +91 78307 16981
-            </a>
-
-            <a
-              href="mailto:info@tajwonderheritagetours.com"
-              className="flex items-center gap-3 break-all text-gray-700 transition hover:text-[#b38b22]"
-            >
-              <Mail className="h-5 w-5 shrink-0 text-[#b38b22]" />
-              info@tajwonderheritagetours.com
-            </a>
-          </div>
-        </div>
-
-        <div className="mt-6 rounded-xl bg-[#fdf8e9] p-4 text-center">
-          <p className="text-sm font-bold text-[#08142d]">
-            Local Agra Tour Specialists
-          </p>
-
-          <p className="mt-2 text-xs leading-5 text-gray-600">
-            Direct communication with our Tajganj, Agra team.
-            No third-party middleman markups.
-          </p>
-        </div>
-
       </div>
-    </aside>
+    </>
   );
 }
