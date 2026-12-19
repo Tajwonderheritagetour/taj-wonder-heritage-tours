@@ -52,12 +52,34 @@ export default function Home() {
           Instant Trip Planner & Quote Bar
       ========================== */}
       <section
+        className="fast-quote-section"
+        data-fast-quote="true"
         style={{
           padding: "55px 20px",
           background: "#08142d",
           color: "#ffffff",
         }}
       >
+        <style>{`
+          [data-fast-quote="true"] h2,
+          [data-fast-quote="true"] label {
+            color: #ffffff !important;
+          }
+          [data-fast-quote="true"] input,
+          [data-fast-quote="true"] select {
+            background: #ffffff !important;
+            background-color: #ffffff !important;
+            color: #08142d !important;
+            -webkit-text-fill-color: #08142d !important;
+            opacity: 1 !important;
+          }
+          [data-fast-quote="true"] input::placeholder {
+            color: #64748b !important;
+            -webkit-text-fill-color: #64748b !important;
+            opacity: 1 !important;
+          }
+        `}</style>
+
         <div
           style={{
             maxWidth: "1150px",
@@ -81,13 +103,14 @@ export default function Home() {
               fontSize: "34px",
               marginTop: "10px",
               marginBottom: "8px",
+              color: "#ffffff",
             }}
           >
             Plan Your Custom Golden Triangle or Taj Mahal Tour
           </h2>
           <p
             style={{
-              color: "#d7d7d7",
+              color: "#e2e8f0",
               fontSize: "16px",
               marginBottom: "28px",
             }}
@@ -102,10 +125,10 @@ export default function Home() {
               display: "grid",
               gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))",
               gap: "12px",
-              background: "rgba(255,255,255,0.06)",
+              background: "rgba(255,255,255,0.08)",
               padding: "20px",
               borderRadius: "16px",
-              border: "1px solid rgba(212, 175, 55, 0.3)",
+              border: "1px solid rgba(212, 175, 55, 0.35)",
             }}
           >
             <input
@@ -117,9 +140,11 @@ export default function Home() {
               style={{
                 padding: "13px 14px",
                 borderRadius: "8px",
-                border: "none",
+                border: "1px solid #cbd5e1",
                 fontSize: "15px",
+                background: "#ffffff",
                 color: "#08142d",
+                colorScheme: "light",
               }}
             />
 
@@ -129,24 +154,41 @@ export default function Home() {
               style={{
                 padding: "13px 14px",
                 borderRadius: "8px",
-                border: "none",
+                border: "1px solid #cbd5e1",
                 fontSize: "15px",
+                background: "#ffffff",
                 color: "#08142d",
+                colorScheme: "light",
               }}
             >
-              <option value="3-Day Golden Triangle Tour">
+              <option
+                value="3-Day Golden Triangle Tour"
+                style={{ background: "#ffffff", color: "#08142d" }}
+              >
                 3-Day Golden Triangle Tour
               </option>
-              <option value="5-Day Golden Triangle Tour">
+              <option
+                value="5-Day Golden Triangle Tour"
+                style={{ background: "#ffffff", color: "#08142d" }}
+              >
                 5-Day Golden Triangle Tour
               </option>
-              <option value="Golden Triangle with Ranthambore">
+              <option
+                value="Golden Triangle with Ranthambore"
+                style={{ background: "#ffffff", color: "#08142d" }}
+              >
                 Golden Triangle + Ranthambore Safari
               </option>
-              <option value="Same Day Taj Mahal Tour from Delhi">
+              <option
+                value="Same Day Taj Mahal Tour from Delhi"
+                style={{ background: "#ffffff", color: "#08142d" }}
+              >
                 Same Day Taj Mahal Tour
               </option>
-              <option value="Custom Rajasthan / India Tour">
+              <option
+                value="Custom Rajasthan / India Tour"
+                style={{ background: "#ffffff", color: "#08142d" }}
+              >
                 Custom Rajasthan / India Tour
               </option>
             </select>
@@ -158,9 +200,11 @@ export default function Home() {
               style={{
                 padding: "13px 14px",
                 borderRadius: "8px",
-                border: "none",
+                border: "1px solid #cbd5e1",
                 fontSize: "15px",
+                background: "#ffffff",
                 color: "#08142d",
+                colorScheme: "light",
               }}
             />
 
@@ -170,15 +214,37 @@ export default function Home() {
               style={{
                 padding: "13px 14px",
                 borderRadius: "8px",
-                border: "none",
+                border: "1px solid #cbd5e1",
                 fontSize: "15px",
+                background: "#ffffff",
                 color: "#08142d",
+                colorScheme: "light",
               }}
             >
-              <option value="2 Adults">2 Adults</option>
-              <option value="1 Solo Traveler">1 Solo Traveler</option>
-              <option value="3-4 Guests">3–4 Guests</option>
-              <option value="5+ Family / Group">5+ Family / Group</option>
+              <option
+                value="2 Adults"
+                style={{ background: "#ffffff", color: "#08142d" }}
+              >
+                2 Adults
+              </option>
+              <option
+                value="1 Solo Traveler"
+                style={{ background: "#ffffff", color: "#08142d" }}
+              >
+                1 Solo Traveler
+              </option>
+              <option
+                value="3-4 Guests"
+                style={{ background: "#ffffff", color: "#08142d" }}
+              >
+                3–4 Guests
+              </option>
+              <option
+                value="5+ Family / Group"
+                style={{ background: "#ffffff", color: "#08142d" }}
+              >
+                5+ Family / Group
+              </option>
             </select>
 
             <button
@@ -304,10 +370,11 @@ export default function Home() {
                 background: "#fafafa",
                 padding: "30px",
                 borderRadius: "15px",
+                color: "#08142d",
               }}
             >
-              <h3>100% Private Tours</h3>
-              <p>
+              <h3 style={{ color: "#08142d" }}>100% Private Tours</h3>
+              <p style={{ color: "#555" }}>
                 No shared buses or rushed schedules—every itinerary is tailored
                 to your pace and flight times.
               </p>
@@ -318,10 +385,11 @@ export default function Home() {
                 background: "#fafafa",
                 padding: "30px",
                 borderRadius: "15px",
+                color: "#08142d",
               }}
             >
-              <h3>Modern AC Fleet</h3>
-              <p>
+              <h3 style={{ color: "#08142d" }}>Modern AC Fleet</h3>
+              <p style={{ color: "#555" }}>
                 Well-maintained Dzire, Kia Carens, and Innova Crysta vehicles
                 driven by experienced chauffeurs.
               </p>
@@ -332,10 +400,11 @@ export default function Home() {
                 background: "#fafafa",
                 padding: "30px",
                 borderRadius: "15px",
+                color: "#08142d",
               }}
             >
-              <h3>Licensed Local Guides</h3>
-              <p>
+              <h3 style={{ color: "#08142d" }}>Licensed Local Guides</h3>
+              <p style={{ color: "#555" }}>
                 Skip long ticket lines and uncover the real history of the Taj
                 Mahal, Agra Fort, and Amber Fort.
               </p>
@@ -346,10 +415,11 @@ export default function Home() {
                 background: "#fafafa",
                 padding: "30px",
                 borderRadius: "15px",
+                color: "#08142d",
               }}
             >
-              <h3>24/7 Local Support</h3>
-              <p>
+              <h3 style={{ color: "#08142d" }}>24/7 Local Support</h3>
+              <p style={{ color: "#555" }}>
                 Direct WhatsApp access to our Agra operations team before,
                 during, and after your trip.
               </p>
@@ -414,9 +484,9 @@ export default function Home() {
             Every traveler is different, which is why we create personalized
             private India tours that match your interests, travel pace, and
             budget. Whether you dream of watching sunrise over the Taj Mahal,
-            exploring Jaipur's royal palaces, discovering Delhi's historical
-            monuments, or spotting Bengal tigers in Ranthambore, we handle
-            every detail seamlessly.
+            exploring Jaipur&apos;s royal palaces, discovering Delhi&apos;s
+            historical monuments, or spotting Bengal tigers in Ranthambore, we
+            handle every detail seamlessly.
           </p>
 
           <div
@@ -428,10 +498,22 @@ export default function Home() {
             }}
           >
             {[
-              { label: "🏛 Taj Mahal Tours", href: "/tours/same-day-taj-mahal-tour" },
-              { label: "🏰 Golden Triangle Tours", href: "/tours/golden-triangle-5-day-tour" },
-              { label: "🐅 Ranthambore Safari", href: "/tours/golden-triangle-with-ranthambore" },
-              { label: "🏜 Rajasthan Tours", href: "/destinations/rajasthan" },
+              {
+                label: "🏛 Taj Mahal Tours",
+                href: "/tours/same-day-taj-mahal-tour",
+              },
+              {
+                label: "🏰 Golden Triangle Tours",
+                href: "/tours/golden-triangle-5-day-tour",
+              },
+              {
+                label: "🐅 Ranthambore Safari",
+                href: "/tours/golden-triangle-with-ranthambore",
+              },
+              {
+                label: "🏜 Rajasthan Tours",
+                href: "/destinations/rajasthan",
+              },
               { label: "🚘 Private Chauffeur Service", href: "/contact" },
               { label: "✈ Delhi Airport Transfers", href: "/contact" },
             ].map((item) => (
@@ -492,7 +574,7 @@ export default function Home() {
               marginBottom: "25px",
             }}
           >
-            Explore India's Most Popular Destinations
+            Explore India&apos;s Most Popular Destinations
           </h2>
 
           <p
@@ -691,8 +773,9 @@ export default function Home() {
             }}
           >
             Contact Taj Wonder Heritage Tours today for a free, no-obligation
-            itinerary and quote within 2 hours. Whether you're planning a Taj
-            Mahal day trip or a Golden Triangle holiday, we're here to help.
+            itinerary and quote within 2 hours. Whether you&apos;re planning a
+            Taj Mahal day trip or a Golden Triangle holiday, we&apos;re here to
+            help.
           </p>
 
           <div
