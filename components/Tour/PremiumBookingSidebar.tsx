@@ -1,4 +1,3 @@
-
 "use client";
 
 import React, { useState } from "react";
@@ -78,77 +77,7 @@ Please share the itinerary, availability and your best quotation.`;
           </span>
 
           <h2 className="mt-3 text-2xl font-bold leading-tight text-white">
-            <aside className="lg:sticky lg:top-24 self-start">
-  <div className="overflow-hidden rounded-2xl bg-white shadow-lg border border-slate-200">
-    {/* Compact Dark Header */}
-    <div className="bg-[#08142d] px-5 py-3.5 text-white">
-      <span className="inline-block rounded-full bg-amber-400/20 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-amber-300">
-        100% Private & Customizable
-      </span>
-      <h3 className="mt-1 text-lg font-bold text-white leading-tight">
-        Plan Your Private Tour
-      </h3>
-      <p className="text-xs text-slate-300">Free Custom Quote Within 2 Hours</p>
-    </div>
-
-    {/* Compact Form Body */}
-    <div className="p-4 space-y-2.5">
-      {/* Short 1-2 line intro instead of a tall paragraph */}
-      <p className="text-xs text-slate-600 leading-snug">
-        Customize your private tour with AC car, guide, tickets, or hotel options.
-      </p>
-
-      <div>
-        <label className="mb-1 block text-xs font-semibold text-[#08142d]">
-          Preferred Travel Date
-        </label>
-        <input
-          type="date"
-          className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
-        />
-      </div>
-
-      <div>
-        <label className="mb-1 block text-xs font-semibold text-[#08142d]">
-          Number of Travellers
-        </label>
-        <select className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm">
-          {/* your options */}
-        </select>
-      </div>
-
-      <div>
-        <label className="mb-1 block text-xs font-semibold text-[#08142d]">
-          Package Preference
-        </label>
-        <select className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm">
-          {/* your options */}
-        </select>
-      </div>
-
-      {/* Action Buttons - Always visible on screen */}
-      <div className="pt-2 space-y-2">
-        <a
-          href="#your-whatsapp-link"
-          className="flex w-full items-center justify-center rounded-lg bg-[#25D366] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#1fb85a]"
-        >
-          Get Your Quote on WhatsApp
-        </a>
-
-        <a
-          href="#inquiry-form"
-          className="flex w-full items-center justify-center rounded-lg bg-[#08142d] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#10234d]"
-        >
-          Send Email Inquiry
-        </a>
-      </div>
-
-      <p className="text-[10px] leading-tight text-slate-500 pt-1">
-        Hotel & ticket rates quoted separately unless confirmed.
-      </p>
-    </div>
-  </div>
-</aside>
+            Plan Your Private Tour
           </h2>
 
           <p className="mt-2 text-sm font-semibold text-[#e5c65b]">
