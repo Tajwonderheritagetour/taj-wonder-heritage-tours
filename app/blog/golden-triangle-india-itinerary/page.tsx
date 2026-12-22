@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -6,10 +5,10 @@ const canonicalUrl =
   "https://www.tajwonderheritagetours.com/blog/golden-triangle-india-itinerary";
 
 const title =
-  "Golden Triangle India Itinerary: 3, 5 & 7 Days | Delhi, Agra, Jaipur";
+  "3-Day India Itinerary (Golden Triangle): 3, 5 & 7-Day Routes";
 
 const description =
-  "Plan your Golden Triangle India itinerary with 3, 5 and 7-day routes through Delhi, Agra and Jaipur. Explore the Taj Mahal, forts, palaces and private tour options.";
+  "Compare 3, 5 & 7-day India itineraries covering Delhi, the Taj Mahal in Agra & Jaipur. Includes private AC car tips, starting price ($149) & FAQs.";
 
 export const metadata: Metadata = {
   title,
@@ -172,7 +171,7 @@ export default function GoldenTriangleItineraryPage() {
               marginBottom: "20px",
             }}
           >
-            Golden Triangle India Itinerary
+            3-Day India Itinerary: Golden Triangle Guide
           </h1>
 
           <p
@@ -210,9 +209,9 @@ export default function GoldenTriangleItineraryPage() {
           />
 
           <p style={paragraphStyle}>
-            India's famous Golden Triangle connects three historic cities:
+            India&apos;s famous Golden Triangle connects three historic cities:
             Delhi, Agra and Jaipur. This popular travel circuit offers an
-            introduction to India's history, architecture, culture and
+            introduction to India&apos;s history, architecture, culture and
             traditions. From the historic landmarks of Delhi to the
             magnificent Taj Mahal in Agra and the royal palaces of Jaipur,
             every destination offers a different experience.
@@ -230,6 +229,61 @@ export default function GoldenTriangleItineraryPage() {
             This guide explains the suggested routes and helps you choose
             the right Golden Triangle India itinerary for your trip.
           </p>
+
+          {/* At-a-glance comparison table */}
+          <div style={{ overflowX: "auto", marginTop: "28px" }}>
+            <table
+              style={{
+                width: "100%",
+                borderCollapse: "collapse",
+                fontSize: "16px",
+                color: "#333",
+              }}
+            >
+              <thead>
+                <tr
+                  style={{
+                    background: "#08142d",
+                    color: "#fff",
+                    textAlign: "left",
+                  }}
+                >
+                  <th style={{ padding: "12px 14px" }}>Duration</th>
+                  <th style={{ padding: "12px 14px" }}>Pace</th>
+                  <th style={{ padding: "12px 14px" }}>Best For</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style={{ borderBottom: "1px solid #e5e5e5" }}>
+                  <td style={{ padding: "12px 14px" }}>
+                    <strong>3 Days</strong>
+                  </td>
+                  <td style={{ padding: "12px 14px" }}>Fast-paced</td>
+                  <td style={{ padding: "12px 14px" }}>
+                    First-timers with tight schedules (from US$149*)
+                  </td>
+                </tr>
+                <tr style={{ borderBottom: "1px solid #e5e5e5" }}>
+                  <td style={{ padding: "12px 14px" }}>
+                    <strong>5 Days</strong>
+                  </td>
+                  <td style={{ padding: "12px 14px" }}>Balanced</td>
+                  <td style={{ padding: "12px 14px" }}>
+                    Extra time in Agra/Jaipur &amp; markets
+                  </td>
+                </tr>
+                <tr>
+                  <td style={{ padding: "12px 14px" }}>
+                    <strong>7 Days</strong>
+                  </td>
+                  <td style={{ padding: "12px 14px" }}>Relaxed</td>
+                  <td style={{ padding: "12px 14px" }}>
+                    Fatehpur Sikri or extensions (Varanasi/Rishikesh)
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
           {/* Quick itinerary links */}
           <div
@@ -282,7 +336,7 @@ export default function GoldenTriangleItineraryPage() {
           <p style={paragraphStyle}>
             Delhi showcases several centuries of Indian history. Agra
             is home to the world-famous Taj Mahal and important Mughal
-            monuments. Jaipur, Rajasthan's Pink City, is known for its
+            monuments. Jaipur, Rajasthan&apos;s Pink City, is known for its
             magnificent forts, royal palaces and traditional markets.
           </p>
 
@@ -320,14 +374,14 @@ export default function GoldenTriangleItineraryPage() {
           <p style={paragraphStyle}>
             Begin your journey with pickup from your preferred location
             in Delhi, including the airport or your hotel. Depending on
-            your available time, explore some of the capital's important
+            your available time, explore some of the capital&apos;s important
             attractions before driving to Agra.
           </p>
 
           <ul style={listStyle}>
             <li>India Gate</li>
             <li>Qutub Minar</li>
-            <li>Humayun's Tomb</li>
+            <li>Humayun&apos;s Tomb</li>
             <li>Lotus Temple, subject to available time</li>
             <li>Drive to Agra via the Yamuna Expressway</li>
             <li>Overnight stay in Agra</li>
@@ -347,9 +401,9 @@ export default function GoldenTriangleItineraryPage() {
 
           <p style={paragraphStyle}>
             Start the day with a visit to the magnificent Taj Mahal.
-            Discover the monument's Mughal architecture and history
+            Discover the monument&apos;s Mughal architecture and history
             before continuing to Agra Fort. Later, travel to Jaipur,
-            Rajasthan's famous Pink City.
+            Rajasthan&apos;s famous Pink City.
           </p>
 
           <ul style={listStyle}>
@@ -373,7 +427,7 @@ export default function GoldenTriangleItineraryPage() {
           </h3>
 
           <p style={paragraphStyle}>
-            Explore Jaipur's royal heritage with visits to its famous
+            Explore Jaipur&apos;s royal heritage with visits to its famous
             forts, palaces and historic landmarks. After sightseeing,
             begin the return journey to Delhi, where your tour can end
             at the airport, your hotel or another agreed location.
