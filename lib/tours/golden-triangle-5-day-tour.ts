@@ -6,12 +6,12 @@ export const goldenTriangle5DayTour: Tour = {
   title: "5-Day Golden Triangle Tour from Delhi",
 
   seoTitle:
-    "5-Day Golden Triangle Tour from Delhi | From $220 Car & Guide",
+    "5-Day Golden Triangle Tour from Delhi ($220) | Car & Guide",
 
   seoDescription:
-    "Private 5-day Golden Triangle tour from Delhi starting from $220 for AC car, chauffeur & local guides. Visit the Taj Mahal at sunrise & Jaipur; add hotels & tickets.",
-
-  canonical:
+    "Book a private 5-day Golden Triangle tour from Delhi from $220. Includes AC car, chauffeur, local guides & Taj Mahal sunrise. Optional hotels & tickets.",
+  
+    canonical:
     "https://www.tajwonderheritagetours.com/tours/golden-triangle-5-day-tour",
 
   keywords: [

@@ -1,30 +1,30 @@
-
 export const goldenTriangleRanthambore = {
   slug: "golden-triangle-ranthambore-tour",
 
-  title: "6-Day Golden Triangle Tour with Ranthambore Tiger Safari",
+  title: "7-Day Golden Triangle Tour with Ranthambore Tiger Safari",
 
   featured: true,
 
   shortDescription:
-    "Discover Delhi, Agra, Ranthambore and Jaipur on a private 6-day India tour. Visit the Taj Mahal, explore royal heritage and enjoy an optional Ranthambore tiger safari. Starting from US$340.",
+    "Discover Delhi, Agra, Ranthambore and Jaipur on a private 7-day India tour. Visit the Taj Mahal, explore royal heritage and enjoy optional morning & afternoon Ranthambore tiger safaris. Starting from US$340.",
 
   seoTitle:
-    "Golden Triangle Tour with Ranthambore | 6-Day Private Tour",
+    "7-Day Golden Triangle with Ranthambore ($340) | Private Tour",
 
   seoDescription:
-    "Book a private 6-day Golden Triangle Tour with Ranthambore. Explore Delhi, the Taj Mahal, Agra Fort and Jaipur, with an optional tiger safari. Starting from US$340.",
+    "Book a private 7-day Golden Triangle Tour with Ranthambore from $340. Explore Delhi, Taj Mahal sunrise, Jaipur & tiger safaris. AC car & local guides.",
 
   canonical:
     "https://www.tajwonderheritagetours.com/tours/golden-triangle-ranthambore-tour",
 
   keywords: [
+    "7-Day Golden Triangle Tour with Ranthambore",
     "Golden Triangle Tour with Ranthambore",
-    "6 Day Golden Triangle Tour",
+    "7 Day Golden Triangle Tour",
     "Golden Triangle India Tour with Tiger Safari",
     "Ranthambore Tiger Safari Tour",
     "Delhi Agra Ranthambore Jaipur Tour",
-    "6 Day India Private Tour",
+    "7 Day India Private Tour",
     "Private Golden Triangle Tour",
     "Ranthambore National Park Tour",
     "Taj Mahal and Ranthambore Tour",
@@ -40,7 +40,7 @@ export const goldenTriangleRanthambore = {
     "/images/destinations/delhi.jpg",
   ],
 
-  duration: "6 Days",
+  duration: "7 Days",
 
   location: "Delhi • Agra • Ranthambore • Jaipur",
 
@@ -55,9 +55,9 @@ export const goldenTriangleRanthambore = {
   price: "Starting from US$340",
 
   overview: `
-Discover four remarkable destinations on this private 6-Day Golden Triangle Tour with Ranthambore Tiger Safari. Travel through Delhi, Agra, Ranthambore and Jaipur while experiencing India's famous monuments, Mughal history, royal architecture and wildlife.
+Discover four remarkable destinations on this private 7-Day Golden Triangle Tour with Ranthambore Tiger Safari. Travel through Delhi, Agra, Ranthambore and Jaipur at a relaxed pace while experiencing India's famous monuments, Mughal history, royal architecture and wildlife.
 
-Begin with sightseeing in Delhi before travelling to Agra, home of the magnificent Taj Mahal. Explore Agra Fort and visit the Taj Mahal at sunrise. Continue towards Ranthambore National Park, where you can experience an optional wildlife safari in search of Bengal tigers and other animals in their natural habitat.
+Begin with sightseeing in Delhi before travelling to Agra, home of the magnificent Taj Mahal. Explore Agra Fort and visit the Taj Mahal at sunrise. Continue towards Ranthambore National Park, where a full day lets you enjoy optional morning and afternoon wildlife safaris in search of Bengal tigers and other animals in their natural habitat.
 
 Complete your journey in Jaipur, Rajasthan's famous Pink City, with visits to Amber Fort, Hawa Mahal, City Palace and Jantar Mantar.
 
@@ -67,14 +67,14 @@ The itinerary can be customized according to your travel dates, interests and pr
 `,
 
   highlights: [
-    "Explore Delhi, Agra, Ranthambore and Jaipur in 6 days",
+    "Explore Delhi, Agra, Ranthambore and Jaipur in 7 relaxed days",
     "Private air-conditioned vehicle with professional chauffeur",
     "Private local sightseeing guides in Delhi, Agra and Jaipur",
     "Visit the Taj Mahal at sunrise",
     "Discover the historic Agra Fort",
     "Explore the UNESCO-listed Fatehpur Sikri",
-    "Optional wildlife safari in Ranthambore National Park",
-    "Opportunity to spot Bengal tigers and other wildlife",
+    "Full day in Ranthambore with optional morning & afternoon safaris",
+    "Better opportunity to spot Bengal tigers and other wildlife",
     "Discover Jaipur's Amber Fort and royal heritage",
     "See the iconic Hawa Mahal and Jal Mahal",
     "Explore Jaipur City Palace and Jantar Mantar",
@@ -101,19 +101,25 @@ The itinerary can be customized according to your travel dates, interests and pr
     },
 
     {
-      title: "Day 4 – Ranthambore Safari and Drive to Jaipur",
+      title: "Day 4 – Full Day in Ranthambore National Park (Tiger Safaris)",
       description:
-        "Enjoy an optional morning wildlife safari in Ranthambore National Park. The park is famous for its Bengal tigers, leopards, deer, crocodiles and diverse birdlife. Safari permits and entry tickets are additional and subject to availability and park regulations. After the safari, continue by private vehicle to Jaipur, Rajasthan's historic Pink City. Overnight stay in Jaipur (accommodation can be arranged separately).",
+        "Spend a full day exploring Ranthambore National Park with optional morning and afternoon wildlife safaris. The park is famous for its Bengal tigers, leopards, deer, crocodiles and diverse birdlife. Between safaris, relax at your lodge or visit the historic Ranthambore Fort. Safari permits and entry tickets are additional and subject to availability and park regulations. Overnight stay in Ranthambore (accommodation can be arranged separately).",
     },
 
     {
-      title: "Day 5 – Jaipur Sightseeing and Royal Heritage",
+      title: "Day 5 – Ranthambore to Jaipur",
+      description:
+        "After breakfast (or an optional final early-morning safari), travel by private vehicle to Jaipur, Rajasthan's historic Pink City. Check in to your hotel and enjoy the evening at leisure, exploring local markets or relaxing after the drive. Overnight stay in Jaipur (accommodation can be arranged separately).",
+    },
+
+    {
+      title: "Day 6 – Jaipur Sightseeing and Royal Heritage",
       description:
         "Explore Jaipur with your private local guide. Visit Amber Fort, admire the beautiful Jal Mahal from its lakeside viewpoint, and see the famous Hawa Mahal. Continue to City Palace and Jantar Mantar to discover Jaipur's royal history, architecture and astronomical heritage. Overnight stay in Jaipur (accommodation can be arranged separately).",
     },
 
     {
-      title: "Day 6 – Jaipur to Delhi and Departure",
+      title: "Day 7 – Jaipur to Delhi and Departure",
       description:
         "After breakfast, travel from Jaipur to Delhi in your private air-conditioned vehicle. Enjoy a convenient drop-off at Delhi Airport, railway station, hotel or another preferred location in Delhi, according to your travel plans.",
     },
@@ -158,7 +164,7 @@ The itinerary can be customized according to your travel dates, interests and pr
   faqs: [
     {
       question:
-        "What is included in the Golden Triangle Tour with Ranthambore starting price?",
+        "What is included in the 7-Day Golden Triangle Tour with Ranthambore starting price?",
       answer:
         "The tour starts from US$340. The starting price includes a private air-conditioned vehicle, professional chauffeur, private local sightseeing guides in Delhi, Agra and Jaipur, hotel pickup and drop-off, fuel, parking, toll taxes, bottled drinking water and personal tour assistance. Hotel accommodation, monument entrance tickets, Ranthambore safari permits and meals are additional unless confirmed in your quotation.",
     },
@@ -174,7 +180,7 @@ The itinerary can be customized according to your travel dates, interests and pr
       question:
         "How many days are needed for a Golden Triangle Tour with Ranthambore?",
       answer:
-        "Six days is a convenient way to combine Delhi, Agra, Ranthambore and Jaipur. This itinerary includes major sightseeing attractions, a sunrise visit to the Taj Mahal and an opportunity to experience a wildlife safari in Ranthambore.",
+        "Seven days is an ideal pace to combine Delhi, Agra, Ranthambore and Jaipur. This itinerary includes major sightseeing attractions, a sunrise visit to the Taj Mahal and a full day in Ranthambore for morning and afternoon wildlife safaris.",
     },
 
     {
@@ -219,7 +225,7 @@ The itinerary can be customized according to your travel dates, interests and pr
 
     {
       question:
-        "How can I book the Golden Triangle Tour with Ranthambore?",
+        "How can I book the 7-Day Golden Triangle Tour with Ranthambore?",
       answer:
         "Send us your preferred travel dates, number of travellers and hotel or safari preferences through the enquiry form or WhatsApp. We will help you with availability, itinerary details and a customized quotation.",
     },
