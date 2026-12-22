@@ -9,16 +9,16 @@ import BackToTop from "@/components/BackToTop";
 import OrganizationSchema from "@/components/seo/OrganizationSchema";
 
 export const metadata: Metadata = {
-  title: {
+title: {
     default:
-      "Private India Tours | Taj Mahal Tours & Golden Triangle Tours | Taj Wonder Heritage Tours",
+      "Taj Wonder Heritage Tours | Private Taj Mahal & India Tours",
     template: "%s | Taj Wonder Heritage Tours",
   },
 
   description:
-    "Book private India tours with Taj Wonder Heritage Tours. Explore the Taj Mahal, Golden Triangle, Rajasthan, Agra, Jaipur and Delhi with expert local guides, luxury transport and personalized itineraries.",
-
-  keywords: [
+    "Official site of Taj Wonder Heritage Tours. Book private Taj Mahal, Golden Triangle & Rajasthan tours with AC car, local guides & custom itineraries.",
+ 
+    keywords: [
     "Taj Mahal Tour",
     "Golden Triangle Tour",
     "India Private Tours",
