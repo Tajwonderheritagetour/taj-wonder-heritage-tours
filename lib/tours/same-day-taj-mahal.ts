@@ -11,13 +11,13 @@ export const sameDayTajMahal: Tour = {
 
   featured: true,
 
-  seoTitle:
-    "Same Day Taj Mahal Tour from Delhi | Private Agra Day Trip",
+ seoTitle:
+    "Same Day Taj Mahal Tour from Delhi ($65) | Private Car & Guide",
 
   seoDescription:
-    "Explore the Taj Mahal and Agra Fort on a private Same Day Taj Mahal Tour from Delhi. Includes AC car, chauffeur and local guide. Starting from $65.",
-
-  canonical:
+    "Book a private Same Day Taj Mahal Tour from Delhi from $65. Includes AC car, chauffeur, local Agra guide & hotel/airport pickup. Flexible start time.",
+  
+    canonical:
     "https://www.tajwonderheritagetours.com/tours/same-day-taj-mahal-tour",
 
   keywords: [
